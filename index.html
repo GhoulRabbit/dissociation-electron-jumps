@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp electron-number jumps for dissociating proton systems · Zirun Nie</title>
+<meta name="description" content="Sharp square-root law for the largest grand-canonical electron-number jump among widely separated protons. The same planar configurations attain the leading constant for both signs of the molecular charge.">
+<meta name="citation_title" content="Sharp electron-number jumps for dissociating proton systems">
+<meta name="citation_author" content="Nie, Zirun">
+<meta name="citation_publication_date" content="2026/12/19">
+<meta name="citation_pdf_url" content="https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf">
+<meta name="citation_technical_report_institution" content="Qiuzhen College, Tsinghua University">
+<link rel="canonical" href="https://ghoulrabbit.github.io/dissociation-electron-jumps/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#16232e;background:#fdfdfb;font:1.17rem/1.65 Georgia,'Times New Roman',serif}
+main{max-width:47rem;padding:clamp(2rem,6vw,5.6rem) 1.35rem 2.5rem;margin:auto}
+h1,h2{font-weight:500;line-height:1.11;letter-spacing:-.023em}
+h1{font-size:clamp(2.45rem,6vw,3.65rem);margin:.45em 0 .52em}
+h2{font-size:1.72rem;margin:1.65em 0 .45em}
+header p,nav,footer,.series{font:1rem/1.6 system-ui,sans-serif;color:#495866}
+.series{font-size:.78rem;text-transform:uppercase;font-weight:600;letter-spacing:.12em;color:#2e675a}
+p{margin:.85em 0}
+nav{display:flex;flex-wrap:wrap;column-gap:1.3rem;row-gap:.65rem;align-items:center;border-block:1px solid #bdcdc8;margin:1.7rem 0;padding:1rem 0}
+a{color:#09594f;text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{color:#13222f}
+nav a:first-child{background:#115c52;color:white;text-decoration:none;padding:.52rem 1rem;border-radius:3px}
+nav a:first-child:hover{background:#183d39}
+a:focus-visible{outline:3px solid #ec9f2e;outline-offset:.25rem}
+[lang=zh]{font-family:'Songti SC','SimSun',serif;line-height:1.9}
+footer{margin-top:2.6rem;overflow-wrap:anywhere;border-top:1px solid #bdcdc8;padding-top:.65rem}
+</style>
+</head>
+<body><main>
+<header>
+<div class="series">Mathematical physics · Preprint 1.0</div>
+<h1>Sharp electron-number jumps for dissociating proton systems</h1>
+<p>Zirun Nie · Qiuzhen College, Tsinghua University<br>19 December 2026</p>
+</header>
+<nav aria-label="Paper and reproducibility">
+<a href="paper.pdf">Read the paper</a>
+<a href="paper.tex">Source</a>
+<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">Version 1.0</a>
+<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v1.0/check.py">Exact tests</a>
+</nav>
+<h2>How large can a jump in electron number be for widely separated protons?</h2>
+<p>Take the nonrelativistic Coulomb ground energy of spin-1/2 electrons with M clamped unit nuclei. At a negative chemical potential, suppose two minimizing counts a and b differ by k ≥ 2. At sufficiently large minimum separation for fixed M, both counts lie in one interval [L,L+M], L = 0 or M. Then k² + 2 ≤ min(a+b−2L, 2L+2M−a−b) ≤ M. Precisely the sectors 1 through 2M bind.</p>
+<p>The largest jump is asymptotic to √M in the iterated dissociation limit. The same planar configurations attain the leading constant for both signs of the molecular charge. A hydride and a vacancy induce the same leading polarization energy on a neighboring neutral atom. Slow deformation of an alternating chain and cancellation of the field on long blocks reduce the number of extra protons.</p>
+<h2>Prior work and scope</h2>
+<p>The paper treats the dissociation regime of <a href="https://hexagonmath.org/pdf/2612.01736v1">Goel’s first open question, Hexagon 2612.01736</a> and develops the construction of <a href="https://hexagonmath.org/pdf/2612.01926v1">Jiang and Liu</a> on both sides of neutrality. Related work includes <a href="https://github.com/betterclever/integer-charge-convexity">Paliwal’s integer-charge examples</a> and <a href="https://arxiv.org/abs/2409.08632">Di Marino, Lewin and Nenna on electron-number convexity</a>. No equilibrium assumption is made. The unrestricted quantum upper bound remains open.</p>
+<h2 lang="zh">固定质子体系中电子数的跳跃有多大？</h2>
+<p lang="zh">对固定的 M 个质子，先让最小核间距充分大，再考察 M 增长时的极值。电子数凸性失效所允许的最大跳跃宽度渐近为 √M。同一组平面核位置在正、负离子两侧都达到首项常数。证明还给出严格束缚的电子数范围和中性附近的凸性。一般核位置下的问题仍然开放。</p>
+<h2>Verification</h2>
+<p>Exact checks use only the Python standard library. Run <code>python check.py</code>. Compile <code>paper.tex</code> twice with XeLaTeX using Times New Roman and TeX Gyre Termes Math.</p>
+
+<footer>
+<p>Zirun Nie (2026). <cite>Sharp electron-number jumps for dissociating proton systems</cite>. Preprint, version 1.0. <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0</a></p>
+<p>The author set the research objective and requested explicit proofs and reproducible checks. Astra, an AI assistant from OpenAI, selected the problem, developed the constructions and proofs, reviewed the literature, wrote the manuscript, and prepared the finite checks.</p>
+</footer></main></body></html>

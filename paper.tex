@@ -1,0 +1,431 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype,needspace}
+\usepackage[hidelinks,unicode]{hyperref}
+\setmainfont{Times New Roman}
+\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator{\diam}{diam}
+\hypersetup{pdftitle={Sharp electron-number jumps for dissociating proton systems},pdfauthor={Zirun Nie}}
+\begin{document}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries Sharp electron-number jumps for\\ dissociating proton systems\par}
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 1.0, 19 December 2026
+\end{center}
+
+\noindent\textbf{Abstract.}
+Among configurations of $M$ sufficiently separated protons, the largest possible jump in the ground-state electron number is asymptotic to $\sqrt M$. The same planar configurations attain this asymptotic on both sides of neutrality. Here separation tends to infinity at fixed $M$ before $M$ grows. For the upper bound we exchange electron counts between whole clusters at each scale of a dissociation tree. We also show that precisely the sectors through $2M$ electrons bind at large separation. For the lower bound, a proton pair assigns the same leading polarization energy to a vacancy and to an extra electron. A deformation of Goel's alternating chain lets us dispense with this second proton at all but a vanishing fraction of the sites.
+
+\section{Charge jumps at dissociation}
+
+Imagine raising the chemical potential of a collection of distant hydrogen atoms. The electrons bind first to empty protons, then to neutral atoms. These two transitions occur at quite different energies. Within either transition the competition can be extremely close. With four more electrons available, for example, the ground state may prefer to abandon many of the previously charged sites. How many electrons can enter in a single jump?
+
+Write $Y=(y_1,\ldots,y_M)$ for distinct fixed protons in $\RR^3$, and $\rho(Y)$ for their minimum separation. In atomic units let $E_Y(n)$ be the ground energy of
+\[
+ H_Y(n)=\sum_{j=1}^n\left(-\tfrac12\Delta_j-\sum_{i=1}^M\frac1{|x_j-y_i|}\right)
+ +\sum_{j<k}\frac1{|x_j-x_k|}+\sum_{i<l}\frac1{|y_i-y_l|}.
+\]
+We take the infimum on normalized antisymmetric $H^1$ states with two spin values per electron. The last sum remains at $n=0$. For $\mu<0$ put
+\[
+ \mathcal N_Y(\mu)=\arg\min_{n\in\mathbb Z_{\ge0}}\{E_Y(n)-\mu n\}.
+\]
+A tie of the two extreme counts gives a jump of width $\diam\mathcal N_Y(\mu)$. We call $n\ge1$ bound if $E_Y(n)<E_Y(n-1)$. By the HVZ theorem this is strict binding below the essential spectrum.
+
+\begin{theorem}\label{upper}
+For each $M$ there is $R_M<\infty$ such that for $\rho(Y)>R_M$ precisely $1,\ldots,2M$ bind. Two distinct counts $a<b$ in $\mathcal N_Y(\mu)$ lie in the same half $[L,L+M]$, with $L=0$ or $M$. For $k=b-a\ge2$,
+\begin{equation}\label{gap}
+ k^2+2\le \min\{a+b-2L,\ 2L+2M-a-b\}\le M.
+\end{equation}
+There is no bound on the ratio of the largest separation to the smallest in the hypotheses.
+\end{theorem}
+
+\begin{theorem}\label{lower}
+For every sufficiently large $M$ one can place $M$ protons in a plane at arbitrarily large minimum separation so that for some $0\le l<u\le M$ and two negative potentials,
+\[
+ \mathcal N_Y(\mu_-)=\{M-u,M-l\},\qquad
+ \mathcal N_Y(\mu_+)=\{M+l,M+u\},\qquad
+ u-l=(1-o(1))\sqrt M .
+\]
+Here $o(1)$ tends to zero with $M$. Every intervening count is bound and lies strictly above the corresponding chord.
+\end{theorem}
+
+Thus even if we maximize the smaller of the largest jumps on the two sides at a \emph{single} geometry, the leading constant is one. Formally, take the supremum of this smaller width over planar $Y$ with $\rho(Y)>R$, then the limit as $R\to\infty$. Dividing by $\sqrt M$ gives a quantity tending to one. The upper bound applies without planarity.
+
+There is also a local consequence. Each sector at distance at most two from neutrality in $[0,2M]$ minimizes on an open interval of chemical potentials. Indeed, a chord that passed over or through such an intermediate count would have endpoint distances $p<q$ from neutrality with $p\le1$ and $q-p=k\ge2$. Then $k^2+2\le p+q\le k+2$ is impossible. The finite lower hull has negative slopes by strict binding. This settles the near-neutral question at the end of \cite[Sec.~6]{JL} in the regime of complete dissociation at fixed $M$.
+
+\subsection*{What the separation assumption buys}
+
+Convexity in electron number underlies the fractional-charge construction of Perdew, Parr, Levy and Balduz \cite{PPLB}. Di Marino, Lewin and Nenna \cite{DML} showed that Coulomb systems with fractional nuclei can violate it. For integer charges see the molecular candidates of Martínez González and Ayers \cite{MA}, Paliwal's ten-proton construction \cite{Paliwal}, and Jiang and Liu's nine- and eight-proton examples \cite{JL}. In particular, \cite[Prop.~3.1]{JL} realizes a fixed unpriced comparison with either sign of charge.
+
+Goel \cite[Thms.~1 and 3]{Goel} proved a sharp fluctuation bound for classical Coulomb transport and constructed jumps of size $(1-o(1))\sqrt{M/2}$ for positive ions made of $M$ protons. His first open question asks for an upper bound in the quantum problem. Theorem~\ref{upper} addresses it for dissociating protons. At a single length scale one expects to exchange charged sites across a plane, following \cite{OT,Goel}. But an energy error smaller than every interaction within a cluster might exceed \emph{all} interactions between clusters. We first exchange intact clusters at their largest separation, keeping their internal energies exact. The resulting inequalities descend to successively smaller scales.
+
+The reverse problem is to produce a large jump using few nuclei. Goel's construction uses one extra proton per site to prescribe local energies. Jiang and Liu \cite[Cor.~6.1]{JL} use the polarization of neutral hydrogen to tune the price of a vacancy. Section~\ref{sec:response} gives a common tuning rule for both charge signs. Simply pairing all sites would still lose a factor $\sqrt2$. Our main construction uses a slowly varying spacing to flatten the electrostatic field along the chain. The small field left over can accumulate over a long alternating interval. We cancel its alternating sum once per block, at a total cost of $o(M)$ auxiliary protons in the limit.
+
+All results concern clamped nuclei. We impose no equilibrium condition and obtain no uniform separation threshold as $M$ grows. The case of general nuclear potentials in \cite[Open Question 1]{Goel} remains open.
+
+\section{Saturation at two electrons per proton}\label{sec:saturate}
+
+Write $e_j$ for the atomic energy at one proton and $d=e_2-e_1$. We will use
+\begin{equation}\label{atom}
+ e_0=0,\quad e_1=-1/2,\quad -1<e_2<-1/2,\quad
+ e_j=e_2\quad(j\ge3).
+\end{equation}
+The strict upper bound is the elementary hydride variational estimate \cite{Chandra}. For example, symmetrize $e^{-a|x|-b|y|}$ with $a=1$, $b=1/4$ and take a spin singlet. With normalized one-body orbitals the overlap is $S=8(ab)^{3/2}/(a+b)^3$. With $u=a+b$, the energy is
+\[
+ \frac{(a^2+b^2)/2-a-b+ab(u^2+ab)/u^3
+       +S^2(ab-11u/16)}{1+S^2}<-1/2.
+\]
+The Coulomb integrals here follow by radial integration with angular average $1/\max(r,s)$. Strictness of the lower bound follows by evaluating the positive repulsion in the bound state. The spatial two-electron ground state is simple, positive and rotation invariant by positivity improvement of the scalar Schrödinger semigroup. It is symmetric and can be combined with the singlet. The one-electron spatial ground state is $\phi(x)=\pi^{-1/2}e^{-|x|}$. Both atomic ground spaces have a gap above them.
+
+For later use, the atomic bottom for $j\ge3$ has no eigenvector, even at threshold. Here is Lieb's multiplier argument \cite{Lieb}. If a ground eigenvector exists, the part of the Hamiltonian omitting electron $i$ is bounded below by the total energy since an electron can be sent to infinity. Multiply the equation by $w_i=\min(|x_i|,T)$, take real parts and sum in $i$. The weighted kinetic term is nonnegative. Indeed, with $r=|x|$, completion of the square with the vector field $x/r^2$ gives $\int w|\nabla f|^2\ge\int (w'/r)|f|^2$, and $\Delta w\le 2w'/r$ distributionally. Thus by Fatou's lemma,
+\[
+ j\ge\left\langle\sum_{i<h}\frac{|x_i|+|x_h|}{|x_i-x_h|}\right\rangle
+ > j(j-1)/2.
+\]
+Strictness holds off a null set. This rules out the eigenvector, and HVZ gives the last identity in \eqref{atom} by induction. We use the usual HVZ and localization results in \cite{CFKS}.
+
+\begin{lemma}\label{sat}
+For fixed $M$ as $\rho\to\infty$, and each fixed $n$,
+\begin{equation}\label{D}
+ E_Y(n)\longrightarrow
+ B_M(n)=e_1\min(n,M)+d\min((n-M)_+,M).
+\end{equation}
+For all sufficiently large $\rho$, $E_Y(n)=E_Y(2M)$ for every $n>2M$.
+\end{lemma}
+
+\begin{proof}
+For the upper bound take products of compactly supported atomic trials and send any surplus electrons to infinity. Antisymmetrization between disjoint regions preserves the expectation after normalization. For the lower bound localize each electron into balls of radius $2R$ about the nuclei or an exterior region at distance at least $R$ from all nuclei. Use a quadratic partition of unity with sine and cosine on the annuli, so that the total IMS error is $O_n(R^{-2})$. For $4R<\rho$ and a pattern with $q_i$ electrons in ball $i$, the internal operators are bounded below by $e_{q_i}$, since the localized function is antisymmetric within each group. Dropping repulsions outside the groups costs nothing. The remaining attractions cost at most $C_{M,n}/R$. Taking $R\to\infty$ with $R=o(\rho)$ proves \eqref{D}. Both slopes in \eqref{D} are strictly negative before saturation, giving uniform binding gaps through $2M$.
+
+To exclude further binding, suppose there are strictly bound sectors above $2M$ along a sequence with $\rho\to\infty$. Lieb's molecular bound $n<2Z+M=3M$ \cite{Lieb} lets us fix $n$ on a subsequence. Use normalized ground states and write $r_j=\min_i |x_j-y_i|$. Two facts about their probability distributions will be useful.
+
+First, with probability tending to one every nucleus has at least two electrons within $2R$ for any $R\to\infty$ with $R=o(\rho)$. A partition pattern failing this occupancy has an atomic energy excess of at least $-d$, while the mean excess tends to zero. On the physical event of a deficient ball every nonzero pattern is deficient there.
+
+Second, for any fixed $T$ the probability that \emph{all} $r_j\le T$ tends to zero. To see this, localize as above with growing $R$. On the event in question there are no exterior electrons and some ball has $q\ge3$. In every such pattern the expectation of the nonnegative atomic operator $A=H_{\{0\}}(q)-e_q$ on that group tends to zero, counting the norm of the pattern in the expectation. This follows by keeping the positive internal excesses in the same lower bound. If $P_\eta=\ind_{[0,\eta]}(A)$, then
+\[
+ \|\ind_{\{\max |x_j|\le T\}}P_\eta\|\longrightarrow0\qquad(\eta\downarrow0)
+\]
+on the translated group. Indeed $P_\eta$ tends strongly to zero by absence of a threshold eigenvector, and the localized $P_1$ is compact by the local Rellich theorem and the Coulomb form bound. The complement of $P_\eta$ has squared norm on the pattern at most $\langle A\rangle/\eta$. These estimates tensor with the identity on the other electrons. There are finitely many patterns, proving the assertion.
+
+Choose $T\to\infty$ sufficiently slowly that $T=o(\rho)$ and $\max r_j\ge2T$ with probability tending to one. Apply the first assertion with $R=\sqrt T$. For a smooth cutoff $\chi$ vanishing below one and equal to one above two put $f_j=\sqrt{r_j}\chi(r_j/T)$. The eigenvalue localization identity, dropping the kinetic energy of $j$ on the localized state and using $E_Y(n-1)\ge E_Y(n)$, gives
+\[
+ \sum_j\left\langle f_j^2\left(\sum_{h\ne j}|x_j-x_h|^{-1}
+ -\sum_i|x_j-y_i|^{-1}\right)\right\rangle
+ \le \tfrac12\sum_j\langle|\nabla_j f_j|^2\rangle\le C_n/T.
+\]
+One may cap $\sqrt{r_j}$ and pass to the limit by Fatou, since the negative part is bounded by $nM$. On the high-probability event above and for $r_j\ge T$, the two electrons near each $y_i$ contribute at least $2/(|x_j-y_i|+2\sqrt T)$. This leaves at least half the nuclear attraction after subtraction for large $T$. One $r_j$ exceeds or equals $2T$, so the integrand summed over $j$ is at least $1/2$. This contradicts the displayed bound. Monotonicity in $n$ now proves the lemma.
+\end{proof}
+
+\section{Exchanging whole clusters at successive scales}
+
+Let a family of $m\le M$ protons have minimum separation tending to infinity and diameter $D$. After translation, rescaling by $D$ and passing to a subsequence, the protons converge to distinct centers $z_1,\ldots,z_s$ with multiplicities $m_i$. Denote the corresponding unscaled groups by $Y_i$. For $m\ge2$, $s\ge2$, and the internal diameters are $o(D)$.
+
+\begin{lemma}\label{split}
+For $0\le n\le2m$,
+\[
+ E_Y(n)=\min_{\substack{0\le n_i\le 2m_i\\ \sum n_i=n}}
+ \left\{\sum_i E_{Y_i}(n_i)
+ +\frac1D\sum_{i<j}\frac{(m_i-n_i)(m_j-n_j)}{|z_i-z_j|}\right\}
+ +o(D^{-1}).
+\]
+\end{lemma}
+\begin{proof}
+Choose $T=o(D)$ much larger than $\sqrt D$ and all displacements of nuclei from $Dz_i$ in translated coordinates. Localize in balls of radius $2T$ about these centers as before. An exterior electron costs a fixed positive amount in the limiting allocation \eqref{D}, since a slot remains open somewhere. The same is true if some $n_i>2m_i$. Exterior attractions are $O(1/T)$ and are absorbed by that fixed gap. In the remaining patterns every cross Coulomb kernel is $D^{-1}(|z_i-z_j|^{-1}+o(1))$, uniformly. Keeping the entire internal quadratic forms gives the lower bound with IMS error $O(T^{-2})$.
+
+For the reverse inequality, take a ground state of each group in the prescribed sector. The product cutoff to the corresponding ball has squared norm $1-o(1)$ by the same localization estimate inside the group, using its fixed limiting energy cost for an exterior electron. The eigenvalue identity gives energy excess $O(T^{-2})$ after normalization. Combine these truncated states on disjoint balls and antisymmetrize. The cross terms give exactly the displayed first-order interaction up to $o(D^{-1})$.
+\end{proof}
+
+\begin{lemma}\label{cuts}
+Let $h_i$ be integers attached to distinct centers $z_i$ and suppose that for every subset $A$,
+\begin{equation}\label{cut}
+ \sum_{i\in A,\ j\notin A}\frac{h_i h_j}{|z_i-z_j|}\le0.
+\end{equation}
+Then $(\sum h_i)^2\le\sum h_i^2$. If all nonzero entries are signs and there are at least two of them, the inequality is strict.
+\end{lemma}
+\begin{proof}
+This is the hyperplane argument of \cite{OT,Goel}, with the non-strict part applied to integer weights. For $A=\{i:\nu\cdot z_i<t\}$ integrate in $t$ and average over unit vectors $\nu$. A pair's weight is multiplied by $|z_i-z_j|/2$, proving the inequality.
+
+For clarity we recall the strictness argument of \cite[Sec.~2]{Goel}. Delete zero entries. Equality forces every cut by a plane missing the points to give zero, by local constancy. Sweep a generic plane past point $i$ to obtain
+\[
+ \sum_{j\ne i}h_j\frac{\operatorname{sgn}(\nu\cdot(z_j-z_i))}{|z_i-z_j|}=0 .
+\]
+Across a direction perpendicular to a line through $i$, generic within that great circle, only the points on the line change signs in this formula. Thus in an oriented coordinate $t_j$ along any line through two or more points, $\sum_{j\ne i}h_j/(t_i-t_j)=0$ for each point on that line, summing there alone. The square of $\sum h_j/(t-t_j)$ has no simple poles, so equals $\sum 1/(t-t_j)^2$ by decay at infinity. Hence the signs at successive poles alternate, since a pair of equal signs would force a real zero between them. At the first pole the strictly decreasing alternating series for the regular part cannot vanish. This contradiction proves strictness.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{upper}]
+If the assertion fails for arbitrarily large separations, pass to a sequence with fixed offending $a,b$ by Lemma~\ref{sat}. The slope $\mu=(E_Y(b)-E_Y(a))/(b-a)$ converges. By \eqref{D} the limiting slope must be $e_1$ or $d$, and both counts belong to its closed linearity interval. Write $L=0$ or $M$ accordingly.
+
+Split at the diameter and repeat within every nonsingleton group, taking subsequences so all limiting centers and all chosen minimizing allocations in Lemma~\ref{split} are fixed at each node. At a node of size $m$ and diameter $D$ the two inherited counts minimize $E_Y(n)-\mu n$ over $[0,2m]$ up to $o(1/D)$. This holds exactly at the root. To descend, change one child's count in the expansion of either allocation, allowing the total count to change as well. The interaction changes by $O(1/D)$, so each child is within $O(1/D)$ of its own grand minimum. This is little-oh of the reciprocal of its diameter if it has more than one proton, and tends to zero at a leaf. In particular the two leaf counts belong to $\{0,1\}$ for slope $e_1$, and to $\{1,2\}$ for slope $d$.
+
+At a node let $h_i$ be the second inherited child count minus the first. Swap the allocations of children in $A$ between the two copies. Both new totals are admissible. The sums of the internal energies and of the chemical terms are unchanged. For a crossing pair the sum of the two charge products changes by $-h_i h_j$. Multiplying by $D$ and passing to the limit gives \eqref{cut}. Lemma~\ref{cuts} bounds the squared difference at the node by the sum of the squared differences at its children.
+
+It follows that $k^2$ is at most the number $s_*$ of leaves on which the counts disagree. For $k\ge2$ take a deepest node in the tree with difference of magnitude at least two. Its children have differences in $\{0,1,-1\}$, at least two nonzero. The inequality there is strict. Summing over the tree and using $k^2\equiv s_*\pmod 2$ gives $k^2+2\le s_*$. Each disagreement uses one occupied and one unoccupied slot across the two copies after subtracting the common lower endpoint at each leaf. This proves \eqref{gap}.
+\end{proof}
+
+\section{Identical local energies for opposite charges}\label{sec:response}
+
+Fix $m$ distinct sites $X_i$ in a plane and real numbers $v_i\le0$. For $v_i=0$ place one proton at $t^4X_i$. For $v_i<0$ place two protons there, separated symmetrically along a fixed in-plane direction by
+\[
+ r_i=t\left(\frac9{-4v_i}\right)^{1/4}.
+\]
+There are $M=m+\#\{i:v_i<0\}$ protons. Let
+\[
+ U(J)=\sum_{i\in J}v_i+\sum_{\{i,j\}\subset J}|X_i-X_j|^{-1},
+ \qquad f(k)=\min_{|J|=k}U(J).
+\]
+Use $\sigma=+1$ for extra electrons and $\sigma=-1$ for vacancies. Set $d_+=d$ and $d_-=-e_1$.
+
+\begin{proposition}\label{rule}
+For both signs at once and $0\le k\le m$,
+\begin{equation}\label{price}
+ E_Y(M+\sigma k)=M e_1+k d_\sigma+t^{-4} f(k)+O(t^{-5}).
+\end{equation}
+For $m<k\le M$ the excess over $M e_1+k d_\sigma$ is at least $c/t$ for large $t$, with $c>0$ depending on the fixed design.
+\end{proposition}
+
+The vacancy formula follows already from \cite[Cor.~6.1]{JL}, with a better remainder there. The important point on the other side is that the hydride can fluctuate internally. Its partner has zero total charge, so the hydride sees no electric field at dipole order from the partner's monopole. Only the neutral atom contributes at order $t^{-4}$.
+
+\begin{proof}
+We give the localization and response estimates together. Throughout this proof $m$ and the design are fixed. Ground states with at most $2M$ electrons have uniform exponential localization in each electron's distance $r$ to the nearest nucleus. Indeed, the binding gap is at least $g>0$ for all large $t$ by Lemma~\ref{sat}. On multiplying the state by a bounded Lipschitz weight $F(r)$ zero on $r\le R$,
+\[
+ (g-M/R)\|F\psi\|^2\le\tfrac12\|\,|\nabla F|\psi\|^2 .
+\]
+This follows by omitting that electron as in the proof of Lemma~\ref{sat}. Take $R>2M/g$ and multiply a fixed cutoff above $R$ by $\exp(c\min(r,T))$. Absorb the term with $c^2$ for small $c$ and let $T\to\infty$. The same proof applies to bound atomic states.
+
+Use balls of radius $\eta t$ about each proton, with $\eta$ small enough that even the doubled balls are disjoint and each radius is less than an eighth of the nearest separation. The IMS error on the ground state is exponentially small by the preceding estimate. Exterior patterns have exponentially small squared norm and uniformly bounded lower energy per unit norm by the Coulomb form bound. Within the balls the absolute cross interaction is $O(t^{-1})$. By \eqref{atom}, all allocations other than $0,1$ electrons per proton on the vacancy side, or $1,2$ on the other side, pay a fixed atomic gap. At $k=0$ each proton must carry one electron.
+
+Fix an allowed allocation. On the tensor product of the internally antisymmetric atomic spaces let $A$ be the sum of the atomic Hamiltonians with their bottom energies subtracted. Denote its ground projection by $P$, its complement by $Q$, and its inverse on the complement, extended by zero, by $G$. If all groups are empty the following energy calculation is immediate. Otherwise $A\ge g_0 Q$ with $g_0>0$ by the atomic gaps. Extend the interatomic interaction $W$ by multiplying by the indicator that all electrons are in their assigned balls. Then $\|W\|=O(t^{-1})$. For atomic net charges $q_a$ and nuclear separations $R_{ab}$ let
+\[
+ V=\sum_{a<b}q_a q_b/R_{ab}.
+\]
+Rotation invariance and Newton's shell theorem give
+\[
+ PWP=VP+O(e^{-ct}),\qquad \|QWP\|=O(t^{-2}).
+\]
+Indeed each truncated one-body density is radial, also for a hydride when both its electrons are cut off. Its total mass differs from the uncut mass by an exponentially small amount. The spin factors of the one-electron groups are spectators. For the second estimate expand each cross kernel at the nuclear centers to first order. After the constant term, the bound in norm on $P$ follows from finite atomic moments. Keeping the linear terms leaves $O(t^{-3})$ in that norm.
+
+For a unit vector written $p+q$ along $P,Q$, the $Q$ block of $A+W-V$ dominates $(1-C/t)A$. Completion of the square thus bounds its total form below by
+\[
+ -(1-C/t)^{-1}\langle Wp,GWp\rangle-O(e^{-ct}).
+\]
+In particular a pair with two charges costs at least $1/r_i-O(t^{-4})$, since all charges have one sign. For $k>m$ such a pair is unavoidable. For $k\le m$ restrict attention to at most one charge per site, as trials below have excess $O(t^{-4})$.
+
+Only a charged pair now contributes a linear term of size $t^{-2}$. For a unit $p$ in the ground space,
+\[
+ QWp=\sum_{i\in J:\,v_i<0}\epsilon_i r_i^{-2} z_i p+O(t^{-3}),
+ \qquad \epsilon_i\in\{-1,1\}.
+\]
+Here $z_i$ is the axial displacement of the \emph{neutral} atom's electron in that pair, and $J$ is the set of charged sites. In the linear expansion the coefficient of the dipole at either center is the charge of the other. This explains both the absence of a hydride excitation at this order and the change of sign with no change of magnitude. Excitations at different neutral atoms are orthogonal and belong to separate reducing subspaces for $A$. If $h=-\Delta/2-1/|x|$, direct differentiation gives
+\[
+ (h+1/2)\big[(1+|x|/2)z\phi\big]=z\phi,\qquad
+ \langle z\phi,(1+|x|/2)z\phi\rangle=9/4.
+\]
+Consequently $\langle Wp,GWp\rangle=\sum_{i\in J:v_i<0}9/(4r_i^4)+O(t^{-5})$ for every such unit $p$. For the matching upper bound subtract from $p$ the displayed linear excitation with $z_i$ replaced by $(1+|x_i'|/2)z_i$, where $x_i'$ is the neutral electron displacement. Its norm is $O(t^{-2})$. Its atomic quadratic cost is exactly the leading response sum, the cross term with $Wp$ subtracts twice that sum up to $O(t^{-5})$, and its own interaction with $W-V$ costs $O(t^{-5})$. Normalization changes no leading term. Smooth cutoffs within the balls cost exponentially little by the atomic eigenvalue identity, also for the polynomial multiples of $\phi$. Antisymmetrization now preserves this quotient. Finally $V=t^{-4}\sum_{\{i,j\}\subset J}|X_i-X_j|^{-1}+O(t^{-7})$. Minimizing over the allocations proves \eqref{price}.
+\end{proof}
+
+\begin{corollary}\label{transfer}
+If $U(J)-p|J|$ has precisely two minimizing sets with counts $l<u$, both jumps in Theorem~\ref{lower} with these $l,u$ occur for all sufficiently large $t$.
+\end{corollary}
+\begin{proof}
+For sign $\sigma$ choose the exact chord slope between $M+\sigma l$ and $M+\sigma u$. It equals $\sigma(d_\sigma+p t^{-4}+O(t^{-5}))<0$. Every other count on that side loses by a strict finite gap times $t^{-4}$ or by order $1/t$. On the opposite side the two distinct atomic slopes exclude all counts except the shared neutral sector. Lemma~\ref{sat} excludes the remaining tail.
+\end{proof}
+
+\section{How to use almost one proton per variable site}\label{sec:class}
+
+It remains to build a finite problem in Corollary~\ref{transfer}. On the variable sites take occupations $(1+s_i)/2$ with $s_i=\pm1$. Write $w_{ij}=|X_i-X_j|^{-1}$, $D_i=\sum_{j\ne i}w_{ij}$ on these sites alone. Some auxiliary sites will always be occupied. Denote their field at $i$ by $B_i$, the sum of their inverse distances to $i$. Up to a constant, four times the grand energy on the variable sites is
+\begin{equation}\label{spin}
+ F(s)+\sum_i h_i s_i,\quad F(s)=\sum_{i<j}w_{ij}s_i s_j,\quad
+ h_i=D_i+2B_i-2p+2v_i.
+\end{equation}
+Any prescribed auxiliary site can be forced to be occupied by taking its $v_i$ sufficiently negative, since the sum of all inverse distances to it is finite. A negative $v_i$ costs one extra proton. At each variable site with $v_i=0$ we use just one.
+
+The half-degree choice $p-v_i=D_i/2$ in the absence of auxiliary charges makes $h_i=0$ everywhere. This is expensive. Instead, on an even chain $1,\ldots,b$ we shall only require
+\begin{equation}\label{prefix}
+ H_b=0,\qquad \max_{0\le j\le b}|H_j|\le \tau,\qquad
+ H_j=\sum_{i=1}^j(-1)^i h_i .
+\end{equation}
+The reason is visible already for a chain with one defect. Reversing the phase of an alternating word after site $j$ changes its field energy by at most $2\tau$, irrespective of the length of the reversed interval. Many small errors of the same alternating sign would destroy this property.
+
+\begin{proposition}\label{finite}
+Fix $0<\eps,\delta<1/4$. For any $\xi>0$, for all large integers $n$ there is a planar design with positive $p$, using at most $(1+\xi)b$ protons, where $b$ is the least even integer at least $(1+\delta)n^2$. Its two minimizing sets differ in size by $k=n-2\lceil\eps n\rceil$.
+\end{proposition}
+
+We prove the proposition in three steps. We use the alternating chain and the arcsine distribution of supplementary sites from Goel \cite[Lem.~3.1]{Goel}. We spell out the stability estimates because the chain will no longer have equal spacings, and the residual field in \eqref{prefix} need not be small in absolute sum.
+
+\subsection{Cuts among the supplementary sites}
+
+Write $x_1<\cdots<x_b$ for chain coordinates with spacings $1+o(1)$ uniformly. Place one supplementary site, called a satellite, at $(x_{t_j},H)$ for each of $k$ even indices $t_j$ chosen below. Here the height $H>0$ is fixed before taking $n\to\infty$.
+
+Divide $(0,1)$ into $n$ successive cells each of mass $1/n$ for $\dd\sigma(x)=\dd x/(\pi\sqrt{x(1-x)})$. Discard $\lceil\eps n\rceil$ cells at either end. For each retained cell take $t_j$ to be the nearest even integer to $b$ times its conditional mean $a_j$, breaking ties downward. The quantile function is $\sin^2(\pi u/2)$, so the indices stay a fixed fraction of $b$ away from the ends and have gaps at least $c_\eps n$. In particular the sum of inverse distances to other satellites at any satellite is $O_\eps((\log n)/n)$.
+
+Write $\gamma=\delta/(1+\delta)$. Every cut between successive satellites satisfies
+\begin{equation}\label{arc}
+ 2\sum_{j\le r<l}\frac1{x_{t_l}-x_{t_j}}\le1-\gamma+o(1).
+\end{equation}
+Indeed, the identity behind this estimate is
+\[
+ \int_{x<z<y}\frac{\dd\sigma(x)\dd\sigma(y)}{y-x}=\frac12
+ \qquad(0<z<1).
+\]
+To verify it substitute $x=p^2/(1+p^2)$, $y=q^2/(1+q^2)$ and divide both new variables by $\sqrt{z/(1-z)}$. The integral is $4/\pi^2$ times the integral of $(q^2-p^2)^{-1}$ on $0<p<1<q$. Expansion in $p^2/q^2$ gives the sum of the reciprocal odd squares, $\pi^2/8$. Use $z$ at a cell boundary and apply Jensen's inequality separately to each pair of cells across the cut. This bounds the sum of $1/(a_l-a_j)$ by $n^2/2$. Rounding and the spacing errors change the corresponding distances after multiplication by $b$ by a uniformly vanishing relative amount. This proves \eqref{arc}.
+
+\subsection{A stability estimate for the deformed chain}
+
+\begin{lemma}\label{stable}
+For all sufficiently large fixed $H$ and all sufficiently small fixed $\tau>0$ depending on $\delta$, assume \eqref{prefix} and zero fields on the satellites. For large $n$ the only minimizers in \eqref{spin} are the alternating chain $s_i^0=(-1)^i$ with every satellite negative, and its full sign reversal.
+\end{lemma}
+
+\begin{proof}
+Put $p_i=(-1)^i s_i$ on the chain. A wall is an edge where this phase changes. Let $W$ count the walls. By summation by parts the field contribution differs from the reference by at most $2\tau W$.
+
+First consider chain interactions alone. For $1\le l<r\le b$ put
+\[
+ A_{lr}=w_{lr}-w_{l-1,r}-w_{l,r+1}+w_{l-1,r+1},
+\]
+with terms outside the chain zero. These numbers are positive. In the interior this follows by integrating $2/(y-x)^3$ over the rectangle $[x_{l-1},x_l]\times[x_r,x_{r+1}]$. At the ends it follows by monotonicity. For any fixed length $d=r-l+1\ge2$ we have uniformly
+\[
+ A_{lr}\ge (1-o(1))\,\frac{2}{d(d^2-1)}
+\]
+by the spacing assumption and the explicit difference at unit spacing (the boundary differences are larger). The excess in chain energy equals
+\[
+ \frac12\sum_{l<r} A_{lr}
+ \left[\left(\sum_{i=l}^r s_i\right)^2-
+       \left(\sum_{i=l}^r(-1)^i\right)^2\right].
+\]
+To see the identity, sum the coefficients over all intervals containing a given pair. They telescope to its inverse distance. Every bracket is nonnegative by parity. Length two alone gives at least $(2/3-o(1))W$.
+
+Choose an even $R$ with $1/(R+1)<\gamma/4$. Set aside satellites whose center index is within $R$ of an endpoint of a wall. There are at most $W$ by separation. Let $J$ count changes in the chain phase sampled at the remaining center indices in order. Each such change spans an interval containing at least one wall. If there are two or more, length two already gives at least $4/3-o(1)$ there. For a single wall and each even $2\le d\le R$, there are $d/2$ windows of length $d$ with odd lengths on either side of the wall, each contributing a bracket of four. These windows fit inside the interval, and different intervals charge disjoint terms. They yield at least
+\[
+ (1-o(1))\sum_{\substack{2\le d\le R\\ d\ {\rm even}}}\frac2{d^2-1}
+ =(1-o(1))(1-1/(R+1))
+\]
+per change. Combining this bound with weight $1-\gamma/4$ and the length-two bound with weight $\gamma/4$ gives
+\begin{equation}\label{wall}
+ F_{\rm chain}(s)-F_{\rm chain}(s^0)
+ \ge(\gamma/6-o(1))W+(1-\gamma/2-o(1))J .
+\end{equation}
+
+At satellite $j$ the field from the alternating reference chain is
+\[
+ \beta_j=\sum_{i=1}^b(-1)^i\big(H^2+(x_i-x_{t_j})^2\big)^{-1/2}.
+\]
+Uniformly in $j$ it tends to the positive number $\beta=\sum_{m\in\mathbb Z}(-1)^m(H^2+m^2)^{-1/2}$. Indeed the tails on either side are uniformly small by alternation and the central terms converge at fixed distance. For positivity insert the Laplace integral for the inverse square root. The alternating Gaussian sum is positive by Poisson summation,
+\[
+ \sum_m(-1)^m e^{-u m^2}=\sqrt{\pi/u}\sum_{a\in\mathbb Z}
+ e^{-\pi^2(a+1/2)^2/u}.
+\]
+Symmetric partial sums on the left are bounded by a constant, so dominated convergence applies with weight $u^{-1/2}e^{-uH^2}$.
+
+Replace the actual field at each satellite by $p_{t_j}\beta_j$. A wall to the right of a center contributes a phase jump times an alternating tail starting just after the wall. A wall to the left gives a tail in the opposite direction. Each tail is bounded by its first term. For each wall the nearest center therefore costs at most $2/H$ and the sum over the remaining centers is $O_\eps((\log n)/n)$ by separation. If $Q$ counts satellites with sign different from $-p_{t_j}$, the excess in mixed energy is at least
+\[
+ \beta Q-(2/H+o(1))W .
+\]
+Finally satellite pairs of opposite sign can lower the energy. Pairs touching a set-aside or mismatched satellite gain at most $o(1)(W+Q)$ altogether by the satellite row bound. Any remaining pair of opposite signs spans a change among the retained center phases. Charging the full cut immediately after the left center of each such change costs at most $(1-\gamma+o(1))J$ by \eqref{arc}. Combining with \eqref{wall} leaves an excess of at least
+\[
+ (\gamma/6-2/H-2\tau-o(1))W+(\gamma/2-o(1))J+(\beta-o(1))Q.
+\]
+Choose $\tau<\gamma/48$ and $H>48/\gamma$. Then $W=Q=0$ is necessary for minimality. The two resulting words tie by \eqref{prefix}.
+\end{proof}
+
+\subsection{Flattening the field and correcting alternating sums}
+
+\begin{proof}[Proof of Proposition~\ref{finite}]
+Fix $\tau$ as in Lemma~\ref{stable}. The height $H$ may be increased further. Take a small fixed $\theta\in(0,1/16)$. Throughout the construction let $n$ tend to infinity with these parameters fixed. We use the following spacings, with $x_1=0$:
+\begin{equation}\label{spacing}
+ x_{i+1}-x_i=1+\frac{g(i/b)}{2\log b},\qquad
+ g(u)=\log\max\{\theta(1-\theta),u(1-u)\}.
+\end{equation}
+The bounded Lipschitz function $g$ shortens the spacings more near the ends, precisely where a finite chain has a smaller electrostatic potential.
+
+Let $D_i^0$ denote the row sum on the chain alone and $K_b=2\log b+2\gamma_{\rm E}$, where $\gamma_{\rm E}$ is Euler's constant. Uniformly for $\theta\le i/b\le1-\theta$,
+\begin{equation}\label{flat}
+ D_i^0=K_b+O_\theta(1/\log b),\qquad
+ |D_{i+1}^0-D_i^0|=O_\theta(1/b).
+\end{equation}
+Indeed a distance over $j$ steps starting at $i$ in either direction equals
+\[
+ j\left(1+\frac{g(i/b)}{2\log b}+O_\theta\left(\frac{j}{b\log b}\right)\right).
+\]
+Summing reciprocals gives the sum of the two harmonic numbers of orders $i-1,b-i$, divided by $1+g(i/b)/(2\log b)$, up to $O_\theta(1/\log b)$. The harmonic sum is $K_b+\log((i/b)(1-i/b))+O_\theta(1/b)$. This proves the first formula. For the second, shifting both endpoints of a $j$-step distance by one index changes that distance by $O_\theta(j/(b\log b))$. Sum the reciprocal differences and include the two unpaired end terms.
+
+Choose $2p=K_b-\lambda$ for a small fixed $\lambda>0$. Introduce an auxiliary site at vertical distance $1/(10\log b)$ \emph{below} each chain site with $i/b$ outside $[\theta,1-\theta]$, and one at the same distance \emph{above} every satellite. Force all these sites to be occupied. Before tuning the variable sites, their fields
+\[
+ h_i^*=D_i+2B_i-2p
+\]
+are nonnegative. This follows from \eqref{flat} in the interior and the close auxiliary charge everywhere else, including the satellites. Thus any field can be reduced to zero by taking $v_i=-h_i^*/2$. Do this at every satellite and at the chain sites outside the smaller interior $[\sqrt\theta,1-\sqrt\theta]$.
+
+Split the remaining chain interval into consecutive blocks of lengths between $\lfloor b^{1/3}\rfloor$ and $2\lfloor b^{1/3}\rfloor$, merging a short remainder into the previous block. We claim that on every subinterval $I$ of any such block,
+\begin{equation}\label{small}
+ \left|\sum_{i\in I}(-1)^i h_i^*\right|
+ \le\lambda+C\sqrt\theta+C/H+o(1)
+\end{equation}
+with absolute $C$. For the chain contribution $D_i^0-2p$ use \eqref{flat} and the block length, pairing successive terms. Each auxiliary site near a chain end gives a monotone sequence of inverse distances on $I$, hence costs at most its largest term in the alternating sum. Its horizontal distance is at least $c\sqrt\theta\, b$ and there are at most $2\theta b+2$ such sites. The sequence due to each satellite or its auxiliary charge is unimodal, so it costs at most twice its maximum, before its coefficient in the field. The nearest satellite and its charge cost $O(1/H)$. Since $|I|=o(n)$ and the satellite separation is at least $c_\eps n$, all others contribute $O_\eps((\log n)/n)$. This proves \eqref{small}.
+
+Choose $\lambda$ small, then $\theta$ small and $H$ large so that the right side of \eqref{small} is at most $\tau/2$ for large $n$. On each block let $S$ be the alternating sum over the full block. When $S\ne0$, choose one index there with $(-1)^i=\operatorname{sgn}(S)$ and set $v_i=-|S|/2$. Both parities are available. This cancels the full sum exactly and changes any partial sum by at most $\tau/2$. All other sites in the block have $v_i=0$. Thus \eqref{prefix} holds and Lemma~\ref{stable} applies. The two words occupy half the chain each and either all or none of the satellites.
+
+There are $b+k$ variable sites. The auxiliary sites use at most $2(2\theta b+2+k)$ protons. Among the variable sites we add at most $2\sqrt\theta\, b+2+k+O(b^{2/3})$ second protons. The total is at most
+\[
+ (1+4\theta+2\sqrt\theta)b+o(b).
+\]
+We may take $4\theta+2\sqrt\theta<\xi$, which proves the proposition.
+\end{proof}
+
+\section{Attainment and a finite check}
+
+\begin{proof}[Proof of Theorem~\ref{lower}]
+Fix $\eps,\delta,\xi$ as in Proposition~\ref{finite}. Given $M$, take the largest integer $n$ such that $(1+\xi)b\le M$. Then
+\[
+ \frac{k}{\sqrt M}\longrightarrow
+ \frac{1-2\eps}{\sqrt{(1+\xi)(1+\delta)}} .
+\]
+If the design uses fewer than $M$ protons, add the missing number of single sites with $v_i=0$ very far from the design and from each other. In the limit each added site is occupied because $p>0$. At the original slope there were exactly two minima and a strict gap to all other sets. For sufficiently large finite distances the slope joining the two enlarged sets is as close to $p$ as desired. At that slope they remain the only minima by finiteness and the gap. Their count difference is unchanged. Applying Corollary~\ref{transfer} and sending $t$ to infinity gives both jumps. Finally take $\eps,\delta,\xi$ to zero along a sequence, increasing the lower cutoff on $M$ at each step. This proves the claim for all sufficiently large $M$.
+\end{proof}
+
+\subsection*{Verification on a small configuration}
+
+The seven-site design of Jiang and Liu \cite[Sec.~6.2]{JL} gives a small three-dimensional consequence. Take the sites in the following order, embedding axial coordinates on the first axis:
+\[
+ -1,\quad 1,\quad
+ \left(-\tfrac9{10},\tfrac{11}{10}\cos(2\pi j/3),\tfrac{11}{10}\sin(2\pi j/3)\right)
+ \ (0\le j\le2),\quad \tfrac{14}5,\quad\tfrac{21}5 .
+\]
+Set $v_1=-2/5$ and all other costs zero. For $A=\{1,2,7\}$ and $B=\{3,4,5,6,7\}$ set $p=(U(B)-U(A))/2$. The other $126$ sets lie more than $1/500$ above these two at this slope. Thus the same eight protons skip count $4$ and count $12$, at different chemical potentials. The positive ion comparison is from \cite{JL}. The hydride calculation in Proposition~\ref{rule} gives the second jump.
+
+The accompanying program encloses each inverse distance by rationals within $10^{-12}$ using integer square roots. It checks the strict comparison above, the alternating-sum correction, the interval decomposition for an irregular chain and the hydride trial energy. These finite checks are separate from the spectral and asymptotic proofs.
+
+\needspace{9\baselineskip}
+\section*{Acknowledgment}
+The author set the research objective and requested reproducible checks. Astra, an OpenAI Codex assistant, located the prior constructions, developed the saturation and cluster arguments, the two-sided response estimate and the sparse field correction, and wrote the paper and the verification code.
+
+\begin{thebibliography}{99}
+\bibitem{Chandra} S. Chandrasekhar, \href{https://adsabs.harvard.edu/pdf/1944ApJ...100..176C}{Some remarks on the negative hydrogen ion and its absorption coefficient}, Astrophys. J. \textbf{100} (1944), 176.
+\bibitem{CFKS} H. L. Cycon, R. G. Froese, W. Kirsch and B. Simon, \href{https://link.springer.com/book/9783540167587}{\emph{Schrödinger Operators}}, Springer, 1987.
+\bibitem{DML} S. Di Marino, M. Lewin and L. Nenna, \href{https://doi.org/10.1021/acs.jpca.4c06345}{Ground state energy is not always convex in the number of electrons}, J. Phys. Chem. A \textbf{128} (2024), 10697--10706.
+\bibitem{OT} S. Di Marino, M. Lewin and L. Nenna, \href{https://doi.org/10.1007/s00205-024-02080-x}{Grand-canonical optimal transport}, Arch. Ration. Mech. Anal. \textbf{249} (2025), article 12.
+\bibitem{Goel} D. Goel, Coulomb fluctuations reach $\sqrt{2N}$ with macroscopic electron jumps in positive ions, \href{https://hexagonmath.org/pdf/2612.01736v1}{Hexagon 2612.01736v1} (2026).
+\bibitem{JL} G. Jiang and X. Liu, Nonconvexity of the ground-state energy in electron number for nine fixed protons, \href{https://hexagonmath.org/pdf/2612.01926v1}{Hexagon 2612.01926v1} (2026).
+\bibitem{Lieb} E. H. Lieb, \href{https://doi.org/10.1103/PhysRevA.29.3018}{Bound on the maximum negative ionization of atoms and molecules}, Phys. Rev. A \textbf{29} (1984), 3018--3028.
+\bibitem{MA} M. Martínez González and P. W. Ayers, \href{https://doi.org/10.1021/acs.jpclett.5c03648}{Counterexamples to the convexity of the energy for Coulomb particles}, J. Phys. Chem. Lett. \textbf{17} (2026), 2524--2529.
+\bibitem{Paliwal} P. Paliwal, \href{https://github.com/betterclever/integer-charge-convexity}{Integer-charge electron-number convexity counterexamples}, review draft (2026).
+\bibitem{PPLB} J. P. Perdew, R. G. Parr, M. Levy and J. L. Balduz, Jr., \href{https://doi.org/10.1103/PhysRevLett.49.1691}{Density-functional theory for fractional particle number: derivative discontinuities of the energy}, Phys. Rev. Lett. \textbf{49} (1982), 1691--1694.
+\end{thebibliography}
+\end{document}
