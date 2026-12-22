@@ -153,7 +153,7 @@ side is the one in \cite{JL}. The second violation occurs at
 the very same geometry. The minimum at unrestricted separation
 remains open.
 
-\subsection*{What the separation assumption buys}
+\subsection*{Consequences of the separation hypothesis}
 
 Convexity in electron number underlies the fractional-charge construction of Perdew, Parr, Levy and Balduz \cite{PPLB}. Di Marino, Lewin and Nenna \cite{DML} showed that Coulomb systems with fractional nuclei can violate it. For integer charges see the molecular candidates of Martínez González and Ayers \cite{MA}, Paliwal's ten-proton construction \cite{Paliwal}, and Jiang and Liu's nine- and eight-proton examples \cite{JL}. In particular, \cite[Prop.~3.1]{JL} realizes a fixed unpriced comparison with either sign of charge.
 
@@ -346,7 +346,7 @@ If $U(J)-p|J|$ has precisely two minimizing sets with counts $l<u$, both jumps i
 For sign $\sigma$ choose the exact chord slope between $M+\sigma l$ and $M+\sigma u$. It equals $\sigma(d_\sigma+p t^{-4}+O(t^{-5}))<0$. Every other count on that side loses by a strict finite gap times $t^{-4}$ or by order $1/t$. On the opposite side the two distinct atomic slopes exclude all counts except the shared neutral sector. Lemma~\ref{sat} excludes the remaining tail.
 \end{proof}
 
-\section{How many protons does a jump require?}\label{sec:few}
+\section{Lower bounds on the proton count for a charge jump}\label{sec:few}
 
 The six leaves allowed by \eqref{gap} have very little freedom.
 Four gain a charge and two lose one. An extra proton can affect the
@@ -722,7 +722,7 @@ parity. Without a common occupied point the averaging argument in
 Lemma~\ref{oneprice} suffices. With such a point the comparison
 just completed applies.
 
-\section{How to use almost one proton per variable site}\label{sec:class}
+\section{Constructions with nearly one proton per variable site}\label{sec:class}
 
 It remains to build a finite problem in Corollary~\ref{transfer}. On the variable sites take occupations $(1+s_i)/2$ with $s_i=\pm1$. Write $w_{ij}=|X_i-X_j|^{-1}$, $D_i=\sum_{j\ne i}w_{ij}$ on these sites alone. Some auxiliary sites will always be occupied. Denote their field at $i$ by $B_i$, the sum of their inverse distances to $i$. Up to a constant, four times the grand energy on the variable sites is
 \begin{equation}\label{spin}
@@ -1427,13 +1427,7 @@ proofs.
 
 \needspace{9\baselineskip}
 \section*{Acknowledgment}
-The author set the research objective and requested reproducible
-checks of the main implications. Astra, an OpenAI Codex assistant,
-identified the related results, developed the cluster, response and
-field arguments, and drafted the paper. For this revision Astra
-developed the small-system exclusions, the variable-spacing
-construction and the calibration on prefixes, and wrote the Lean
-proofs and the finite verification programs.
+I set the research objective and requested reproducible checks of the main implications. Astra, an AI assistant from OpenAI, identified the related results, developed the cluster, response and field arguments, and drafted the paper. For this revision Astra developed the small-system exclusions, the variable-spacing construction and the calibration on prefixes, and wrote the Lean proofs and the finite verification programs.
 
 \begin{thebibliography}{99}
 \bibitem{Chandra} S. Chandrasekhar, \href{https://adsabs.harvard.edu/pdf/1944ApJ...100..176C}{Some remarks on the negative hydrogen ion and its absorption coefficient}, Astrophys. J. \textbf{100} (1944), 176.
