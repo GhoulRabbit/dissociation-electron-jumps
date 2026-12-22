@@ -33,23 +33,25 @@ footer{margin-top:2.6rem;overflow-wrap:anywhere;border-top:1px solid #bdcdc8;pad
 li{margin:.4rem 0}li span{color:#526861;white-space:nowrap;font: .85rem system-ui}
 code{font-size:.9em}blockquote{margin:1rem 0;padding-left:1.2rem;border-left:2px solid #95b5ac}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Sharp electron-number jumps for dissociating proton systems","author":{"@type":"Person","name":"Zirun Nie","affiliation":{"@type":"CollegeOrUniversity","name":"Qiuzhen College, Tsinghua University"}},"url":"https://ghoulrabbit.github.io/dissociation-electron-jumps/","version":"2.0","datePublished":"2026-12-19","dateModified":"2026-12-22","description":"Electron-number convexity at dissociation. Eight protons are necessary and sufficient for a jump. The sharp width is asymptotic to √M for both signs. Goel’s 4N-proton construction scale improves to O(N log³ N) integer coordinates. Includes Lean 4 and exact interval checks.","encoding":{"@type":"MediaObject","contentUrl":"https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf","encodingFormat":"application/pdf"},"keywords":["electron-number convexity","minimum number of protons","grand-canonical optimal transport","Coulomb fluctuations","positive ions","hydride","Goel Open Question 2","integer coordinates","电子数凸性","质子最小数目"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Sharp electron-number jumps for dissociating proton systems","author":{"@type":"Person","name":"Zirun Nie","affiliation":{"@type":"CollegeOrUniversity","name":"Qiuzhen College, Tsinghua University"}},"url":"https://ghoulrabbit.github.io/dissociation-electron-jumps/","version":"2.1","datePublished":"2026-12-19","dateModified":"2026-12-23","description":"Electron-number convexity at dissociation. Eight protons are necessary and sufficient for a jump. The sharp width is asymptotic to √M for both signs. Goel’s 4N-proton construction scale improves to O(N log³ N) integer coordinates. Includes Lean 4 and exact interval checks.","encoding":{"@type":"MediaObject","contentUrl":"https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf","encodingFormat":"application/pdf"},"keywords":["electron-number convexity","minimum number of protons","grand-canonical optimal transport","Coulomb fluctuations","positive ions","hydride","Goel Open Question 2","integer coordinates","电子数凸性","质子最小数目"]}</script>
 </head>
 <body><main>
 <header>
-<div class="series">Mathematical physics · Preprint 2.0</div>
+<div class="series">Mathematical physics · Preprint 2.1</div>
 <h1>Sharp electron-number jumps for dissociating proton systems</h1>
-<p>Zirun Nie · Qiuzhen College, Tsinghua University<br>22 December 2026</p>
+<p>Zirun Nie · Qiuzhen College, Tsinghua University<br>23 December 2026</p>
 </header>
 <nav aria-label="Paper and verification">
 <a href="paper.pdf">Read the paper</a>
 <a href="paper.tex">Source</a>
-<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0">Version 2.0</a>
-<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/lean/README.md">Lean proofs</a>
+<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.1">Version 2.1</a>
+<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.1/lean/README.md">Lean proofs</a>
 <a href="checks.txt">Exact checks</a>
 </nav>
 <h2>Minimum proton count for failure of electron-number convexity</h2><p>How few protons can break convexity in the number of electrons?</p>
-<p><strong>Eight at complete dissociation.</strong> Keep the number of fixed protons constant and send the shortest separation to infinity. With at most seven protons the energy is eventually strictly convex through twice the proton count. The eight-proton geometry of <a href="https://hexagonmath.org/pdf/2612.01926v1">Jiang and Liu</a> skips electron numbers 4 and 12 at different chemical potentials. For unrestricted separations the minimum remains open.</p>
+<p><strong>Eight at complete dissociation.</strong> Keep the number of fixed protons constant and send the shortest separation to infinity. With at most seven protons the energy is eventually strictly convex through twice the proton count. The eight-proton construction of <a href="https://hexagonmath.org/pdf/2612.01926v1">Jiang and Liu</a> skips 4 electrons. We prove that the same geometry also skips 12 at a second negative chemical potential. For unrestricted separations the minimum remains open.</p>
+<h2>Optimal spacing within the first pair</h2>
+<p>With the seven centers fixed, changing the distance within the first pair increases the leading defect at both 4 and 12 electrons. The unique optimum occurs at the crossing of two four-site energies. The optimal price lies between 0.3941629304 and 0.3941629305. Increasing the distance by about 0.37% more than doubles both defects for sufficiently large outer scales.</p>
 <h2>Bounds on electron jumps</h2>
 <p>For M protons the largest width at dissociation is asymptotic to √M. A single sequence of planar geometries achieves the leading constant on both sides of neutrality. Exchanging whole clusters at each scale gives the upper bound. The question for general nuclear potentials remains open.</p>
 <h2>Integer coordinates for large jumps</h2>
@@ -65,16 +67,17 @@ code{font-size:.9em}blockquote{margin:1rem 0;padding-left:1.2rem;border-left:2px
 <li><a href="paper.pdf#page=14">The common occupied point</a> <span>p. 14</span></li>
 <li><a href="paper.pdf#page=16">Integer subdivision and the curvature bound</a> <span>p. 16</span></li>
 <li><a href="paper.pdf#page=23">Attainment and the eight-proton example</a> <span>p. 23</span></li>
-<li><a href="paper.pdf#page=24">Prefix tuning</a> <span>p. 24</span></li>
-<li><a href="paper.pdf#page=25">Shorter spacings near supplementary sites</a> <span>p. 25</span></li>
-<li><a href="paper.pdf#page=28">Restricted quantum energies</a> <span>p. 28</span></li>
-<li><a href="paper.pdf#page=32">Exact chord and scope of verification</a> <span>p. 32</span></li>
+<li><a href="paper.pdf#page=24">The optimal price and its exact interval</a> <span>p. 24</span></li>
+<li><a href="paper.pdf#page=26">Prefix tuning and local changes of spacing</a> <span>p. 26</span></li>
+<li><a href="paper.pdf#page=30">Restricted quantum energies</a> <span>p. 30</span></li>
+<li><a href="paper.pdf#page=32">Comparison with the unrestricted molecule</a> <span>p. 32</span></li>
+<li><a href="paper.pdf#page=34">Exact chord and scope of verification</a> <span>p. 34</span></li>
 </ul>
 <h2>Verification</h2>
-<p>The <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/oneprice.py">rational exclusion</a> and <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/Seven.cs">checked integer exclusion</a> enter the minimum proof. The <a href="lean/verification.txt">Lean audit</a> covers 40 modules with explicit hypotheses. Spectral and geometric inputs and asymptotic estimates are proved in the text. The <a href="https://codeload.github.com/GhoulRabbit/dissociation-electron-jumps/zip/refs/tags/v2.0">source archive</a> includes reproduction instructions and a <a href="SHA256SUMS">manifest</a>.</p>
+<p>The <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.1/oneprice.py">rational exclusion</a> and <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.1/Seven.cs">checked integer exclusion</a> enter the minimum proof. The <a href="lean/verification.txt">Lean audit</a> covers 60 proof modules. The <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.1/lean/Coulomb/OctetOptimal.lean">seven-center price comparison</a> is verified from the coordinates. The two molecular defects are compared under the spectral estimates proved in the text. The <a href="https://codeload.github.com/GhoulRabbit/dissociation-electron-jumps/zip/refs/tags/v2.1">source archive</a> includes reproduction instructions and a <a href="SHA256SUMS">manifest</a>.</p>
 <section lang="zh"><h2>电子数凸性失效所需的最少质子数</h2><p>固定质子体系解离时，电子数凸性最少要几个质子才会失效？</p>
-<p>在固定质子数、最小核间距趋于无穷的条件下，电子数凸性出现破坏最少需要八个质子。七个以内，对所有内点都得到严格凸性和与直径倒数成正比的下界。沿用 Jiang 和 Liu 的八质子构型，同一几何在电子数为 4 和 12 时都有违反。任意核间距时的最小数目仍然开放。大体系在中性两侧都达到平方根渐近上界。对 Goel 的整数坐标问题，保留原精度只需 O(N log³ N)，另可把跳跃宽度与 √(2N) 的差缩到 O(log N)。</p></section>
-<footer><p>Zirun Nie (2026). Sharp electron-number jumps for dissociating proton systems. Version 2.0, 22 December 2026. <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0">v2.0</a></p>
-<p><a href="CITATION.cff">Citation file</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">v1.0, 19 December 2026</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps">Repository</a></p>
+<p>在固定质子数、最小核间距趋于无穷的条件下，电子数凸性出现破坏最少需要八个质子。七个以内，对所有内点都得到严格凸性和与直径倒数成正比的下界。沿用 Jiang 和 Liu 的八质子构型，同一构型在电子数为 4 和 12 时都违反凸性。固定七个中心，把第一对质子的距离增大约 0.37%，在相同且充分大的外部尺度下，两处违反凸性的幅度都超过原来的两倍。任意核间距时的最小数目仍然开放。大体系在中性两侧都达到平方根渐近上界。对 Goel 的整数坐标问题，保留原精度只需 O(N log³ N)，另可把跳跃宽度与 √(2N) 的差缩到 O(log N)。</p></section>
+<footer><p>Zirun Nie (2026). Sharp electron-number jumps for dissociating proton systems. Version 2.1, 23 December 2026. <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.1">v2.1</a></p>
+<p><a href="CITATION.cff">Citation file</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0">v2.0, 22 December 2026</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">v1.0, 19 December 2026</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps">Repository</a></p>
 <p>I set the objective and requested reproducible checks. Astra, an AI assistant from OpenAI, developed the arguments and wrote the manuscript, Lean proofs and verification programs. See the paper for the acknowledgment.</p></footer>
 </main></body></html>

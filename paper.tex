@@ -30,11 +30,11 @@
 {\fontsize{19bp}{23bp}\selectfont\bfseries Sharp electron-number jumps for\\ dissociating proton systems\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 2.0, 22 December 2026
+\vspace{3pt}Version 2.1, 23 December 2026
 \end{center}
 
 \noindent\textbf{Abstract.}
-The largest ground-state electron-number jump attainable with $M$ widely separated protons is asymptotic to $\sqrt M$. The same planar configurations attain this asymptotic on both sides of neutrality. Separation tends to infinity at fixed $M$ before $M$ grows. Exchanging whole clusters at each scale gives an upper bound stable under errors of order the inverse diameter. The least number of protons admitting a jump at arbitrarily large separation is eight, on either side of neutrality. The lower bound on this number uses two finite interval exclusions. Both constructions at complete dissociation use the same polarization energy for either charge sign. We also address the coordinate question of Goel for ions with $4N$ protons. Integer coordinates of size $O(N(\log N)^3)$ suffice for a jump of width $\sqrt{2N}(1-O(1/\log N))$ centered at $N$. With polynomial coordinates the additive loss in width can be reduced to $O(\log N)$. We shorten the chain near each supplementary site to offset the cost of a phase change, then tune exact quantum energies on initial segments so that approximation errors are paid only at changes of phase.
+The largest ground-state electron-number jump attainable with $M$ widely separated protons is asymptotic to $\sqrt M$. The same planar configurations attain this asymptotic on both sides of neutrality. Separation tends to infinity at fixed $M$ before $M$ grows. Exchanging whole clusters at each scale gives an upper bound stable under errors of order the inverse diameter. The least number of protons admitting a jump at arbitrarily large separation is eight, on either side of neutrality. The lower bound on this number uses two finite interval exclusions. In the eight-proton example, optimizing the separation within one pair more than doubles the leading convexity defect for both signs. Both constructions at complete dissociation use the same polarization energy for either charge sign. We also address the coordinate question of Goel for ions with $4N$ protons. Integer coordinates of size $O(N(\log N)^3)$ suffice for a jump of width $\sqrt{2N}(1-O(1/\log N))$ centered at $N$. With polynomial coordinates the additive loss in width can be reduced to $O(\log N)$. We shorten the chain near each supplementary site to offset the cost of a phase change, then tune exact quantum energies on initial segments so that approximation errors are paid only at changes of phase.
 
 \section{Charge jumps at dissociation}
 
@@ -862,7 +862,7 @@ There are $b+k$ variable sites. The auxiliary sites use at most $2(2\theta b+2+k
 We may take $4\theta+2\sqrt\theta<\xi$, which proves the proposition.
 \end{proof}
 
-\section{Attainment and a finite check}
+\section{Attainment of the jump bound and the proton minimum}
 
 \begin{proof}[Proof of Theorem~\ref{lower}]
 Fix $\eps,\delta,\xi$ as in Proposition~\ref{finite}. Given $M$, take the largest integer $n$ such that $(1+\xi)b\le M$. Then
@@ -873,29 +873,160 @@ Fix $\eps,\delta,\xi$ as in Proposition~\ref{finite}. Given $M$, take the larges
 If the design uses fewer than $M$ protons, add the missing number of single sites with $v_i=0$ very far from the design and from each other. In the limit each added site is occupied because $p>0$. At the original slope there were exactly two minima and a strict gap to all other sets. For sufficiently large finite distances the slope joining the two enlarged sets is as close to $p$ as desired. At that slope they remain the only minima by finiteness and the gap. Their count difference is unchanged. Applying Corollary~\ref{transfer} and sending $t$ to infinity gives both jumps. Finally take $\eps,\delta,\xi$ to zero along a sequence, increasing the lower cutoff on $M$ at each step. This proves the claim for all sufficiently large $M$.
 \end{proof}
 
-\subsection{Eight protons}\label{sec:eight}
+\subsection{The separation within the proton pair}\label{sec:eight}
+
+The eight-proton example uses the seven centers of Jiang and Liu
+\cite[Sec.~6.2]{JL}. Their choice gives a violation at four electrons.
+We keep the centers fixed and vary the distance within the pair.
+A small change in this distance more than doubles the leading
+violation at both four and twelve electrons.
+
+In order, the centers are
+\[
+ (-1,0,0),\quad (1,0,0),\quad
+ \left(-\tfrac9{10},\tfrac{11}{10}\cos(2\pi j/3),\tfrac{11}{10}\sin(2\pi j/3)\right)
+ \quad(0\le j\le2),
+\]
+followed by $(14/5,0,0)$ and $(21/5,0,0)$. Write $W(S)$ for the sum
+of the inverse distances over unordered pairs of centers in $S$.
+For a real parameter $v$ set
+\[
+ U_v(S)=W(S)-v\ind_{\{1\in S\}},\qquad
+ f_v(k)=\min_{|S|=k} U_v(S),\qquad
+ D(v)=2f_v(4)-f_v(3)-f_v(5).
+\]
+For $v>0$ let $Y_v(t)$ be the configuration from
+Section~\ref{sec:response} with $v_1=-v$ and the other costs zero.
+The first center, scaled by $t^4$, is the midpoint of two protons
+on the first axis at distance $r_v=t(9/(4v))^{1/4}$ from one
+another. For large $t$ this is the minimum separation. Write
+\[
+ D_n(Y)=2E_Y(n)-E_Y(n-1)-E_Y(n+1).
+\]
+Proposition~\ref{rule} gives, for each fixed $v>0$,
+\begin{equation}\label{octetlimit}
+ t^4 D_n(Y_v(t))=D(v)+O(t^{-1}),\qquad n=4,12 .
+\end{equation}
+The second differences in Theorem~\ref{minimum} have the opposite sign.
+
+The choice of $v$ is governed by two competing four-site sets. In
+general, for a single adjustable site, the minimum at any count is
+the lesser of a constant and an affine function of slope $-1$.
+If the two terms at the middle count cross at $v_*$, the defect is
+nondecreasing up to $v_*$ and nonincreasing thereafter. Indeed, on
+the left the middle value is constant and the two neighboring values
+are nonincreasing. On the right add $v$ to all three values. This
+leaves the defect unchanged, makes the middle value constant, and
+makes both neighbors nondecreasing.
+
+Put
+\[
+\begin{aligned}
+ A&=\{1,2,7\},& B&=\{3,4,5,6,7\},\\
+ C&=\{1,3,6,7\},& F&=\{2,3,4,7\},
+\end{aligned}
+\]
+and abbreviate their respective $W$-values by $a,b,c,f$. Define
+\[
+ v_- = a+b-2f,\qquad v_+=2c-a-b,\qquad
+ v_* = c-f = \tfrac12(v_-+v_+).
+\]
+
+\begin{proposition}\label{octet}
+The condition $D(v)>0$ is equivalent to $v_-<v<v_+$. On the closed
+interval $[v_-,v_+]$ one has
+\[
+ D(v)=\min\{v-v_-,\,v_+-v\}.
+\]
+In the open interval, $A$ and $B$ are the only minimizing sets at
+price $p_v=(b-a+v)/2$. The unique maximum of $D$ on $\RR$ and the
+unique maximum of $D(v)/v$ on $v>0$ occur at $v_*$. In particular,
+\[
+ 0.3941629304<v_*<0.3941629305,\qquad
+ 0.0116348701<D(v_*)<0.0116348703 .
+\]
+\end{proposition}
+
+\begin{proof}
+Measure twice the vertical difference from the line through $A$ and
+$B$ at each subset $S$. For $k=|S|$ this gives
+\[
+ H_v(S)=2U_v(S)+(k-5)(a-v)+(3-k)b.
+\]
+On the three rotations of $C$ about the first axis it equals $v_+-v$.
+On the three rotations of $F$ it equals $v-v_-$. For the remaining
+$120$ sets, after omitting $A$ and $B$, we use the bounds
+\begin{equation}\label{octetcheck}
+ H_{0.382}(S)>0.016,\qquad H_{0.406}(S)>0.016.
+\end{equation}
+They hold throughout this larger interval by affinity in $v$.
+
+Here are details of the finite comparison. For squared distance $s$,
+take the integer $j$ with $j^2s\le 10^{24}<(j+1)^2s$. The contribution
+to $10^{12}W$ lies between $j$ and $j+1$. The sums of the lower
+endpoints for $A,B,C,F$, in that order, are
+\[
+ 1004807692307,\quad3641081376624,\quad2525843434785,\quad2131680504343.
+\]
+The corresponding errors are at most $3,10,6,6$. These bounds give
+\[
+ 0.3825280602<v_-<0.3825280603,\qquad
+ 0.4057978006<v_+<0.4057978007 .
+\]
+For each of the two prices in \eqref{octetcheck}, substituting lower
+endpoints throughout $10^{12}H_v(S)$ gives at least $17\,000\,000\,000$
+on the $120$ sets. The terms involving $a$ and $b$ can decrease this by
+at most $5\cdot3+4\cdot10=55$. This proves \eqref{octetcheck}.
+
+Thus on $[v_-,v_+]$ the line supports the sector minima at $3$ and $5$.
+At $4$ the smaller of the two displayed losses is at most
+$(v_+-v_-)/2<0.012$, so one of the two rotation classes attains
+the minimum. This proves the formula and strictness in the interior.
+For $v\le v_-$ the four-site value is bounded above by $f$, its value
+at $v_-$. The neighboring minima can only increase. For $v\ge v_+$
+apply the same comparison to $f_v(k)+v$, using $c$ at $4$. Hence the
+defect is nonpositive outside the interval. Inside it, division by
+$v$ gives $1-v_-/v$ up to $v_*$ and $v_+/v-1$ thereafter. Both
+maximizers are therefore unique. The numerical bounds follow from
+the same four sums.
+\end{proof}
 
 \begin{proof}[Attainment in Theorem~\ref{minimum}]
-The seven-site design of Jiang and Liu \cite[Sec.~6.2]{JL} gives a small three-dimensional consequence. Take the sites in the following order, embedding axial coordinates on the first axis:
+The original price $2/5$ gives $0.0057978006<D(2/5)<0.0057978007$.
+For $v=v_*$ the distance $r_v$ increases by between $0.36\%$ and
+$0.37\%$ at fixed $t$. By \eqref{octetlimit} and
+Proposition~\ref{octet}, for all sufficiently large $t$,
 \[
- -1,\quad 1,\quad
- \left(-\tfrac9{10},\tfrac{11}{10}\cos(2\pi j/3),\tfrac{11}{10}\sin(2\pi j/3)\right)
- \ (0\le j\le2),\quad \tfrac{14}5,\quad\tfrac{21}5 .
+ D_n(Y_{v_*}(t))>2D_n(Y_{2/5}(t))>0\qquad(n=4,12).
 \]
-Set $v_1=-2/5$ and all other costs zero. For $A=\{1,2,7\}$ and $B=\{3,4,5,6,7\}$ set $p=(U(B)-U(A))/2$. The other $126$ sets lie more than $1/500$ above these two at this slope. Thus the same eight protons skip count $4$ and count $12$, at different chemical potentials. The positive ion comparison is from \cite{JL}. The hydride calculation in Proposition~\ref{rule} gives the second jump.\end{proof}
+Corollary~\ref{transfer} gives the minimizing pairs $\{3,5\}$ and
+$\{11,13\}$ at distinct negative chemical potentials. This holds at
+each fixed price in the open interval. At the optimal price, writing
+$Y=Y_{v_*}(t)$, we also have
+\[
+ \rho(Y)^4D_n(Y)>\frac{33}{500},\qquad
+ \diam(Y)D_n(Y)>\frac{3}{50}\qquad(n=4,12)
+\]
+for all large $t$. Indeed $\rho(Y)^4/t^4=9/(4v_*)$ and the span of
+the first and last centers is $26t^4/5$. Thus the same choice of $v$
+maximizes the leading defect in units of either $t^{-4}$ or $\rho^{-4}$
+within this family.
+\end{proof}
 
-The accompanying program encloses each inverse distance by rationals within $10^{-12}$ using integer square roots. It checks the strict comparison above, the alternating-sum correction, the interval decomposition for an irregular chain and the hydride trial energy. These finite checks are separate from the spectral and asymptotic proofs.
+The accompanying program also checks the alternating-sum correction,
+the interval decomposition for an irregular chain and the hydride
+trial energy. The spectral estimates used in \eqref{octetlimit} are
+proved in Section~\ref{sec:response}.
 
 \section{Integer coordinates and an error per cut}\label{sec:integer}
 
-An entrywise approximation to the price of an electron looks expensive.
 Suppose there are $m$ sites and each price has error $e$ in the units
 of the discrete problem. A bound of $me$ for the energy error would
 require very fine control even to distinguish two configurations
 differing at one site. At an alternating minimizer, however, reversing
 the phase on a long interval produces only two defects. We shall tune
 the \emph{energy difference on each prefix}, including the entire
-quantum correction. The error will then be charged to defects.
+quantum correction. The resulting error is proportional to the number of defects.
 
 \subsection{A finite balancing principle}\label{sec:balance}
 
@@ -1380,7 +1511,7 @@ There are two kinds of verification in the accompanying source.
 The interval exclusions in Section~\ref{sec:few} enter the proof
 of Theorem~\ref{minimum}. They use exact rationals in
 \texttt{oneprice.py} and checked integer arithmetic in
-\texttt{Seven.cs}. The strict eight-proton comparison is checked in
+\texttt{Seven.cs}. The price comparisons in Proposition~\ref{octet} are checked in
 \texttt{check.py}. The remaining examples in that file and the
 $16\,344$ words in \texttt{check\_dimer.py} are tests. In particular
 the artificial interactions in the latter test have no spectral
@@ -1421,13 +1552,26 @@ construction of these inputs are proved in the text.
 For Theorem~\ref{minimum}, \texttt{small\_candidates} narrows the
 counts allowed by the general bound, and \texttt{strict\_difference}
 proves the quantitative chord implication. The geometric reduction
-and the programs for the exclusions are separate from the Lean
-proofs.
+and the two exclusion programs are separate from the Lean proofs.
+\item
+For the eight-proton construction,
+\texttt{Octet.defect\_iff} and \texttt{Octet.optimal} prove the
+exact price interval and uniqueness in Proposition~\ref{octet}.
+The argument starts with the three-dimensional coordinates and
+checks the inverse distances and all competing subsets.
+The theorem \texttt{Octet.relative\_optimal} treats the normalization
+by the nearest distance. Given the two atomic slopes, the trial
+and localization bounds on individual allocations, and saturation,
+\texttt{Octet.quantitative} gives both exact pairs and both intrinsic
+bounds. Under the same inputs at the two prices,
+\texttt{Octet.simultaneous\_improvement} proves the factor of two.
+These limit statements use positive integer scales. The spectral
+estimates and the extension to real scales are proved in the text.
 \end{itemize}
 
 \needspace{9\baselineskip}
 \section*{Acknowledgment}
-I set the research objective and requested reproducible checks of the main implications. Astra, an AI assistant from OpenAI, identified the related results, developed the cluster, response and field arguments, and drafted the paper. For this revision Astra developed the small-system exclusions, the variable-spacing construction and the calibration on prefixes, and wrote the Lean proofs and the finite verification programs.
+I set the research objective and requested reproducible checks of the main implications. Astra, an AI assistant from OpenAI, identified the related results, developed the cluster, response and field arguments, and drafted the paper. For version 2.0 Astra developed the small-system exclusions, the variable-spacing construction and the calibration on prefixes, and wrote the Lean proofs and the finite verification programs. For version 2.1 Astra optimized the separation within the pair and formalized the price comparison and its implications for the two charge sectors.
 
 \begin{thebibliography}{99}
 \bibitem{Chandra} S. Chandrasekhar, \href{https://adsabs.harvard.edu/pdf/1944ApJ...100..176C}{Some remarks on the negative hydrogen ion and its absorption coefficient}, Astrophys. J. \textbf{100} (1944), 176.

@@ -18,7 +18,7 @@ def names(text):
             ns.append(line.split()[1])
         elif line.startswith('end ') and ns and line.split()[1] == ns[-1]:
             ns.pop()
-        m = re.match(r"^(?:@\[[^\]]+\]\s+)?(?:noncomputable )?(theorem|lemma|def|abbrev)\s+([^\s:(\[{]+)", line)
+        m = re.match(r"^(?:@\[[^\]]+\]\s+)?(?:noncomputable )?(theorem|lemma|def|abbrev|structure)\s+([^\s:(\[{]+)", line)
         if m:
             result.append((m[1], '.'.join([*ns, m[2]])))
     return result
@@ -117,6 +117,25 @@ def main():
                     "Coulomb.strict_difference",
                     "Coulomb.small_candidates",
                     "Coulomb.boundary_convexity",
+                    "Coulomb.Octet.per_edge",
+                    "Coulomb.Octet.other_scores",
+                    "Coulomb.Octet.normalized_limit",
+                    "Coulomb.Octet.pair_distance",
+                    "Coulomb.Octet.endpoints",
+                    "Coulomb.Octet.uniform_gap",
+                    "Coulomb.Octet.strict_iff",
+                    "Coulomb.Octet.exposed_pair",
+                    "Coulomb.Octet.defect_formula",
+                    "Coulomb.Octet.defect_iff",
+                    "Coulomb.Octet.optimal",
+                    "Coulomb.Octet.relative_optimal",
+                    "Coulomb.Octet.doubled",
+                    "Coulomb.Octet.nearest",
+                    "Coulomb.Octet.CellEstimates.profile",
+                    "Coulomb.Octet.attainment",
+                    "Coulomb.Octet.quantitative",
+                    "Coulomb.Octet.radius_change",
+                    "Coulomb.Octet.simultaneous_improvement",
                     ):
                 if expected.get(required) != "theorem":
                     raise ValueError("Required theorem missing: " + required)
@@ -163,7 +182,7 @@ def main():
     for name in sorted(checked, key=lambda n: (n == "Coulomb", n)):
         report.extend(checked[name])
     report.extend(["", f"{len(checked)-1} proof modules and one aggregate import passed.",
-                   f"{counts['theorems']} theorems, {counts['definitions']} definitions and abbreviations.", "Exit status 0."])
+                   f"{counts['theorems']} theorems, {counts['definitions']} definitions, structures and abbreviations.", "Exit status 0."])
     if any(p.read_bytes() != data for p, data in captured.items()) or set(
             root.glob("Coulomb/**/*.lean")) | {root/"Coulomb.lean"} != set(captured):
         raise RuntimeError("Lean sources were changed while compiling")

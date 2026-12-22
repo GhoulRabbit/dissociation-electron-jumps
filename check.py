@@ -34,6 +34,49 @@ def seven():
     assert len(gaps)==126 and min(gaps)>F(1,500)
     print('Eight protons: 126 competitors, certified gap > 1/500.')
 
+    # Single adjustable site, Proposition 7.1. Distances are exact rationals
+    # after squaring. The rotations are checked by distance multisets.
+    C,F0=(1,3,6,7),(2,3,4,7)
+    ring1=[(1,i,6,7) for i in (3,4,5)]
+    ring2=[(2,i,j,7) for i,j in combinations((3,4,5),2)]
+    def squares(S):
+        return sorted(sum(c*(a-b)**2 for c,a,b in zip([1,1,3],X[i-1],X[j-1]))
+                      for i,j in combinations(S,2))
+    assert all(squares(S)==squares(C) for S in ring1)
+    assert all(squares(S)==squares(F0) for S in ring2)
+    def bare(S):
+        return sum((W[e]*d for e in combinations(S,2)),F(0))
+    a,b,c,f=map(bare,(A,B,C,F0))
+    assert (a,b,c,f)==(1004807692307,3641081376624,2525843434785,2131680504343)
+    rest=[S for m in range(8) for S in combinations(range(1,8),m)
+          if S not in (A,B) and S not in ring1 and S not in ring2]
+    assert len(rest)==120
+    def loss(S,q):
+        k=len(S)
+        return 2*(bare(S)-q*(1 in S))+(k-5)*(a-q)+(3-k)*b
+    for q in (382000000000,406000000000):
+        lb=min(loss(S,q) for S in rest)
+        assert lb>=17000000000 and lb-55>F('0.016')*d
+    lower=(a+b-2*(f+6),a+3+b+10-2*f)
+    upper=(2*c-a-3-b-10,2*(c+6)-a-b)
+    best=(c-f-6,c+6-f)
+    def inside(pair,u,v):
+        return F(u)*d<pair[0]<=pair[1]<F(v)*d
+    assert inside(lower,'0.3825280602','0.3825280603')
+    assert inside(upper,'0.4057978006','0.4057978007')
+    assert inside(best,'0.3941629304','0.3941629305')
+    old=tuple(y-F(2,5)*d for y in upper)
+    top=((upper[0]-lower[1])/2,(upper[1]-lower[0])/2)
+    assert inside(old,'0.0057978006','0.0057978007')
+    assert inside(top,'0.0116348701','0.0116348703')
+    assert 2*old[1]<top[0]
+    assert F('1.0036')**4*best[1]<F(2,5)*d<F('1.0037')**4*best[0]
+    assert F(9,4)*top[0]/best[1]>F(33,500)
+    assert F(26,5)*top[0]/d>F(3,50)
+    print('Price interval: 120 strict competitors and two rotation classes of three.')
+    print('Optimal price in (0.3941629304, 0.3941629305).')
+    print('Optimized defect in (0.0116348701, 0.0116348703), more than twice the original.')
+
 def windows():
     # Nonuniform rational spacings, one-based indices, ends truncated.
     x = [0]

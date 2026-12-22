@@ -1,5 +1,8 @@
 Hydride trial: -323247/631072
 Eight protons: 126 competitors, certified gap > 1/500.
+Price interval: 120 strict competitors and two rotation classes of three.
+Optimal price in (0.3941629304, 0.3941629305).
+Optimized defect in (0.0116348701, 0.0116348703), more than twice the original.
 Irregular chain: 512 words.
 Block corrections: 6561 inputs.
 All exact checks passed.
