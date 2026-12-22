@@ -48,14 +48,14 @@ code{font-size:.9em}blockquote{margin:1rem 0;padding-left:1.2rem;border-left:2px
 <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/lean/README.md">Lean proofs</a>
 <a href="checks.txt">Exact checks</a>
 </nav>
-<h2>How few protons can break convexity in the number of electrons?</h2>
+<h2>Minimum proton count for failure of electron-number convexity</h2><p>How few protons can break convexity in the number of electrons?</p>
 <p><strong>Eight at complete dissociation.</strong> Keep the number of fixed protons constant and send the shortest separation to infinity. With at most seven protons the energy is eventually strictly convex through twice the proton count. The eight-proton geometry of <a href="https://hexagonmath.org/pdf/2612.01926v1">Jiang and Liu</a> skips electron numbers 4 and 12 at different chemical potentials. For unrestricted separations the minimum remains open.</p>
-<h2>How large can a jump be?</h2>
+<h2>Bounds on electron jumps</h2>
 <p>For M protons the largest width at dissociation is asymptotic to √M. A single sequence of planar geometries achieves the leading constant on both sides of neutrality. Exchanging whole clusters at each scale gives the upper bound. The question for general nuclear potentials remains open.</p>
 <h2>Integer coordinates for large jumps</h2>
 <p>For <a href="https://github.com/david44hello/paper_coulomb-fluctuations-positive-ions/tree/42bbefcb55acab721d22e8d28317b3a6fc96f1ca">Dave Goel’s Open Question 2</a>, 4N protons on a planar integer lattice suffice for a jump centered at N with width √(2N) (1 − O(1/log N)) and coordinates O(N log³ N). Another choice achieves width √(2N) − O(log N) with coordinates O(N<sup>5/2</sup> / log³ N).</p>
 <p>A denser chain around each supplementary site pays for changes of phase. Tuning the exact restricted quantum energies on prefixes controls errors independently of the lengths between changes.</p>
-<h2>Inside the paper</h2>
+<h2>Main results</h2>
 <ul>
 <li><a href="paper.pdf#page=2">Jump bound and matching asymptotic law</a> <span>p. 2</span></li>
 <li><a href="paper.pdf#page=3">Integer coordinates and the minimum of eight</a> <span>p. 3</span></li>
@@ -72,9 +72,9 @@ code{font-size:.9em}blockquote{margin:1rem 0;padding-left:1.2rem;border-left:2px
 </ul>
 <h2>Verification</h2>
 <p>The <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/oneprice.py">rational exclusion</a> and <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/Seven.cs">checked integer exclusion</a> enter the minimum proof. The <a href="lean/verification.txt">Lean audit</a> covers 40 modules with explicit hypotheses. Spectral and geometric inputs and asymptotic estimates are proved in the text. The <a href="https://codeload.github.com/GhoulRabbit/dissociation-electron-jumps/zip/refs/tags/v2.0">source archive</a> includes reproduction instructions and a <a href="SHA256SUMS">manifest</a>.</p>
-<section lang="zh"><h2>固定质子体系解离时，电子数凸性最少要几个质子才会失效？</h2>
+<section lang="zh"><h2>电子数凸性失效所需的最少质子数</h2><p>固定质子体系解离时，电子数凸性最少要几个质子才会失效？</p>
 <p>在固定质子数、最小核间距趋于无穷的条件下，电子数凸性出现破坏最少需要八个质子。七个以内，对所有内点都得到严格凸性和与直径倒数成正比的下界。沿用 Jiang 和 Liu 的八质子构型，同一几何在电子数为 4 和 12 时都有违反。任意核间距时的最小数目仍然开放。大体系在中性两侧都达到平方根渐近上界。对 Goel 的整数坐标问题，保留原精度只需 O(N log³ N)，另可把跳跃宽度与 √(2N) 的差缩到 O(log N)。</p></section>
 <footer><p>Zirun Nie (2026). Sharp electron-number jumps for dissociating proton systems. Version 2.0, 22 December 2026. <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0">v2.0</a></p>
 <p><a href="CITATION.cff">Citation file</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">v1.0, 19 December 2026</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps">Repository</a></p>
-<p>The author set the objective and requested reproducible checks. Astra, an OpenAI Codex assistant, developed the arguments and wrote the manuscript, Lean proofs and verification programs. See the paper for the acknowledgment.</p></footer>
+<p>I set the objective and requested reproducible checks. Astra, an AI assistant from OpenAI, developed the arguments and wrote the manuscript, Lean proofs and verification programs. See the paper for the acknowledgment.</p></footer>
 </main></body></html>
