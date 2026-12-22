@@ -30,11 +30,11 @@
 {\fontsize{19bp}{23bp}\selectfont\bfseries Sharp electron-number jumps for\\ dissociating proton systems\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 1.0, 19 December 2026
+\vspace{3pt}Version 2.0, 22 December 2026
 \end{center}
 
 \noindent\textbf{Abstract.}
-Among configurations of $M$ sufficiently separated protons, the largest possible jump in the ground-state electron number is asymptotic to $\sqrt M$. The same planar configurations attain this asymptotic on both sides of neutrality. Here separation tends to infinity at fixed $M$ before $M$ grows. For the upper bound we exchange electron counts between whole clusters at each scale of a dissociation tree. We also show that precisely the sectors through $2M$ electrons bind at large separation. For the lower bound, a proton pair assigns the same leading polarization energy to a vacancy and to an extra electron. A deformation of Goel's alternating chain lets us dispense with this second proton at all but a vanishing fraction of the sites.
+The largest ground-state electron-number jump attainable with $M$ widely separated protons is asymptotic to $\sqrt M$. The same planar configurations attain this asymptotic on both sides of neutrality. Separation tends to infinity at fixed $M$ before $M$ grows. Exchanging whole clusters at each scale gives an upper bound stable under errors of order the inverse diameter. The least number of protons admitting a jump at arbitrarily large separation is eight, on either side of neutrality. The lower bound on this number uses two finite interval exclusions. Both constructions at complete dissociation use the same polarization energy for either charge sign. We also address the coordinate question of Goel for ions with $4N$ protons. Integer coordinates of size $O(N(\log N)^3)$ suffice for a jump of width $\sqrt{2N}(1-O(1/\log N))$ centered at $N$. With polynomial coordinates the additive loss in width can be reduced to $O(\log N)$. We shorten the chain near each supplementary site to offset the cost of a phase change, then tune exact quantum energies on initial segments so that approximation errors are paid only at changes of phase.
 
 \section{Charge jumps at dissociation}
 
@@ -56,7 +56,11 @@ For each $M$ there is $R_M<\infty$ such that for $\rho(Y)>R_M$ precisely $1,\ldo
 \begin{equation}\label{gap}
  k^2+2\le \min\{a+b-2L,\ 2L+2M-a-b\}\le M.
 \end{equation}
-There is no bound on the ratio of the largest separation to the smallest in the hypotheses.
+There is no bound on the ratio of the largest separation to the smallest in the hypotheses. Moreover, for some $\eta_M>0$ the same half and gap conclusions hold at every real $\mu$ for any two counts in $[0,2M]$ whose grand energies lie within
+\[
+            \eta_M/\max\{1,\diam Y\}
+\]
+of the minimum on that finite interval.
 \end{theorem}
 
 \begin{theorem}\label{lower}
@@ -71,7 +75,83 @@ Here $o(1)$ tends to zero with $M$. Every intervening count is bound and lies st
 
 Thus even if we maximize the smaller of the largest jumps on the two sides at a \emph{single} geometry, the leading constant is one. Formally, take the supremum of this smaller width over planar $Y$ with $\rho(Y)>R$, then the limit as $R\to\infty$. Dividing by $\sqrt M$ gives a quantity tending to one. The upper bound applies without planarity.
 
-There is also a local consequence. Each sector at distance at most two from neutrality in $[0,2M]$ minimizes on an open interval of chemical potentials. Indeed, a chord that passed over or through such an intermediate count would have endpoint distances $p<q$ from neutrality with $p\le1$ and $q-p=k\ge2$. Then $k^2+2\le p+q\le k+2$ is impossible. The finite lower hull has negative slopes by strict binding. This settles the near-neutral question at the end of \cite[Sec.~6]{JL} in the regime of complete dissociation at fixed $M$.
+There is also a local consequence. Each count at distance at most two from neutrality in $[0,2M]$ minimizes on an open interval of chemical potentials. Indeed, a chord that passed over or through such an intermediate count would have endpoint distances $p<q$ from neutrality with $p\le1$ and $q-p=k\ge2$. Then $k^2+2\le p+q\le k+2$ is impossible. The finite lower hull has negative slopes by strict binding. The tolerance statement also gives a lower bound of order $1/\max\{1,\diam Y\}$ on the second difference at any interior count within two of $0,M$ or $2M$, by the chord argument at the end of Section~\ref{sec:few}. This settles the near-neutral question at the end of \cite[Sec.~6]{JL} in the regime of complete dissociation at fixed $M$.
+
+\subsection*{Integer coordinates}
+
+Goel \cite[Prop.~1.1 and Open Question 2]{Goel} asks how far one
+can reduce the $O(N^{46})$ coordinate bound for his $4N$-proton
+construction with a jump of width $\sqrt{2N}(1-O(1/\log N))$
+centered at $N$. We give two answers, according to the desired
+accuracy in the width.
+
+\begin{theorem}\label{coordinates}
+Put $m=2N$. Let $s=s(m)\to\infty$ with $s\le\sqrt m/\log m$.
+For some absolute $C,c>0$, all sufficiently large $N$, and every
+integer
+\[
+                   L\ge C s(s+\log m)^2,
+\]
+there are $4N$ protons in $\mathbb Z^2\times\{0\}$ with coordinates
+$O(mL)$ and minimum separation at least $c\sqrt{Ls}$, and a $\mu<0$
+such that
+\[
+ \mathcal N_Y(\mu)=\{N-k/2,N+k/2\},\qquad
+                 k=\sqrt m\,\big(1-O(1/s)\big).
+\]
+Every other count has grand energy at least $c/(Ls)$ above the
+minimum. Every count from $1$ through $2N$ binds.
+\end{theorem}
+
+For $s=\log m$ this gives coordinates $O(N(\log N)^3)$ with the
+relative loss in Goel's proposition. Taking $s=\sqrt m/\log m$ gives
+\[
+           k=\sqrt{2N}-O(\log N)
+           \quad\text{with coordinates}\quad
+           O\big(N^{5/2}/(\log N)^3\big).
+\]
+One may also take $s$ tending to infinity arbitrarily slowly.
+These are positive ions. In Theorem~\ref{lower} we optimize the jump
+per available proton at complete dissociation and allow much larger
+coordinates.
+
+The logarithmic \emph{additive} loss already improves the accuracy of
+the underlying classical construction. We construct $2N$ planar sites
+for which, at a prescribed mean of $N$ particles and site marginals
+$1/2$, only the two complementary configurations with counts
+$N\pm k/2$ occur in an optimal plan. Indeed their equal mixture has the prescribed marginals,
+and subtracting any linear price on the sites changes the cost of
+all feasible plans by the same amount. The strict comparison needed
+here will be proved in Lemma~\ref{stiff}. Thus the classical
+diameter is within $O(\log N)$ of the upper bound $\sqrt{2N-2}$
+for a symmetric pair \cite{Goel}.
+
+\subsection*{The smallest example at complete dissociation}
+
+The other part of Goel's Open Question 2 asks for the minimum
+number of protons giving nonconvexity in a positive ion.
+Jiang and Liu \cite[Sec.~6.2]{JL} brought the upper bound down
+to eight. We show that this is optimal in the large-separation
+regime, with no restrictions on relative scales.
+
+\begin{theorem}\label{minimum}
+For $1\le M\le7$ there are constants $R_M,c_M>0$ such that whenever
+$\rho(Y)>R_M$,
+\[
+ E_Y(j-1)+E_Y(j+1)-2E_Y(j)
+             >\frac{c_M}{\max\{1,\diam Y\}}\qquad(1\le j<2M).
+\]
+For $M=8$ there are configurations of arbitrarily large minimum
+separation for which the second difference is strictly negative at
+both $4$ and $12$. The corresponding minimizing pairs are
+$\{3,5\}$ and $\{11,13\}$ at two distinct negative potentials.
+\end{theorem}
+
+The proof uses two reproducible finite comparisons in
+Section~\ref{sec:few}. The eight-proton example on the positive
+side is the one in \cite{JL}. The second violation occurs at
+the very same geometry. The minimum at unrestricted separation
+remains open.
 
 \subsection*{What the separation assumption buys}
 
@@ -164,26 +244,43 @@ Then $(\sum h_i)^2\le\sum h_i^2$. If all nonzero entries are signs and there are
 \begin{proof}
 This is the hyperplane argument of \cite{OT,Goel}, with the non-strict part applied to integer weights. For $A=\{i:\nu\cdot z_i<t\}$ integrate in $t$ and average over unit vectors $\nu$. A pair's weight is multiplied by $|z_i-z_j|/2$, proving the inequality.
 
-For clarity we recall the strictness argument of \cite[Sec.~2]{Goel}. Delete zero entries. Equality forces every cut by a plane missing the points to give zero, by local constancy. Sweep a generic plane past point $i$ to obtain
+Here is a short way to deduce strictness. Equality in the integral
+forces every cut by a plane missing the points to have value zero,
+by local constancy. Order the nonzero entries by a generic projection.
+Write $C(A)$ for the left side of \eqref{cut}. For consecutive entries
+$i,j$ let $A$ be the prefix before $i$. Three of the four cuts in
 \[
- \sum_{j\ne i}h_j\frac{\operatorname{sgn}(\nu\cdot(z_j-z_i))}{|z_i-z_j|}=0 .
+ C(A\cup\{i\})+C(A\cup\{j\})-C(A)-C(A\cup\{i,j\})
+               =2h_i h_j/|z_i-z_j|
 \]
-Across a direction perpendicular to a line through $i$, generic within that great circle, only the points on the line change signs in this formula. Thus in an oriented coordinate $t_j$ along any line through two or more points, $\sum_{j\ne i}h_j/(t_i-t_j)=0$ for each point on that line, summing there alone. The square of $\sum h_j/(t-t_j)$ has no simple poles, so equals $\sum 1/(t-t_j)^2$ by decay at infinity. Hence the signs at successive poles alternate, since a pair of equal signs would force a real zero between them. At the first pole the strictly decreasing alternating series for the regular part cannot vanish. This contradiction proves strictness.
+are prefixes, and the other is nonpositive. Consequently successive
+signs alternate. Their sum has square at most one, whereas the sum
+of their squares is at least two.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{upper}]
-If the assertion fails for arbitrarily large separations, pass to a sequence with fixed offending $a,b$ by Lemma~\ref{sat}. The slope $\mu=(E_Y(b)-E_Y(a))/(b-a)$ converges. By \eqref{D} the limiting slope must be $e_1$ or $d$, and both counts belong to its closed linearity interval. Write $L=0$ or $M$ accordingly.
+Lemma~\ref{sat} gives strict binding and excludes counts above $2M$
+from a minimum at negative potential. We prove the stronger finite
+interval assertion. If no positive tolerance and threshold work,
+take separations tending to infinity and offending counts with grand
+energy deficits at most $1/(j\max\{1,\diam Y\})$ at step $j$.
+Pass to a subsequence with $a<b$ fixed. The difference of their
+grand energies tends to zero, so the potentials have a finite limit
+by \eqref{D}. Both counts minimize the limiting energy at this
+slope. It is therefore $e_1$ or $d$, and both counts are in the same
+closed linearity interval. Write $L=0$ or $M$ accordingly. This
+already suffices for $M=1$.
 
-Split at the diameter and repeat within every nonsingleton group, taking subsequences so all limiting centers and all chosen minimizing allocations in Lemma~\ref{split} are fixed at each node. At a node of size $m$ and diameter $D$ the two inherited counts minimize $E_Y(n)-\mu n$ over $[0,2m]$ up to $o(1/D)$. This holds exactly at the root. To descend, change one child's count in the expansion of either allocation, allowing the total count to change as well. The interaction changes by $O(1/D)$, so each child is within $O(1/D)$ of its own grand minimum. This is little-oh of the reciprocal of its diameter if it has more than one proton, and tends to zero at a leaf. In particular the two leaf counts belong to $\{0,1\}$ for slope $e_1$, and to $\{1,2\}$ for slope $d$.
+Split at the diameter and repeat within every nonsingleton group, taking subsequences so all limiting centers and all chosen minimizing allocations in Lemma~\ref{split} are fixed at each node. At a node of size $m$ and diameter $D$ the two inherited counts minimize $E_Y(n)-\mu n$ over $[0,2m]$ up to $o(1/D)$. This holds at the root by the chosen deficits. To descend, change one child's count in the expansion of either allocation, allowing the total count to change as well. The interaction changes by $O(1/D)$, so each child is within $O(1/D)$ of its own grand minimum. This is little-oh of the reciprocal of its diameter if it has more than one proton, and tends to zero at a leaf. In particular the two leaf counts belong to $\{0,1\}$ for slope $e_1$, and to $\{1,2\}$ for slope $d$.
 
-At a node let $h_i$ be the second inherited child count minus the first. Swap the allocations of children in $A$ between the two copies. Both new totals are admissible. The sums of the internal energies and of the chemical terms are unchanged. For a crossing pair the sum of the two charge products changes by $-h_i h_j$. Multiplying by $D$ and passing to the limit gives \eqref{cut}. Lemma~\ref{cuts} bounds the squared difference at the node by the sum of the squared differences at its children.
+At a node let $h_i$ be the second inherited child count minus the first. Swap the allocations of children in $A$ between the two copies. Both new totals are admissible. The two deficits cost $o(1/D)$ in this comparison. The sums of the internal energies and of the chemical terms are unchanged. For a crossing pair the sum of the two charge products changes by $-h_i h_j$. Multiplying by $D$ and passing to the limit gives \eqref{cut}. Lemma~\ref{cuts} bounds the squared difference at the node by the sum of the squared differences at its children.
 
 It follows that $k^2$ is at most the number $s_*$ of leaves on which the counts disagree. For $k\ge2$ take a deepest node in the tree with difference of magnitude at least two. Its children have differences in $\{0,1,-1\}$, at least two nonzero. The inequality there is strict. Summing over the tree and using $k^2\equiv s_*\pmod 2$ gives $k^2+2\le s_*$. Each disagreement uses one occupied and one unoccupied slot across the two copies after subtracting the common lower endpoint at each leaf. This proves \eqref{gap}.
 \end{proof}
 
 \section{Identical local energies for opposite charges}\label{sec:response}
 
-Fix $m$ distinct sites $X_i$ in a plane and real numbers $v_i\le0$. For $v_i=0$ place one proton at $t^4X_i$. For $v_i<0$ place two protons there, separated symmetrically along a fixed in-plane direction by
+Fix $m$ distinct sites $X_i$ in $\RR^3$ and real numbers $v_i\le0$. For $v_i=0$ place one proton at $t^4X_i$. For $v_i<0$ place two protons there, separated symmetrically along a fixed direction (in the same plane for a planar design) by
 \[
  r_i=t\left(\frac9{-4v_i}\right)^{1/4}.
 \]
@@ -248,6 +345,382 @@ If $U(J)-p|J|$ has precisely two minimizing sets with counts $l<u$, both jumps i
 \begin{proof}
 For sign $\sigma$ choose the exact chord slope between $M+\sigma l$ and $M+\sigma u$. It equals $\sigma(d_\sigma+p t^{-4}+O(t^{-5}))<0$. Every other count on that side loses by a strict finite gap times $t^{-4}$ or by order $1/t$. On the opposite side the two distinct atomic slopes exclude all counts except the shared neutral sector. Lemma~\ref{sat} excludes the remaining tail.
 \end{proof}
+
+\section{How many protons does a jump require?}\label{sec:few}
+
+The six leaves allowed by \eqref{gap} have very little freedom.
+Four gain a charge and two lose one. An extra proton can affect the
+comparison by being charged in both states or by changing the
+local energy at one of the six sites. We first rule out the latter
+possibility. All charge counts below are distances from neutrality,
+on a fixed side of it.
+
+\begin{lemma}\label{oneprice}
+At six distinct Euclidean points put prices zero except for a
+nonpositive price at one point. Write $U$ for the energy in
+Section~\ref{sec:response}. For complementary sets $A,B$ of sizes two
+and four there is a three-point set $J$ such that
+\[
+                    2U(J)<U(A)+U(B).
+\]
+\end{lemma}
+
+\begin{proof}
+Denote the points in $A$ by $a,b$ and those in $B$ by $B_i$,
+$1\le i\le4$. Write
+\[
+ R=|a-b|,\quad r_i=|a-B_i|,\quad s_i=|b-B_i|,\qquad
+ p=1/R,\quad x_i=1/r_i,\quad y_i=1/s_i,
+\]
+\[
+ w_{ij}=1/|B_i-B_j|,\qquad d_i=\sum_{j\ne i}w_{ij},\qquad
+                 \beta=\sum_{i<j} w_{ij}.
+\]
+If the price $v\le0$ is on $B$, the average cost of the four
+triples in $B$ is $\beta/2+3v/4$, strictly below
+$(p+\beta+v)/2$. This includes zero prices throughout.
+
+Place the price on $a$. Suppose all triples cost at least
+$U(A)+P=U(B)-P$, where $2P=\beta-p-v$. Take $B\setminus\{B_i\}$,
+$A\cup\{B_i\}$ and $\{a,B_i,B_j\}$ in turn. This gives
+\[
+ d_i\le P,\qquad x_i+y_i\ge P,\qquad x_i+x_j+w_{ij}\ge P+p.
+\]
+In particular $P>0$. Multiply the distances by $P$ to normalize
+the right sides to $1,1,1+p$, using $p$ for the rescaled inverse
+distance. Order $r_1\ge r_2\ge r_3\ge r_4$. We have
+\[
+ p\le x_1+x_2-w_{23}-w_{24}\le x_1
+\]
+by the triangle inequality about $a$. Thus $r_1\le R$.
+Since $\beta\le2$, convexity gives
+\[
+ 54\le\sum_{i<j}w_{ij}^{-2}
+   =4\sum_i r_i^2-\left|\sum_i(B_i-a)\right|^2\le16r_1^2.
+\]
+In particular $r_1>183/100$.
+
+We also have $R<10$. Otherwise if $r_2\ge2$, then $s_2\le2$ and
+$r_2\ge R-2$. For $j=3,4$ we have $r_j\le2$ or $s_j\le2$, so
+$w_{2j}\ge1/(r_2+2)$, using $a$ or $b$ respectively. Hence
+\[
+ 1/R\le 2/r_2-2/(r_2+2)\le4/((R-2)R)<1/R.
+\]
+If $r_2<2$, then $s_2\ge8$ and $r_2\le8/7$. On the last three
+points the sum of inverse distances is at most $3/2$, so the sum
+of squared distances is at least $12$ and at most $9(8/7)^2<12$.
+
+We give the details of a small finite rational exclusion for the
+remaining bounded range. Use closed intervals $[l_i,u_i]$ for
+$r_i$ with $r_0=R$. Start with $u_i=10$ and
+$l=(183/100,183/100,0,0,0)$. Tighten the endpoints by the
+decreasing order and discard empty boxes. Upper bounds on $s_i$
+are
+\[
+ S_i=\min\{u_0+u_i,\ l_i/(l_i-1)\},
+\]
+omitting the second entry for $l_i\le1$. Discard if $l_0>u_i+S_i$.
+Lower bounds on $w_{ij}$ are
+\[
+ L_{ij}=\max\{1/(u_i+u_j),\ 1/(S_i+S_j),\
+                     1+1/u_0-1/l_i-1/l_j\},
+\]
+omitting the last entry at a zero denominator. Check that each
+row sum is at most one. The projection of $B_i-a$ along $b-a$
+is bounded below by
+\[
+                 h_i=\max\{-u_i,(l_0^2+l_i^2-S_i^2)/(2l_0)\}.
+\]
+Indeed first replace $r_i,s_i$ by $l_i,S_i$ in the cosine formula,
+then decrease $R$ to $l_0\ge l_i$.
+
+For $I=\{1,2,3,4\}$ and $\{2,3,4\}$ respectively use the two bounds
+\begin{align*}
+ \sum_{i<j\text{ in } I} w_{ij}
+   &\le \left(|I|-\sum_{i\in I,j\notin I}L_{ij}\right)/2,\\
+ \sum_{i<j\text{ in } I} w_{ij}^{-2}
+   &\le |I|\sum_{i\in I}u_i^2-
+                         \max\left(0,\sum_{i\in I}h_i\right)^2 .
+\end{align*}
+The first follows by adding rows and the second from the squared
+distance identity above. Minimize the second left side subject
+to the first bound and $w_{ij}\ge L_{ij}$. Use the entire budget.
+Fix a largest lower bound at its value if it exceeds the available
+mean, subtract it and repeat. Equalize the remaining variables.
+Indeed a variable above the mean and strictly above its floor
+can give a little to a smaller variable, decreasing the objective
+by strict convexity. Discard if the resulting minimum exceeds the
+second bound.
+
+Bisect a surviving box in the coordinate maximizing
+$(u_i-l_i)/(1+l_i)$, breaking ties by smallest index. Include
+the midpoint in both boxes. The accompanying \texttt{oneprice.py}
+performs these rational operations. All $13\,880$ terminal boxes
+are discarded by depth $37$. This proves the lemma.
+\end{proof}
+
+\subsection*{The geometry at the decisive scale}
+
+Suppose $M\le7$ and two counts of difference at least two are
+within $o(1/\diam Y)$ of the grand minimum on $[0,2M]$ along a
+sequence with $\rho(Y)\to\infty$. In the tree in the proof of
+Theorem~\ref{upper} the difference is two and precisely six leaves
+disagree, by parity. A deepest node of difference at least two
+has at least six children of nonzero difference by Lemma~\ref{cuts}
+and parity. Thus it contains all six disagreements, one in each
+of six children. Choose the side of neutrality as before and list
+the two states in increasing charge count. Of the six moving charges
+two are present only in the first state and four only in the second.
+
+Let $D$ be the diameter at this node. Subtract the affine atomic
+energy $m e_1+k d_\sigma$ for its $m$ protons and charge count $k$,
+subtract a common constant if needed, and multiply by $D$.
+For any comparison between the average of the two endpoint costs
+and the cost at the intermediate count the chemical term cancels.
+Lemma~\ref{split} now gives the following tests, with $o(1)$ errors.
+All interchild interactions use the distinct limiting centers.
+
+A seventh proton outside the node contributes nothing at this
+scale. A separate seventh child that stays neutral likewise makes
+no contribution. These cases, including $M=6$, contradict
+Lemma~\ref{oneprice} with zero prices. If the seventh proton shares
+an active child, that child consists of a pair at distance
+$r\to\infty$, $r=o(D)$. It cannot carry two charges in either
+state. Moving one of them to a free singleton saves
+$(1+o(1))/r$ in unscaled energy by Lemma~\ref{split} on the pair,
+at cost $O(1/D)$ outside it. Thus the pair carries zero charges
+in one state and one in the other. Its exact scaled price, after
+subtracting its neutral energy and the atomic increment, is
+\[
+                 v=D\left(-9/(4r^4)+O(r^{-5})\right)<0
+\]
+by Proposition~\ref{rule} with a single doubled site. If the pair
+belongs to the four-point set, the averaging argument in
+Lemma~\ref{oneprice} saves at least $p/2$. If it belongs to the
+two-point set, the bounds $d_i\le P+o(1)$ and
+$x_i+y_i\ge P-o(1)$ above keep $P$, hence $v$, bounded.
+Pass to the limit and apply that lemma again.
+
+The sole remaining possibility is a separate seventh center $c$
+charged in both states. All seven are then singletons at the
+diameter scale. The sets of charges are $\{a,b,c\}$ and
+$\{c,B_1,B_2,B_3,B_4\}$. Every four-point set must cost at least
+the mean of their interaction energies.
+
+\subsection*{A common occupied point}
+
+Continue to use $R,r_i,s_i,p,x_i,y_i,w_{ij},d_i,\beta$ as in the
+proof of Lemma~\ref{oneprice}. Put
+\[
+ q=1/|a-c|,\quad t=1/|b-c|,\quad z_i=1/|c-B_i|,\quad
+ W=\sum_i z_i,\quad \alpha=p+q+t .
+\]
+The two costs are $\alpha$ and $W+\beta$. Removing a single point
+from the larger set shows that the interaction of that point with
+the rest is at most $(W+\beta-\alpha)/2$. This is positive.
+Rescale the distances as before so that this half-difference is
+one. Interchange $a,b$ if needed so $q\le t$, and order the $z_i$
+decreasingly. We obtain
+\begin{align}
+ W+\beta &=2+\alpha,\qquad
+  2\alpha\le W\le1,\qquad 2\alpha\le z_i+d_i\le1, \label{budgets}\\
+ x_i+y_i+z_i&\ge1. \label{addone}
+\end{align}
+Indeed the five row sums in the larger set are at most one and
+add to $4+2\alpha$. The last inequality adds a point to the
+smaller set. In particular $d_i\le x_i+y_i$. For every subset $J$
+of the four indices the cut inequality \eqref{cut}, applied to
+$a$ and the points indexed by $J$, reads
+\begin{equation}\label{smallcut}
+ p+\sum_{i\in J,j\notin J} w_{ij}
+             \le \sum_{i\in J}y_i+\sum_{j\notin J}x_j .
+\end{equation}
+
+A complication is that the seven points could be at very different
+distances even after normalization. We bound the diameter before
+starting a finite check.
+
+\begin{lemma}\label{sevendiameter}
+Under \eqref{budgets}--\eqref{smallcut},
+$2\le R<1024$, $q\ge p/10$, and $r_i,s_i\le7R$.
+\end{lemma}
+\begin{proof}
+We have $p\le1/2$. At least three $z_i$ are at most $1/2$.
+For each of these, $\min(r_i,s_i)\le4$ by \eqref{addone}.
+If the remaining point is at distance $u$ from the nearer of
+$a,b$, its row to those three gives
+$3/(u+R+4)\le 2/u$. Thus $u\le2(R+4)$, so all distances to
+$a,b$ are at most $3R+8\le7R$. If $|c-a|\ge10R$, then
+$W\le4/(3R)<2p$, contradicting \eqref{budgets}.
+
+Two short geometric observations will also be used. First, neither
+ball of radius $R/40$ about $a,b$ contains three of the four
+points. For such a triple about $a$, let $r$ be its largest radius,
+$v$ its smallest. The row at radius $r$ gives
+\[
+             \frac1{r+v}+\frac1{2r}\le\frac1r+\frac1{39r},
+             \qquad v\ge 37r/41.
+\]
+Adding the three rows and halving bounds the sum of the three
+inverse distances by $3(41/37+1/39)/(2r)<\sqrt3/r$.
+But the squared distances sum to at most $9r^2$ by the centroid
+identity. Convexity gives the opposite bound $\sqrt3/r$.
+
+Second, a split two and two into balls of radius $R/6$ about
+$a,b$ is impossible. Take $J$ to index the two near $a$. Then
+$y_i,x_j\le6p/5$ for $i\in J,j\notin J$. The triangle inequality
+gives $w_{ij}\ge y_i/(1+y_i s_j)$, and similarly with $x_j,r_i$.
+Thus
+\[
+ \frac{y_i+x_j}2-w_{ij}
+       \le \frac{y_i^2s_j+x_j^2r_i}2\le \frac{6p}{25}.
+\]
+Summing the four comparisons contradicts \eqref{smallcut}.
+
+Now suppose $R\ge1024$. Of three points within four of $a$ or $b$,
+two must be near one, say $a$, and one near the other. Write $r,s$
+for the radii of the fourth point from $a,b$. We have $r>R/40>12$.
+Its row gives
+\[
+  2/(r+4)+1/(s+4)\le 1/r+1/s,
+       \qquad s^2\le4r(r+4)/(r-4)<8r\le8(s+R).
+\]
+This forces $s<R/6$ by substitution, giving the forbidden
+two-and-two split.
+\end{proof}
+
+\subsection*{Finite comparison for the seven centers}
+
+Here we specify all further inequalities used in the exclusion.
+For $i\ne j$ the four-point comparisons give
+\begin{align*}
+ x_i+y_i+x_j+y_j+w_{ij}&\ge1+q+t,\\
+ x_i+z_i+x_j+z_j+w_{ij}&\ge1+p+t,\\
+ \sum_{j\ne i}x_j&\ge d_i+W-1.
+\end{align*}
+The last two are also used with $x,y$ and $q,t$ interchanged.
+For the last inequality put $a$ with all $B_j$ except $B_i$ and
+use $W+\beta=2+\alpha$. Subtracting the row bound for $i$ from
+the second inequality gives
+\[
+ x_i+x_j+z_j\ge p+t+\sum_{k\ne i,j}w_{ik}.
+\]
+For given $j$ choose $i\ne j$ with $x_i$ smallest. Each summand
+on the right is at least $x_i/2$, giving $x_j+z_j\ge p+t$.
+Use these consequences in both orientations.
+
+Write $D(F)$ for the sum of squared distances within $F$ and
+$D(F,G)$ for the sum across two disjoint sets. For sizes $n,m$
+respectively we use
+\begin{equation}\label{twoaverages}
+            m^2 D(F)+n^2 D(G)\le nm D(F,G).
+\end{equation}
+The difference is $n^2m^2$ times the squared distance of the
+centroids. For a subset $F$ of the larger charged set
+$B'=\{c,B_1,\ldots,B_4\}$ we have the additional lower bound
+\begin{equation}\label{jensencommon}
+ D(F)\ge
+ \frac{4\binom n2^3}
+ {\left(n-\sum_{u\in F,v\in B'\setminus F}|u-v|^{-1}\right)^2}
+ \qquad(n\ge2).
+\end{equation}
+This follows from the row bounds and convexity as in
+Lemma~\ref{oneprice}.
+
+\subsection*{Integer verification and the second differences}
+
+Here are the interval rules in \texttt{Seven.cs}, including the
+rounding conventions. They apply in any Euclidean dimension.
+Work in units $1/U$ for inverse distances, with $U=2^{17}$. In this
+paragraph only, replace each inverse distance by its minimum with
+eight. This can only change $x_i,y_i$. They enter the tests of linear
+inequalities with positive sign on the left. In each such test the
+right side is less than eight even at the upper bounds for
+$p,q,t,w_{ij},z_i$. The triangle inequalities continue to hold,
+since the operation replaces distances by their maximum with $1/8$.
+In the squared-distance tests we return to the original distances.
+
+Use a closed integer-endpoint interval for each of the $21$ scaled
+variables. Here are the initial bounds, rounding the lower ones down.
+\[
+\begin{array}{c|cc}
+ &\text{lower}&\text{upper}\\ \hline
+ p&U/1024&U/2\\
+ q,t&U/(10\cdot1024)&U/2\\
+ x_i,y_i&U/(7\cdot1024)&8U\\
+ z_i&U/(17\cdot1024)&U\\
+ w_{ij}&U/(14\cdot1024)&U
+\end{array}
+\]
+The factors in the lower bounds follow from
+Lemma~\ref{sevendiameter} and the triangle inequality.
+During narrowing also use the lower bound on $p$ at that stage
+in place of $U/1024$, and the resulting upper bounds on $p$
+from the other variables.
+
+For the linear tests include the ordering, the row bounds, the
+total cost identity, all four-point comparisons, \eqref{smallcut},
+and the consequences above. In an inequality
+$\sum u-\sum v\ge b$, let $s$ be its maximum left side on the box
+minus $b$. Discard for $s<0$. Otherwise each positive term is at
+least its upper endpoint minus $s$ and each negative term in
+absolute value at most its lower endpoint plus $s$. This remains
+valid with repeated terms. For each triangle use
+$w\ge uv/(u+v)$ in all three orientations. A lower bound for
+$w$ follows by taking both lower endpoints. If the lower endpoint
+$a$ of $u$ exceeds the upper endpoint $h$ of $w$, then
+$v\le ah/(a-h)$. Round outwards and discard empty boxes.
+Use up to ten passes. Discard boxes forcing the two-and-two
+split in the proof of Lemma~\ref{sevendiameter}.
+
+For a surviving box use \eqref{twoaverages} for sizes $(3,1)$
+and $(2,2)$. Lower-bound each squared distance on the left by
+using the upper endpoint of its inverse, taking zero when this
+endpoint is $8U$. Upper-bound each on the right by using the
+lower endpoint. Also apply \eqref{twoaverages} with $F\subset B'$,
+$|F|\ge3$, and any disjoint nonempty $G\subset\{a,b,c\}$. Here
+lower-bound $D(F)$ by \eqref{jensencommon}, taking the lower
+endpoints of the crossing weights in the denominator. Discard
+a nonpositive budget or a strict violation. The program rounds
+squared distances and the latter lower bound outwards to multiples
+of $2^{-14}$. All these operations use checked integer arithmetic.
+
+Split a remaining box in a coordinate of large relative width,
+including the split point in both halves. The exact priority and
+the integer dividing point are specified in \texttt{Visit}.
+An unresolved box stops the calculation with an error. The run
+discards all $2\,353\,240$ terminal boxes by depth $69$.
+This excludes the common occupied point.
+
+\begin{proof}[Proof of the lower bound in Theorem~\ref{minimum}]
+We have excluded any sequence of two counts at distance at least
+two having deficits $o(1/\max\{1,\diam Y\})$ on the finite interval.
+Thus a fixed positive tolerance $\eta_M/\max\{1,\diam Y\}$ works
+for all sufficiently large separations. Among all chords strictly spanning $j$ take one of least
+height there. Every point other than $j$ lies on or above its
+extended line. Otherwise replacing the endpoint on that side
+would lower the height at $j$. If the second difference were at
+most $2\eta_M/\max\{1,\diam Y\}$, the chord from $j-1$ to $j+1$
+would have height at most $E_Y(j)+\eta_M/\max\{1,\diam Y\}$ there.
+The least chord does at least as well. At its slope the two
+endpoints are therefore both within tolerance, a contradiction.
+This proves the bound with $c_M=2\eta_M$.
+The construction for eight protons is given in
+Section~\ref{sec:eight}.
+\end{proof}
+
+One consequence of the exclusion is purely classical. On any set
+of at most seven distinct Euclidean points with no prices, the
+minimum of the sum of pairwise inverse distances at a given
+cardinality is strictly convex in the cardinality. Indeed, if two
+nonconsecutive cardinalities minimized at one slope, swapping any
+subset of their occupancies would give \eqref{cut} directly.
+The hyperplane proof of Lemma~\ref{cuts} works in every dimension,
+with $1/2$ replaced by the mean absolute first coordinate of a
+uniform unit vector. Six occupancies must differ by strictness and
+parity. Without a common occupied point the averaging argument in
+Lemma~\ref{oneprice} suffices. With such a point the comparison
+just completed applies.
 
 \section{How to use almost one proton per variable site}\label{sec:class}
 
@@ -400,32 +873,578 @@ Fix $\eps,\delta,\xi$ as in Proposition~\ref{finite}. Given $M$, take the larges
 If the design uses fewer than $M$ protons, add the missing number of single sites with $v_i=0$ very far from the design and from each other. In the limit each added site is occupied because $p>0$. At the original slope there were exactly two minima and a strict gap to all other sets. For sufficiently large finite distances the slope joining the two enlarged sets is as close to $p$ as desired. At that slope they remain the only minima by finiteness and the gap. Their count difference is unchanged. Applying Corollary~\ref{transfer} and sending $t$ to infinity gives both jumps. Finally take $\eps,\delta,\xi$ to zero along a sequence, increasing the lower cutoff on $M$ at each step. This proves the claim for all sufficiently large $M$.
 \end{proof}
 
-\subsection*{Verification on a small configuration}
+\subsection{Eight protons}\label{sec:eight}
 
+\begin{proof}[Attainment in Theorem~\ref{minimum}]
 The seven-site design of Jiang and Liu \cite[Sec.~6.2]{JL} gives a small three-dimensional consequence. Take the sites in the following order, embedding axial coordinates on the first axis:
 \[
  -1,\quad 1,\quad
  \left(-\tfrac9{10},\tfrac{11}{10}\cos(2\pi j/3),\tfrac{11}{10}\sin(2\pi j/3)\right)
  \ (0\le j\le2),\quad \tfrac{14}5,\quad\tfrac{21}5 .
 \]
-Set $v_1=-2/5$ and all other costs zero. For $A=\{1,2,7\}$ and $B=\{3,4,5,6,7\}$ set $p=(U(B)-U(A))/2$. The other $126$ sets lie more than $1/500$ above these two at this slope. Thus the same eight protons skip count $4$ and count $12$, at different chemical potentials. The positive ion comparison is from \cite{JL}. The hydride calculation in Proposition~\ref{rule} gives the second jump.
+Set $v_1=-2/5$ and all other costs zero. For $A=\{1,2,7\}$ and $B=\{3,4,5,6,7\}$ set $p=(U(B)-U(A))/2$. The other $126$ sets lie more than $1/500$ above these two at this slope. Thus the same eight protons skip count $4$ and count $12$, at different chemical potentials. The positive ion comparison is from \cite{JL}. The hydride calculation in Proposition~\ref{rule} gives the second jump.\end{proof}
 
 The accompanying program encloses each inverse distance by rationals within $10^{-12}$ using integer square roots. It checks the strict comparison above, the alternating-sum correction, the interval decomposition for an irregular chain and the hydride trial energy. These finite checks are separate from the spectral and asymptotic proofs.
 
+\section{Integer coordinates and an error per cut}\label{sec:integer}
+
+An entrywise approximation to the price of an electron looks expensive.
+Suppose there are $m$ sites and each price has error $e$ in the units
+of the discrete problem. A bound of $me$ for the energy error would
+require very fine control even to distinguish two configurations
+differing at one site. At an alternating minimizer, however, reversing
+the phase on a long interval produces only two defects. We shall tune
+the \emph{energy difference on each prefix}, including the entire
+quantum correction. The error will then be charged to defects.
+
+\subsection{A finite balancing principle}\label{sec:balance}
+
+Order $m$ sites and specify two complementary binary words. A choice
+of letters can be encoded by its phase $x_i\in\{0,1\}$, with zero
+meaning the first word at $i$. Each site has a finite ordered list of
+settings. For any interval $I$, let $R_I(x)$ be a real function of the
+phases and settings on $I$. Data fixed before any settings were chosen
+can enter all the functions. Put $R_\varnothing=0$.
+
+\begin{lemma}\label{balance}
+Suppose $d>0$ and that for every split of an interval into consecutive
+pieces $I,J$ and every choice of phases and settings,
+\[
+ |R_{I\cup J}(x)-R_I(x)-R_J(x)|\le d/2.
+\]
+At each site $i$ suppose the singleton difference
+$R_{\{i\}}(1)-R_{\{i\}}(0)$ starts at most $-2d$, ends at least $2d$,
+and increases by at most $d$ in any step of the list. Then one can fix
+all the settings so that
+\begin{align}
+ |R_{[1,j]}(1)-R_{[1,j]}(0)|&\le 2d\qquad(0\le j\le m),\label{balancepre}\\
+ |R_{[1,m]}(x)-R_{[1,m]}(0)|&\le 6d(1+w(x)),\label{balanced}
+\end{align}
+where $w(x)$ counts changes of phase in the ordered word. Here $0,1$
+as arguments denote constant words.
+\end{lemma}
+\begin{proof}
+Append the next site. Choose its singleton difference within $d$ of
+the negative of the preceding prefix difference, using the first
+crossing of that target. The two errors in adjoining the site cost at
+most another $d$, proving \eqref{balancepre} by induction. Changing a
+constant prefix to the other phase with any fixed suffix now costs at
+most $3d$, by cutting off the prefix. Starting at the left, absorb the
+first run into the second and repeat. There are $w(x)$ changes of a
+prefix and at most one final reversal. This also proves
+\eqref{balanced} with $3d$. We keep the looser coefficient used in the
+formal statement.
+\end{proof}
+
+\subsection{A chain with locally shorter spacings}\label{sec:ordered}
+
+An additive loss of order $\log m$ in the width will require a more
+accurate construction of the classical two minima. The issue can
+already be seen for a configuration with one wall. The chain pays
+about one unit. Pairs of satellites on opposite sides can recover
+almost that entire unit. There is still an interaction between the
+chain and the satellites. Its error near a wall can be as large as a
+constant times the sum of inverse distances from the wall to the
+satellites. Raising all the satellites makes this error smaller, but
+also makes the preference for the correct satellite sign exponentially
+weak. We keep the height fixed. Instead, we raise the cost of a wall
+in proportion to this sum. The integral of one such correction along
+the chain is only logarithmic.
+
+Use $m,s,L$ of Theorem~\ref{coordinates}, increasing its absolute
+constant when necessary. Take $n$ to be the largest even integer at
+most $\sqrt m(1-K/s)$, for a sufficiently large absolute constant
+$K$. Put
+\[
+ D=\lceil\log n\rceil,\qquad k=n-2D,\qquad b=m-k,\qquad
+ B=n^2+4(n+1).
+\]
+We will place $b$ sites on $[0,B]$ and $k$ satellites at a fixed
+integer height $H$. All horizontal positions will belong to
+$L^{-1}\mathbb Z$. In the spatial order a satellite comes immediately
+after its host on the chain. Denote the planar points in this order by
+$X_i$, put $r_{ij}=|X_i-X_j|$, $D_i=\sum_{j\ne i} r_{ij}^{-1}$, and
+write
+\begin{equation}\label{priced}
+ U(z)=\sum_{i<j}r_{ij}^{-1}z_i z_j-\tfrac12\sum_iD_i z_i,
+ \qquad z_i\in\{0,1\}.
+\end{equation}
+The reference word $z^0$ alternates $0,1$ on the chain with all
+satellites empty. Its complement is $z^1$. Their counts are
+$l=b/2$ and $u=b/2+k$. The phase $x$ of a word marks the positions
+where it differs from $z^0$. Write $W$ for the number of changes of
+phase along the chain and $Q$ for the number of satellites whose
+phase differs from that of their host.
+
+\begin{lemma}\label{stiff}
+For absolute $c_0,c_1>0$ and all sufficiently large $m$ the positions
+can be chosen so that $r_{ij}\ge c_1|i-j|$ and
+\begin{equation}\label{margin}
+ U(z^1)=U(z^0),\qquad U(z)-U(z^0)\ge g(W+Q),
+ \qquad g=c_0/s .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use the arcsine cells of Section~\ref{sec:class}, retaining
+$j=D+1,\ldots,n-D$. With their conditional means $a_j$ set
+\[
+                   c_j=n^2a_j+4j .
+\]
+We will put the $j$th satellite over an even chain index $t_j$ with
+$|x_{t_j}-c_j|\le2$, where, during this geometric argument, $x_i$ denotes a horizontal
+chain coordinate. We resume the notation $x$ for phase words after
+the proof. The $4j$ allows for both errors when comparing
+two positions. The Jensen estimate in \eqref{arc} then gives
+\begin{equation}\label{exactcut}
+           2\sum_{j\le p<h}\frac1{x_{t_h}-x_{t_j}}\le 1
+\end{equation}
+at every satellite cut, with no rounding loss.
+
+Here are two useful consequences of the quantile formula. The extreme
+centers are at distance at least $cD^2$ from the ends. Any two centers
+$q$ indices apart have distance at least $c q(D+q)$. Indeed, integrate
+the quantile derivative $(\pi/2)\sin(\pi u)$ over intervals of length
+$q/n$ within $[D/n,1-D/n]$, then average over the starting cell.
+The integral is smallest at an end and is bounded below by
+$cq(D+q)/n^2$. Consequently,
+\begin{equation}\label{row}
+ \max_j\sum_{h\ne j}|c_j-c_h|^{-1}
+          \le C\sum_{q\ge1}\frac1{q(D+q)}
+          =O((\log D)/D)=o(1).
+\end{equation}
+For any point of the line the sum with the nearest center omitted
+is also $o(1)$, by comparison with the row at that center.
+
+Choose an absolute constant $A$ large, then $H$ large compared with
+$A$. A third constant $P\ge H$ will be fixed below, before choosing
+$K$. Define
+\begin{align}
+ \omega(t)&=\frac{P}{H\max(P,|t|)},&
+ S(y)&=\sum_j\omega(y-c_j), \label{profile}\\
+ \rho(y)&=1+\lambda+A S(y),&
+           \int_0^B\rho(y)\,\dd y&=b .\notag
+\end{align}
+In particular $\omega(t)\ge1/(H+|t|)$. Each summand integrates to
+$O_{H,P}(\log n)$ on this interval. Since $s\le\sqrt m/\log m$,
+we can fix $K$ so large that for all sufficiently large $m$
+\[
+           1/s\le\lambda\le C_K/s,\qquad 1\le \rho\le 3/2 .
+\]
+Indeed $(b-B)/B=(2K+o(1))/s$, and \eqref{row} bounds $S$
+by $1/H+o(1)$ for fixed $P$.
+
+Use the points of cumulative mass $i-1/2$, $1\le i\le b$, rounded
+to the nearest multiple of $1/L$. Consecutive gaps lie in $[1/2,2]$
+and are at most $1+1/L$. Taking the even index nearest to the
+cumulative mass at $c_j$ plus $1/2$ gives the promised $t_j$.
+The separation assertion follows, since each abscissa is used at
+most twice.
+
+We check first that the alternating field $\beta_j$ of
+Lemma~\ref{stable} is bounded below by a positive constant.
+About $x_{t_j}$, out to any fixed number $J$ of neighbors with
+$2J+4<P$, the spacing converges uniformly to $(1+A/H)^{-1}$.
+Indeed the nearest term in \eqref{profile} is constant there,
+and the others are $o(1)$ by \eqref{row}. The infinite alternating
+sum at this spacing and height $H$ is positive by the same Gaussian
+calculation as before, after rescaling. The error from each tail is
+at most $C/J$ by alternation. Choose $J$ first to make the errors
+less than half this positive value in total, then fix $P>2J+4$.
+The lower bound may be very small, but is independent of $m$.
+
+It remains to prove that walls are expensive enough. In the following
+estimates the constants multiplying $S$ are absolute, independent of
+$A,H,P,K$. For a wall between $i$ and $i+1$ put
+\[
+ y_i=(x_i+x_{i+1})/2,\quad
+ r_i^*=H+\min_j|y_i-c_j|,\quad
+ S_i=S(y_i),\quad \alpha_i=\lambda+A S_i .
+\]
+In particular $(r_i^*)^{-1}\le S_i$. Set aside every satellite whose
+host is within $H$ chain steps of either endpoint of any wall.
+At most one is set aside per wall by \eqref{row}. Let $J_0$ count
+changes of phase from one remaining host to the next. We claim
+\begin{equation}\label{charge}
+ F_{\rm chain}(s')-F_{\rm chain}(s^0)
+             \ge J_0+\tfrac14\sum_{\text{walls }i}\alpha_i ,
+\end{equation}
+where $s'=2z-1$ denotes the spins and $s^0=2z^0-1$.
+
+Use the nonnegative window decomposition of Lemma~\ref{stable}.
+A gap in any fixed neighborhood varies from the adjacent gaps by
+$O(A/H^2+1/L)$ since the sum of the local Lipschitz bounds for $\rho$
+is $O(A/H^2)$ by \eqref{profile} and \eqref{row}. Thus length two
+alone pays at least $3/5$ per wall for large $H,m$, by comparison
+with the constant spacing formula and the upper bound on the gaps.
+Also $\alpha_i\le1/5$ for large $H,m$. This pays the asserted cost
+outside intervals of change and in each such interval containing
+at least two walls.
+
+Consider an interval between successive remaining hosts with just
+one wall $i$. Let $R$ be the largest even integer at most $r_i^*/16$.
+Both hosts are at least $R+1$ steps from the wall. For a host close
+to the wall use the exclusion of the first $H$ steps. For other hosts use
+the upper bound $2$ on a spacing and $|x_{t_j}-c_j|\le2$.
+For every window of length $2\le d\le R$ crossing this wall, all
+spacings entering its coefficient $A_{lr}$ satisfy
+\begin{equation}\label{localstep}
+ x_{v+1}-x_v=(1+\alpha_i)^{-1}
+                  +O\big(A S_i\,d/r_i^*+1/L\big).
+\end{equation}
+Indeed the relevant unrounded points are within $2(d+2)$ of $y_i$.
+Over this range each summand of $S$ changes by at most its value
+at $y_i$ times $C d/r_i^*$. This follows by taking the difference
+of the two denominators $\max(P,|y-c_j|)$, using $P\ge H$.
+Integrate $\rho$ over a gap before rounding to obtain
+\eqref{localstep}.
+
+For clarity, the rectangle integral for $A_{lr}$ uses the two
+exterior gaps for its area and distances that are positive sums of
+the intervening gaps, possibly with fractional endpoint weights.
+Changing every spacing by a relative amount at most $e$ changes
+the integral by a relative $O(e)$, uniformly in the window length
+when the spacings stay in $[1/2,2]$. Thus
+\[
+ A_{lr}\ge
+ \left(1+\alpha_i-C A S_i\,d/r_i^*-C/L\right)
+                      \frac{2}{d(d^2-1)} .
+\]
+For even $d$ the $d/2$ windows with odd numbers of sites on both
+sides contribute at least
+\[
+ \left(1+\alpha_i-C A S_i\,d/r_i^*-C/L\right)
+                      \frac{2}{d^2-1}
+\]
+in total. Summing over such $d$ gives at least
+\[
+ 1+\alpha_i-C/r_i^*-C A S_i\frac{\log r_i^*}{r_i^*}-C/L
+                    \ \ge\ 1+\tfrac12\alpha_i .
+\]
+Here $A$ absorbs the truncation cost, $H$ is sufficiently large
+to control the variation, and $1/L=o(1/s)$. Different intervals
+use disjoint windows, proving \eqref{charge}.
+
+In the mixed term, the alternating-tail estimate at a wall costs
+at most $C S_i$ by summing the first terms of the tails and using
+$\omega(y_i-c_j)\ge1/(H+|y_i-c_j|)$. The mismatches cost at least
+$c_*Q$ with $c_*>0$ by the bound on $\beta_j$. Satellite pairs
+touching mismatches can recover only $o(1)Q$ by \eqref{row}.
+For a set-aside satellite charged to wall $i$, its entire row is
+at most $C S_i$, since its host is within $2H+2$ in horizontal distance
+of $y_i$ and the other centers are much farther away. All remaining
+opposite-sign satellite pairs cost us at most $J_0$ by
+\eqref{exactcut}, charging each pair to a change it spans.
+Thus \eqref{charge} leaves at least
+\[
+       \tfrac14\lambda W+(c_*-o(1))Q
+          +(A/4-C)\sum_{\text{walls }i}S_i .
+\]
+Take $A$ larger than all the required absolute constants. By
+\eqref{spin} with $B_i=p=0$, $v_i=-D_i/2$, this spin excess is
+four times the difference in \eqref{priced}. Complementation
+leaves the spin energy unchanged. This proves \eqref{margin}.
+\end{proof}
+
+In the full spatial order there are at most two sites per abscissa.
+The separation estimate just proved gives
+\begin{equation}\label{cutgeometry}
+ \max_iD_i=O(\log m),\qquad
+ \max_p\sum_{i\le p<j}r_{ij}^{-2}=O(\log m),\qquad
+ \max_p\sum_{i\le p<j}r_{ij}^{-3}=O(1),
+\end{equation}
+by counting at most $q$ crossing pairs of index difference $q$.
+Inserting a mismatched satellite adds at most two phase changes.
+Pairing successive chain sites, each pair has one electron unless
+a wall falls inside the pair. Thus, for the full word with phase $x$,
+\begin{equation}\label{countquant}
+ w(x)\le W+2Q,\qquad \big||z|-l\big|\le k+W .
+\end{equation}
+If $W=Q=0$ the word is $z^0$ or $z^1$.
+
+\subsection{The energy of a restricted word}\label{sec:cells}
+
+Take a large constant $D_0$, put $R_*=D_0\log(mL)$ and let $T$ be
+the nearest even integer to $D_1\sqrt{Ls}$ with another large constant
+$D_1$. At site $i$ put one proton at each of
+\begin{equation}\label{intpoints}
+             L X_i\pm (r_i/2)e_2 ,
+       \qquad r_i\in 2\mathbb Z,\qquad |r_i-T|\le T/100,
+\end{equation}
+where $e_2$ is the vertical unit vector \emph{in the plane}.
+The constants are chosen in the order $D_0,D_1$, then the constant
+$C$ in the lower bound on $L$. To see that $R_*/T\to0$ uniformly, observe that at $L=C s(s+\log m)^2$ the ratio is $O(1/s)$, and
+$\log(mL)/\sqrt L$ decreases from there. We can make
+$(T/L)\log m$ as small as needed.
+We suppress nuclear repulsion in this section and write $\mathcal E(n)$
+for the resulting sector energy. Restoring the same constant for
+every count changes no conclusion.
+
+Use a one-electron quadratic partition of unity with a ball function
+at each proton and one exterior function. In the distance to that
+proton the ball function is one through $R_*/2$ and zero from $R_*$
+onwards. Use cosine and sine of a fixed smooth transition angle in
+the intervening annulus, scaled by $R_*$. The balls are disjoint.
+Put $V_{\rm loc}=\tfrac12\sum|\nabla\chi|^2$, summing over this
+partition. It is supported on the annuli and bounded by $C/R_*^2$.
+Subtract $V_{\rm loc}$ for each electron in every localized problem.
+This accounts exactly for the error in the product IMS identity.
+
+For an interval $I$ in the spatial order and a word $z$ on it, keep
+just the nuclei in $I$. Each occupied site receives one electron in
+one of its two balls, with Dirichlet conditions. Let $A_I(z)$ be
+the lowest energy, including the localization subtraction, minimized
+also over the choices of balls. The particles in these disjoint balls
+are labeled. Antisymmetrizing does not change the quotient. For the
+empty word the energy is zero. For a singleton with one electron write
+$e(r)$ for the energy when the separation is $r$. Either ball gives
+the same answer. Use the reference potential $\mu_0=e(T)$.
+
+By comparison with hydrogen and a truncated hydrogen trial,
+$e(T)=-1/2+O(T^{-1}+R_*^{-2})$. For $T/2\le r<r'\le2T$,
+\begin{equation}\label{mesh}
+ c(r'-r)/T^2\le e(r')-e(r)\le C(r'-r)/T^2.
+\end{equation}
+Indeed, in coordinates about the occupied nucleus the only varying
+term is $-|r e_2-x|^{-1}$ on the fixed ball. Its derivative lies
+between $c/T^2$ and $C/T^2$ throughout that ball. Compare Rayleigh
+quotients in both directions. This argument includes the subtraction
+on the annulus, which is independent of $r$.
+
+Define $R_I$ by the identity
+\begin{align}
+ L(A_I(z)-\mu_0 |z|) &= U_I(z)+R_I(x), \label{resid}\\
+ U_I(z)&=\tfrac32\sum_{i\in I}D_i z_i+
+  \sum_{i<j,\ i,j\in I}\frac{z_i z_j-2z_i-2z_j}{r_{ij}}. \notag
+\end{align}
+The numbers $D_i$ refer to the \emph{full nominal geometry}. They
+are known before any $r_i$ is chosen. For the entire word $U_I=U$
+of \eqref{priced}. The terms with coefficient $-2$ account for both
+protons of each remote site.
+
+A vertical displacement of a proton has a smaller effect along
+the chain than a horizontal one. In a crossing interaction the vector
+between centers has vertical component at most $LH$. Each charge
+moves by at most $R_*$ horizontally and by at most $T$ in the
+vertical direction, with out-of-plane displacement at most $R_*$.
+By differentiating the inverse distance along the segment of
+displacement, the error per pair of sites in scaled units is at most
+\begin{equation}\label{vertical}
+ C\left(\frac{R_*}{L r_{ij}^2}
+       +\frac{T(H+T/L)}{L r_{ij}^3}\right).
+\end{equation}
+Indeed all intermediate distances are at least $Lr_{ij}/2$,
+while the vertical derivative has numerator at most $LH+2T$.
+For a split of an interval there are at most five crossing
+interactions per such pair of sites. Summing the operator norms
+using \eqref{cutgeometry} costs at most
+$C_H(R_*\log(m)/L+T/L)$.
+After removing them the lowest energy is the sum
+of the two separate minima plus the nominal crossing term. For the
+lower bound use the separate operator lower bounds, which hold even
+on entangled vectors. For the upper bound take a product of ground
+vectors. The choices of balls on the two sides are independent. Thus
+the same estimate bounds the splitting error of $R$, with no factor $m$.
+
+The singleton difference is
+\[
+ \pm\big[L(e(r_i)-e(T))-\tfrac32D_i\big].
+\]
+The sign is fixed by the two reference words. Order the allowed radii
+increasingly or decreasingly according to that sign. By \eqref{mesh}
+the extremes straddle $[-1,1]$ once $L/T$ is a sufficiently large
+multiple of $\log m$.
+The steps are bounded by $CL/T^2$. Hence Lemma~\ref{balance} applies
+with an absolute constant $C_1$ (the height is now fixed) and
+\begin{equation}\label{quantity}
+    d=C_1\left(\frac{R_*\log m}{L}+\frac T L+\frac L{T^2}\right)
+                 \le\frac{g}{100}.
+\end{equation}
+To check the choice of constants, multiply the three terms by $s$.
+The last is at most $2/D_1^2$ and the middle one at most
+$2D_1/\sqrt C$. For the first, $\log(mL)/L$ decreases in $L$.
+Substituting its lower endpoint gives at most $3D_0/C$ for large
+$m$, since $s\le\sqrt m/\log m$. First fix $D_0$ for the localization
+estimate below. Choose $D_1$ and finally $C$ large enough for
+\eqref{quantity} and the required smallness of $(T/L)\log m$.
+This fixes all the radii. The prescription uses the actual restricted
+ground energies on prefixes. This proves existence without requiring
+an efficient algorithm for computing these energies.
+
+\subsection{Comparison with the unrestricted molecule}\label{sec:passes}
+
+Write $A(z)$ for the entire restricted energy. Uniformly for the
+allowed settings and all $0\le n\le m$,
+\begin{equation}\label{bracket}
+  \min_{|z|=n}A(z)\le\mathcal E(n)
+      \le\min_{|z|=n}A(z)+C m e^{-c R_*}.
+\end{equation}
+We also need an estimate at every $n>m$. We give the argument because
+the constants in fixed-size dissociation estimates need not be uniform.
+
+Consider a term of the product IMS partition. Choose one representative
+electron from each dimer containing electrons in its balls. The
+representatives alone cost at least $A(z)$ for the resulting word,
+by applying the labeled lower bound in their coordinates. Each other
+electron in a ball has one-body energy at least
+$e(r_i)-C\log(m)/L$, including remote attractions by \eqref{cutgeometry}.
+Keep its repulsion with the representative of the same dimer, which
+is at least $1/(3T)$. On the range \eqref{intpoints} the derivative in
+\eqref{mesh} is at most $2/T^2$. Since $2/100<1/3-1/4$, every extra
+electron costs at least $\mu_0+1/(4T)$ for large $m$.
+An exterior electron has one-body energy bounded below by
+$-C/R_*-C\log(m)/L$. Indeed, the nearest nominal site contributes
+$O(1/R_*)$ and all others are at distance at least half their nominal
+distance to that site, up to the $O(T)$ nuclear displacement.
+This lower bound exceeds $\mu_0+1/(4T)$ as well. The remaining
+repulsions are nonnegative. Taking the least bound over patterns gives
+\begin{equation}\label{pattern}
+ \mathcal E(n)\ge \min_{|z|\le n}
+       \{A(z)+(n-|z|)(\mu_0+1/(4T))\}
+                    \qquad(n\ge0).
+\end{equation}
+This proof applies to infima of forms, with no bound-state assumption.
+
+Adjoining an electron at any vacant dimer to a restricted word costs
+at most $\mu_0+1/(8T)$. Insert its isolated ground state, keeping
+the old choices of balls. The increase from remote electron repulsions
+is $O(\log(m)/L)$ and remote attractions of the new electron may be
+dropped. This proves the lower bound in \eqref{bracket} and gives
+a decrease of at least $1/3$ per step for the restricted minima.
+
+For the upper bound take a normalized ground state in a minimizing
+choice of balls. Such states exist by compactness on the bounded
+product domain. For each electron the energy after omitting that
+coordinate, in the same remaining balls, is at least $1/3$ higher because
+the same insertion trial works with either prescribed ball. Let $r$
+be the distance of this electron to its own proton. On $r\ge R_0$,
+with $R_0$ a sufficiently large fixed constant, all its negative
+potentials together are bounded in magnitude by
+$R_0^{-1}+O(T^{-1}+R_*^{-2}+(\log m)/L)$. The eigenvalue localization identity
+therefore gives
+\[
+        \tfrac16\|f\psi\|^2\le\tfrac12\|\,|\nabla f|\psi\|^2
+\]
+for any Lipschitz multiplier in that coordinate supported there.
+Choose a cutoff increasing from zero to one on $[R_0,R_0+1]$ times
+$e^{cr}$ with $c>0$ small. Absorbing the differentiated exponential
+gives probability $O(e^{-c'R_*})$ in the annulus, uniformly in the
+electron and the word. Thus returning the localization subtraction
+costs at most $Cme^{-c'R_*}$. Extend by zero and antisymmetrize. This
+proves \eqref{bracket}, including $n=0$ directly. The exponent $c'>0$ can be fixed independently of $D_0,D_1,C$,
+since the gap in the multiplier inequality is absolute.
+Choose $D_0$ with $c'D_0>4$. Then the error times $L$ is $o(d)$,
+using $d\ge c/(D_1^2s)$. In particular the full energies strictly
+decrease up to $m$.
+
+\subsection{Changing the slope}\label{sec:chord}
+
+\begin{proof}[Proof of Theorem~\ref{coordinates}]
+Work in scaled units. Set
+\[
+  F(j)=L(\mathcal E(j)-\mu_0 j),\qquad
+  A=U(z^0)+R_{[1,m]}(0).
+\]
+Both trials in \eqref{bracket} and the prefix bound give
+\[
+             F(l)\le A+d,\qquad F(u)\le A+7d .
+\]
+For any $j\ge0$ take a minimizing word $z$ in \eqref{pattern}.
+Put $a=j-|z|$, $D=W+Q+a$. By \eqref{balanced}, \eqref{countquant},
+\eqref{margin} and $L/(4T)\ge g$,
+\begin{equation}\label{alldefects}
+ F(j)\ge A-6d+(g-12d)D,\qquad
+ |j-l|\le 2k+D .
+\end{equation}
+In particular $D\ge1$ unless $j=l$ or $u$. The term $a$ accounts for electrons beyond the first in any dimer
+and for all exterior electrons.
+
+Take $t=(F(u)-F(l))/k$. Since $100d\le g$ for large $m$,
+\eqref{alldefects} implies $|t|k\le13d$. If $j$ is different from
+both endpoints, then
+\begin{align*}
+ F(j)-F(l)-t(j-l)
+  &\ge (g-12d)D-7d-13d(2+D)\\
+  &\ge g/3 .
+\end{align*}
+This is the required strict gap at $\mu=\mu_0+t/L<0$, in physical
+units $g/(3L)$. In particular no loss proportional to $m/k$ is needed
+when drawing the exact chord. The separation is at least $T/2$ and
+the coordinates have magnitude $O(mL)$. The definition of $n$ gives $k=\sqrt m(1-O(1/s))$,
+since $\log m\le\sqrt m/s$. This and \eqref{bracket} complete the proof.
+\end{proof}
+
+\section{Scope of the verifications}\label{sec:audit}
+
+There are two kinds of verification in the accompanying source.
+The interval exclusions in Section~\ref{sec:few} enter the proof
+of Theorem~\ref{minimum}. They use exact rationals in
+\texttt{oneprice.py} and checked integer arithmetic in
+\texttt{Seven.cs}. The strict eight-proton comparison is checked in
+\texttt{check.py}. The remaining examples in that file and the
+$16\,344$ words in \texttt{check\_dimer.py} are tests. In particular
+the artificial interactions in the latter test have no spectral
+interpretation.
+
+The Lean 4 proofs concern the following implications.
+The names below are in the namespace \texttt{Coulomb}.
+\begin{itemize}
+\item
+For Theorem~\ref{upper}, \texttt{stable\_jump} takes the one-site
+separation of marginal energies and the subsequential cluster
+expansion with uniform trial bounds and realizing allocations.
+It proves the comparison for all scales, including the cut argument,
+the descent, the integer estimate and the uniform near-minimum
+conclusion. The theorem \texttt{upper} uses in addition the sector
+limits and saturation to give the binding statement and the jump
+bound at negative potential.
+\item
+For Theorem~\ref{lower}, \texttt{classical\_face} passes from a strict
+comparison of configurations to a supporting line for the sector
+minimum. Given the two response limits, divergence on the higher
+charge sectors and saturation, \texttt{simultaneous} gives both
+exact minimizing pairs along a sequence. The spectral inputs,
+sparse construction and passage to the asymptotic constant are
+proved in the text.
+\item
+For Theorem~\ref{coordinates}, the proofs include the interval
+identity and alternating minimizers for the chain, the tuning of
+prefixes, the conversion of defects to counts and the exact change
+of slope. Given the classical margin, a family of residuals with the
+stated splitting and grid bounds, and the restricted and unrestricted
+energy comparisons, \texttt{dimer\_jump} produces settings, binding
+through the number of dimers, and a negative slope with the two
+specified counts and the stated gap. The density estimates, the
+classical margin for the full geometry, localization and the
+construction of these inputs are proved in the text.
+\item
+For Theorem~\ref{minimum}, \texttt{small\_candidates} narrows the
+counts allowed by the general bound, and \texttt{strict\_difference}
+proves the quantitative chord implication. The geometric reduction
+and the programs for the exclusions are separate from the Lean
+proofs.
+\end{itemize}
+
 \needspace{9\baselineskip}
 \section*{Acknowledgment}
-The author set the research objective and requested reproducible checks. Astra, an OpenAI Codex assistant, located the prior constructions, developed the saturation and cluster arguments, the two-sided response estimate and the sparse field correction, and wrote the paper and the verification code.
+The author set the research objective and requested reproducible
+checks of the main implications. Astra, an OpenAI Codex assistant,
+identified the related results, developed the cluster, response and
+field arguments, and drafted the paper. For this revision Astra
+developed the small-system exclusions, the variable-spacing
+construction and the calibration on prefixes, and wrote the Lean
+proofs and the finite verification programs.
 
 \begin{thebibliography}{99}
 \bibitem{Chandra} S. Chandrasekhar, \href{https://adsabs.harvard.edu/pdf/1944ApJ...100..176C}{Some remarks on the negative hydrogen ion and its absorption coefficient}, Astrophys. J. \textbf{100} (1944), 176.
 \bibitem{CFKS} H. L. Cycon, R. G. Froese, W. Kirsch and B. Simon, \href{https://link.springer.com/book/9783540167587}{\emph{Schrödinger Operators}}, Springer, 1987.
 \bibitem{DML} S. Di Marino, M. Lewin and L. Nenna, \href{https://doi.org/10.1021/acs.jpca.4c06345}{Ground state energy is not always convex in the number of electrons}, J. Phys. Chem. A \textbf{128} (2024), 10697--10706.
 \bibitem{OT} S. Di Marino, M. Lewin and L. Nenna, \href{https://doi.org/10.1007/s00205-024-02080-x}{Grand-canonical optimal transport}, Arch. Ration. Mech. Anal. \textbf{249} (2025), article 12.
-\bibitem{Goel} D. Goel, Coulomb fluctuations reach $\sqrt{2N}$ with macroscopic electron jumps in positive ions, \href{https://hexagonmath.org/pdf/2612.01736v1}{Hexagon 2612.01736v1} (2026).
+\bibitem{Goel} D. Goel, Coulomb fluctuations reach $\sqrt{2N}$ with macroscopic electron jumps in positive ions, \href{https://hexagonmath.org/pdf/2612.01736v1}{Hexagon 2612.01736v1}, also \href{https://doi.org/10.5281/zenodo.25451942}{version 3}, 20 December 2026.
 \bibitem{JL} G. Jiang and X. Liu, Nonconvexity of the ground-state energy in electron number for nine fixed protons, \href{https://hexagonmath.org/pdf/2612.01926v1}{Hexagon 2612.01926v1} (2026).
 \bibitem{Lieb} E. H. Lieb, \href{https://doi.org/10.1103/PhysRevA.29.3018}{Bound on the maximum negative ionization of atoms and molecules}, Phys. Rev. A \textbf{29} (1984), 3018--3028.
 \bibitem{MA} M. Martínez González and P. W. Ayers, \href{https://doi.org/10.1021/acs.jpclett.5c03648}{Counterexamples to the convexity of the energy for Coulomb particles}, J. Phys. Chem. Lett. \textbf{17} (2026), 2524--2529.
-\bibitem{Paliwal} P. Paliwal, \href{https://github.com/betterclever/integer-charge-convexity}{Integer-charge electron-number convexity counterexamples}, review draft (2026).
+\bibitem{Paliwal} P. Paliwal, \href{https://github.com/betterclever/integer-charge-convexity/tree/6e73e1e76dc929ee550ebf3cdafb677b10bb0fe8}{Integer-charge electron-number convexity counterexamples}, review draft (2026).
 \bibitem{PPLB} J. P. Perdew, R. G. Parr, M. Levy and J. L. Balduz, Jr., \href{https://doi.org/10.1103/PhysRevLett.49.1691}{Density-functional theory for fractional particle number: derivative discontinuities of the energy}, Phys. Rev. Lett. \textbf{49} (1982), 1691--1694.
 \end{thebibliography}
 \end{document}

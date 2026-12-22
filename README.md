@@ -1,29 +1,63 @@
 # Sharp electron-number jumps for dissociating proton systems
 
-Zirun Nie · Qiuzhen College, Tsinghua University · 19 December 2026 · Version 1.0
+Zirun Nie · Qiuzhen College, Tsinghua University · Version 2.0 · 22 December 2026
 
-[Paper](paper.pdf) · [Source](paper.tex) · [Fixed version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0) · [Research page](https://ghoulrabbit.github.io/dissociation-electron-jumps/) · [Checks](check.py)
+[Paper](paper.pdf) · [Source](paper.tex) · [Lean statements and scope](lean/README.md) · [Rebuild log](lean/verification.txt) · [Exact checks](checks.txt) · [Permanent version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0) · [First version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0)
 
-## How large can a jump in electron number be for widely separated protons?
+## What is the minimum number of protons for a violation of electron-number convexity?
 
-Take the nonrelativistic Coulomb ground energy of spin-1/2 electrons with M clamped unit nuclei. At a negative chemical potential, suppose two minimizing counts a and b differ by k ≥ 2. At sufficiently large minimum separation for fixed M, both counts lie in one interval [L,L+M], L = 0 or M. Then k² + 2 ≤ min(a+b−2L, 2L+2M−a−b) ≤ M. Precisely the sectors 1 through 2M bind.
+**Eight at complete dissociation.** Fix the number M of clamped unit-charge nuclei in three dimensions and let their minimum separation tend to infinity. For M ≤ 7 the energy is strictly convex through 2M electrons once separation is large enough. Its second differences at interior counts are bounded below by a positive constant depending on M divided by the larger of one and the diameter. For M = 8 the same configurations skip the counts 4 and 12, at different negative chemical potentials. The positive-ion construction is from [Jiang and Liu, Section 6.2](https://hexagonmath.org/pdf/2612.01926v1). The lower bound on the number of protons uses the two interval exclusions in Section 5. The minimum for unrestricted geometries remains open.
 
-The largest jump is asymptotic to √M in the iterated dissociation limit. The same planar configurations attain the leading constant for both signs of the molecular charge. A hydride and a vacancy induce the same leading polarization energy on a neighboring neutral atom. Slow deformation of an alternating chain and cancellation of the field on long blocks reduce the number of extra protons.
+## How large can a macroscopic electron jump be?
 
-## Prior work and scope
+The largest achievable width at dissociation is asymptotic to √M, even requiring the same planar configurations to achieve the leading constant for both signs of charge. The [upper bound](paper.pdf#page=2) covers arbitrary ratios between the different separation scales. General nuclear potentials in [Goel's Open Question 1](https://hexagonmath.org/pdf/2612.01736v1#page=19) remain outside the result.
 
-The paper treats the dissociation regime of [Goel’s first open question, Hexagon 2612.01736](https://hexagonmath.org/pdf/2612.01736v1) and develops the construction of [Jiang and Liu](https://hexagonmath.org/pdf/2612.01926v1) on both sides of neutrality. Related work includes [Paliwal’s integer-charge examples](https://github.com/betterclever/integer-charge-convexity) and [Di Marino, Lewin and Nenna on electron-number convexity](https://arxiv.org/abs/2409.08632). No equilibrium assumption is made. The unrestricted quantum upper bound remains open.
+## How large do the integer nuclear coordinates have to be?
 
-## 固定质子体系中电子数的跳跃有多大？
+For [Goel's Open Question 2](https://github.com/david44hello/paper_coulomb-fluctuations-positive-ions/tree/42bbefcb55acab721d22e8d28317b3a6fc96f1ca), the following planar constructions use 4N protons, with the two minimizing electron counts centered at N.
 
-对固定的 M 个质子，先让最小核间距充分大，再考察 M 增长时的极值。电子数凸性失效所允许的最大跳跃宽度渐近为 √M。同一组平面核位置在正、负离子两侧都达到首项常数。证明还给出严格束缚的电子数范围和中性附近的凸性。一般核位置下的问题仍然开放。
+| Width | Bound on absolute coordinates |
+| --- | --- |
+| √(2N) (1 − O(1/log N)) | O(N log³ N) |
+| √(2N) − O(log N) | O(N^(5/2) / log³ N) |
 
-## Verification
+Both have a gap to every other count, and all counts from 1 through 2N bind. See [Theorems 1.3 and 1.4](paper.pdf#page=3). In the classical problem the second construction also improves the additive loss for a symmetric pair with prescribed one-half marginals.
 
-Exact checks use only the Python standard library. Run `python check.py`. Compile `paper.tex` twice with XeLaTeX using Times New Roman and TeX Gyre Termes Math.
+## What changed in version 2.0
 
-The author set the research objective and requested explicit proofs and reproducible checks. Astra, an AI assistant from OpenAI, selected the problem, reviewed the literature, developed the proofs and wrote the paper and the verification program.
+The [first version of 19 December 2026](https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v1.0/paper.pdf) gave the asymptotic law and simultaneous jumps. This revision adds stability under inverse-diameter errors, the sharp minimum at dissociation, the coordinate and additive estimates, and formal proofs of the stated implications. The chain is denser near the supplementary sites, so that a change of phase costs more there. Balancing the actual quantum corrections along prefixes avoids a loss proportional to the length of the chain.
+
+## Reproduce the finite comparisons
+
+Run the following in the repository root with standard Python 3.11 or later, assertions enabled, and a C# compiler. For the last program use the .NET Framework compiler and runtime on Windows.
+
+~~~sh
+python check.py
+python oneprice.py
+python check_dimer.py
+csc /checked+ /optimize+ Seven.cs
+~~~
+
+Run the resulting Seven.exe. With Mono the corresponding commands are below.
+
+~~~sh
+mcs -checked+ -optimize+ Seven.cs
+mono Seven.exe
+~~~
+
+* [oneprice.py](oneprice.py) checks the six-point inequality with one nonpositive price by exact rational subdivision. It discards 13,880 terminal boxes.
+* [Seven.cs](Seven.cs) checks the seven-center case with a common occupied point by integer enclosures. It discards 2,353,240 terminal boxes. Preserve checked arithmetic when rebuilding.
+* [check.py](check.py) certifies all 126 competitors in the eight-proton example and checks the hydride trial, interval identity and block correction.
+* [check_dimer.py](check_dimer.py) tests the prefix argument and change of slope on 16,344 words with interacting artificial residuals.
+
+See the [expected output](checks.txt) and [SHA-256 manifest](SHA256SUMS). The interval proofs enter Theorem 1.4. The synthetic residual tests are examples. Rebuild the 40 Lean modules with the [pinned dependencies](lean/README.md). The spectral, geometric and asymptotic inputs are proved in the paper. To typeset the paper, compile paper.tex twice with XeLaTeX, Times New Roman and TeX Gyre Termes Math.
+
+## 固定质子体系解离时，电子数凸性最少要几个质子才会失效？
+
+在固定质子数、最小核间距趋于无穷的条件下，电子数凸性出现破坏最少需要八个质子。七个以内，对所有内点都得到严格凸性和与直径倒数成正比的下界。沿用 Jiang 和 Liu 的八质子构型，同一几何在电子数为 4 和 12 时都有违反。任意核间距时的最小数目仍然开放。大体系在中性两侧都达到平方根渐近上界。对 Goel 的整数坐标问题，保留原精度只需 O(N log³ N)，另可把跳跃宽度与 √(2N) 的差缩到 O(log N)。
 
 ## Citation
 
-Zirun Nie (2026). *Sharp electron-number jumps for dissociating proton systems*. Version 1.0. https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0
+Zirun Nie (2026). Sharp electron-number jumps for dissociating proton systems. Version 2.0, 22 December 2026. https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0
+
+The author set the objective and requested reproducible checks. Astra, an OpenAI Codex assistant, developed the arguments and wrote the manuscript, Lean proofs and verification programs. See the paper for the acknowledgment.

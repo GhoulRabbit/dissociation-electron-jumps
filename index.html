@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharp electron-number jumps for dissociating proton systems · Zirun Nie</title>
-<meta name="description" content="Sharp square-root law for the largest grand-canonical electron-number jump among widely separated protons. The same planar configurations attain the leading constant for both signs of the molecular charge.">
+<meta name="description" content="Electron-number convexity at dissociation. Eight protons are necessary and sufficient for a jump. The sharp width is asymptotic to √M for both signs. Goel’s 4N-proton construction scale improves to O(N log³ N) integer coordinates. Includes Lean 4 and exact interval checks.">
 <meta name="citation_title" content="Sharp electron-number jumps for dissociating proton systems">
 <meta name="citation_author" content="Nie, Zirun">
-<meta name="citation_publication_date" content="2026/12/19">
+<meta name="citation_publication_date" content="2026/12/22">
 <meta name="citation_pdf_url" content="https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf">
 <meta name="citation_technical_report_institution" content="Qiuzhen College, Tsinghua University">
 <link rel="canonical" href="https://ghoulrabbit.github.io/dissociation-electron-jumps/">
@@ -29,31 +29,52 @@ nav a:first-child:hover{background:#183d39}
 a:focus-visible{outline:3px solid #ec9f2e;outline-offset:.25rem}
 [lang=zh]{font-family:'Songti SC','SimSun',serif;line-height:1.9}
 footer{margin-top:2.6rem;overflow-wrap:anywhere;border-top:1px solid #bdcdc8;padding-top:.65rem}
+
+li{margin:.4rem 0}li span{color:#526861;white-space:nowrap;font: .85rem system-ui}
+code{font-size:.9em}blockquote{margin:1rem 0;padding-left:1.2rem;border-left:2px solid #95b5ac}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Sharp electron-number jumps for dissociating proton systems","author":{"@type":"Person","name":"Zirun Nie","affiliation":{"@type":"CollegeOrUniversity","name":"Qiuzhen College, Tsinghua University"}},"url":"https://ghoulrabbit.github.io/dissociation-electron-jumps/","version":"2.0","datePublished":"2026-12-19","dateModified":"2026-12-22","description":"Electron-number convexity at dissociation. Eight protons are necessary and sufficient for a jump. The sharp width is asymptotic to √M for both signs. Goel’s 4N-proton construction scale improves to O(N log³ N) integer coordinates. Includes Lean 4 and exact interval checks.","encoding":{"@type":"MediaObject","contentUrl":"https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf","encodingFormat":"application/pdf"},"keywords":["electron-number convexity","minimum number of protons","grand-canonical optimal transport","Coulomb fluctuations","positive ions","hydride","Goel Open Question 2","integer coordinates","电子数凸性","质子最小数目"]}</script>
 </head>
 <body><main>
 <header>
-<div class="series">Mathematical physics · Preprint 1.0</div>
+<div class="series">Mathematical physics · Preprint 2.0</div>
 <h1>Sharp electron-number jumps for dissociating proton systems</h1>
-<p>Zirun Nie · Qiuzhen College, Tsinghua University<br>19 December 2026</p>
+<p>Zirun Nie · Qiuzhen College, Tsinghua University<br>22 December 2026</p>
 </header>
-<nav aria-label="Paper and reproducibility">
+<nav aria-label="Paper and verification">
 <a href="paper.pdf">Read the paper</a>
 <a href="paper.tex">Source</a>
-<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">Version 1.0</a>
-<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v1.0/check.py">Exact tests</a>
+<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0">Version 2.0</a>
+<a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/lean/README.md">Lean proofs</a>
+<a href="checks.txt">Exact checks</a>
 </nav>
-<h2>How large can a jump in electron number be for widely separated protons?</h2>
-<p>Take the nonrelativistic Coulomb ground energy of spin-1/2 electrons with M clamped unit nuclei. At a negative chemical potential, suppose two minimizing counts a and b differ by k ≥ 2. At sufficiently large minimum separation for fixed M, both counts lie in one interval [L,L+M], L = 0 or M. Then k² + 2 ≤ min(a+b−2L, 2L+2M−a−b) ≤ M. Precisely the sectors 1 through 2M bind.</p>
-<p>The largest jump is asymptotic to √M in the iterated dissociation limit. The same planar configurations attain the leading constant for both signs of the molecular charge. A hydride and a vacancy induce the same leading polarization energy on a neighboring neutral atom. Slow deformation of an alternating chain and cancellation of the field on long blocks reduce the number of extra protons.</p>
-<h2>Prior work and scope</h2>
-<p>The paper treats the dissociation regime of <a href="https://hexagonmath.org/pdf/2612.01736v1">Goel’s first open question, Hexagon 2612.01736</a> and develops the construction of <a href="https://hexagonmath.org/pdf/2612.01926v1">Jiang and Liu</a> on both sides of neutrality. Related work includes <a href="https://github.com/betterclever/integer-charge-convexity">Paliwal’s integer-charge examples</a> and <a href="https://arxiv.org/abs/2409.08632">Di Marino, Lewin and Nenna on electron-number convexity</a>. No equilibrium assumption is made. The unrestricted quantum upper bound remains open.</p>
-<h2 lang="zh">固定质子体系中电子数的跳跃有多大？</h2>
-<p lang="zh">对固定的 M 个质子，先让最小核间距充分大，再考察 M 增长时的极值。电子数凸性失效所允许的最大跳跃宽度渐近为 √M。同一组平面核位置在正、负离子两侧都达到首项常数。证明还给出严格束缚的电子数范围和中性附近的凸性。一般核位置下的问题仍然开放。</p>
+<h2>How few protons can break convexity in the number of electrons?</h2>
+<p><strong>Eight at complete dissociation.</strong> Keep the number of fixed protons constant and send the shortest separation to infinity. With at most seven protons the energy is eventually strictly convex through twice the proton count. The eight-proton geometry of <a href="https://hexagonmath.org/pdf/2612.01926v1">Jiang and Liu</a> skips electron numbers 4 and 12 at different chemical potentials. For unrestricted separations the minimum remains open.</p>
+<h2>How large can a jump be?</h2>
+<p>For M protons the largest width at dissociation is asymptotic to √M. A single sequence of planar geometries achieves the leading constant on both sides of neutrality. Exchanging whole clusters at each scale gives the upper bound. The question for general nuclear potentials remains open.</p>
+<h2>Integer coordinates for large jumps</h2>
+<p>For <a href="https://github.com/david44hello/paper_coulomb-fluctuations-positive-ions/tree/42bbefcb55acab721d22e8d28317b3a6fc96f1ca">Dave Goel’s Open Question 2</a>, 4N protons on a planar integer lattice suffice for a jump centered at N with width √(2N) (1 − O(1/log N)) and coordinates O(N log³ N). Another choice achieves width √(2N) − O(log N) with coordinates O(N<sup>5/2</sup> / log³ N).</p>
+<p>A denser chain around each supplementary site pays for changes of phase. Tuning the exact restricted quantum energies on prefixes controls errors independently of the lengths between changes.</p>
+<h2>Inside the paper</h2>
+<ul>
+<li><a href="paper.pdf#page=2">Jump bound and matching asymptotic law</a> <span>p. 2</span></li>
+<li><a href="paper.pdf#page=3">Integer coordinates and the minimum of eight</a> <span>p. 3</span></li>
+<li><a href="paper.pdf#page=7">Exchange of intact clusters</a> <span>p. 7</span></li>
+<li><a href="paper.pdf#page=9">Local response for both signs</a> <span>p. 9</span></li>
+<li><a href="paper.pdf#page=11">Exclusion of one adjustable price</a> <span>p. 11</span></li>
+<li><a href="paper.pdf#page=14">The common occupied point</a> <span>p. 14</span></li>
+<li><a href="paper.pdf#page=16">Integer subdivision and the curvature bound</a> <span>p. 16</span></li>
+<li><a href="paper.pdf#page=23">Attainment and the eight-proton example</a> <span>p. 23</span></li>
+<li><a href="paper.pdf#page=24">Prefix tuning</a> <span>p. 24</span></li>
+<li><a href="paper.pdf#page=25">Shorter spacings near supplementary sites</a> <span>p. 25</span></li>
+<li><a href="paper.pdf#page=28">Restricted quantum energies</a> <span>p. 28</span></li>
+<li><a href="paper.pdf#page=32">Exact chord and scope of verification</a> <span>p. 32</span></li>
+</ul>
 <h2>Verification</h2>
-<p>Exact checks use only the Python standard library. Run <code>python check.py</code>. Compile <code>paper.tex</code> twice with XeLaTeX using Times New Roman and TeX Gyre Termes Math.</p>
-
-<footer>
-<p>Zirun Nie (2026). <cite>Sharp electron-number jumps for dissociating proton systems</cite>. Preprint, version 1.0. <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0</a></p>
-<p>The author set the research objective and requested explicit proofs and reproducible checks. Astra, an AI assistant from OpenAI, selected the problem, developed the constructions and proofs, reviewed the literature, wrote the manuscript, and prepared the finite checks.</p>
-</footer></main></body></html>
+<p>The <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/oneprice.py">rational exclusion</a> and <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/v2.0/Seven.cs">checked integer exclusion</a> enter the minimum proof. The <a href="lean/verification.txt">Lean audit</a> covers 40 modules with explicit hypotheses. Spectral and geometric inputs and asymptotic estimates are proved in the text. The <a href="https://codeload.github.com/GhoulRabbit/dissociation-electron-jumps/zip/refs/tags/v2.0">source archive</a> includes reproduction instructions and a <a href="SHA256SUMS">manifest</a>.</p>
+<section lang="zh"><h2>固定质子体系解离时，电子数凸性最少要几个质子才会失效？</h2>
+<p>在固定质子数、最小核间距趋于无穷的条件下，电子数凸性出现破坏最少需要八个质子。七个以内，对所有内点都得到严格凸性和与直径倒数成正比的下界。沿用 Jiang 和 Liu 的八质子构型，同一几何在电子数为 4 和 12 时都有违反。任意核间距时的最小数目仍然开放。大体系在中性两侧都达到平方根渐近上界。对 Goel 的整数坐标问题，保留原精度只需 O(N log³ N)，另可把跳跃宽度与 √(2N) 的差缩到 O(log N)。</p></section>
+<footer><p>Zirun Nie (2026). Sharp electron-number jumps for dissociating proton systems. Version 2.0, 22 December 2026. <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0">v2.0</a></p>
+<p><a href="CITATION.cff">Citation file</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0">v1.0, 19 December 2026</a> · <a href="https://github.com/GhoulRabbit/dissociation-electron-jumps">Repository</a></p>
+<p>The author set the objective and requested reproducible checks. Astra, an OpenAI Codex assistant, developed the arguments and wrote the manuscript, Lean proofs and verification programs. See the paper for the acknowledgment.</p></footer>
+</main></body></html>

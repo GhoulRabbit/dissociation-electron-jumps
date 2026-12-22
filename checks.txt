@@ -1,0 +1,13 @@
+Hydride trial: -323247/631072
+Eight protons: 126 competitors, certified gap > 1/500.
+Irregular chain: 512 words.
+Block corrections: 6561 inputs.
+All exact checks passed.
+Single price: 13880 terminal boxes, depth 37.
+Discards: [('row', 4638), ('spread3', 1875), ('spread4', 6365), ('triangle', 1002)]
+Rational exclusion passed.
+Prefix tuning and exact chord: 16344 binary words in 15 systems.
+All interval, occupation and excess-count checks passed.
+Common point: 2353240 terminal boxes, depth 69.
+Discards (1..7): 0, 945828, 514799, 843, 0, 835714, 56056
+Integer exclusion passed.
