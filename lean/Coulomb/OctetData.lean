@@ -1,7 +1,7 @@
 import Coulomb.ClassicalFace
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
-import Mathlib.Data.Real.Sqrt
+import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Data.Fin.VecNotation
 
 namespace Coulomb.Octet

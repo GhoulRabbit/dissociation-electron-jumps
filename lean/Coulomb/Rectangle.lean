@@ -36,7 +36,7 @@ theorem distribute (left : ∀ i, w 0 i = 0) (right : ∀ i, w i n = 0)
       rectangle w l r * (if l ≤ i ∧ j ≤ r then pair x i j else 0)) =
       if l ≤ i then (∑ r ∈ Ico j n, rectangle w l r) * pair x i j else 0 := by
     by_cases h : l ≤ i
-    · simp only [h,true_and,if_true,mul_ite,mul_zero,← sum_filter,b,sum_mul]
+    · simp only [h,true_and,ite_true,mul_ite,mul_zero,← sum_filter,b,sum_mul]
     simp [h]
   simp_rw [main]
   rw [← sum_filter,a,← sum_mul,rect_sum left right hj]

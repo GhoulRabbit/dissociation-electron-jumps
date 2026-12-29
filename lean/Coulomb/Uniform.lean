@@ -39,12 +39,12 @@ theorem works_eventually {p : ℝ} {m a b l : ℤ} (s : Step T p m)
     intro x μ hx hsep h h1 h2
     have ht' : (t:ℝ) ≤ k := by exact_mod_cast htk
     have hd : 1/((k:ℝ)+1) ≤ 1/((t:ℝ)+1) :=
-      one_div_le_one_div_of_le (by positivity) (add_le_add_right ht' 1)
+      one_div_le_one_div_of_le (by positivity) (add_le_add_left ht' 1)
     exact ht x μ hx (lt_of_le_of_lt ht' hsep) h (approx_mono h1 hd) (approx_mono h2 hd)
   by_contra hno
   have hn : ∀ t, ¬ Works T p m a b l t := not_exists.mp hno
   unfold Works at hn
-  push_neg at hn
+  push Not at hn
   choose x μ hs hsep hu h1 h2 hf using hn
   have hr : Run T m x :=
     ⟨hs,Or.inr (tendsto_atTop_mono (fun t => (hsep t).le) tendsto_natCast_atTop_atTop)⟩

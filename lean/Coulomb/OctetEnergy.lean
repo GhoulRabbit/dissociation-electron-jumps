@@ -29,7 +29,7 @@ theorem bracket (i j : Site) :
     have hu' : (20000000000000 : ℝ)^2 < ((weight i j : ℝ) + 1)^2 * normSq i j := by exact_mod_cast hu
     have hr := Real.sqrt_pos.mpr hp'
     have hs := Real.sq_sqrt hp'.le
-    simp only [edge,allowance,if_pos h,Int.cast_one,← mul_div_assoc,show (1000000000000 : ℝ) * 20 = 20000000000000 by norm_num]
+    simp only [edge,allowance,ite_eq_left h,Int.cast_one,← mul_div_assoc,show (1000000000000 : ℝ) * 20 = 20000000000000 by norm_num]
     constructor
     · apply (le_div_iff₀ hr).mpr
       apply (sq_le_sq₀ (mul_nonneg hw' hr.le) (by norm_num)).mp

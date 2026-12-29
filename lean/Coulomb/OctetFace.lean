@@ -10,13 +10,13 @@ theorem realizes (n : ℤ) (hn : 0 ≤ n) (hu : n ≤ 7) : ∃ S, count S = n :=
 
 theorem first_line (v : ℝ) {S : Config} (h : S ∈ groupOne) :
     loss v S = hi - v := by
-  rw [loss,value,if_pos (one_shape h).2,one_equal h,(one_shape h).1,hi]
+  rw [loss,value,ite_eq_left (one_shape h).2,one_equal h,(one_shape h).1,hi]
   push_cast
   ring
 
 theorem second_line (v : ℝ) {S : Config} (h : S ∈ groupTwo) :
     loss v S = v - lo := by
-  rw [loss,value,if_neg (two_shape h).2,two_equal h,(two_shape h).1,lo]
+  rw [loss,value,ite_eq_right (two_shape h).2,two_equal h,(two_shape h).1,lo]
   push_cast
   ring
 

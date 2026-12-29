@@ -13,7 +13,7 @@ theorem add_column (x : Phase) (l r : ℕ) (h : l ≤ r) :
     split <;> push_cast <;> ring
   unfold surplus charge pair
   rw [sum_Ico_succ_top h,sum_Ico_succ_top h,sum_sub_distrib,← sum_mul,← sum_mul]
-  simp only [spin,solid,Bool.false_eq_true,if_false] at sq ⊢
+  simp only [spin,solid,Bool.false_eq_true,ite_false] at sq ⊢
   push_cast at sq ⊢
   linarith
 

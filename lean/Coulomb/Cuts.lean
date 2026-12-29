@@ -36,22 +36,19 @@ omit [Fintype ι] [DecidableEq ι] in
 theorem crossTerm_int (w : ι → ι → ℝ) (r : ι → ℝ) (i j : ι) :
     Integrable (crossTerm w r i j) volume := by
   apply (integrable_indicator_iff measurableSet_Ioc).mpr
-  apply integrableOn_const.mpr
-  right
-  rw [Real.volume_Ioc]
-  exact ENNReal.ofReal_lt_top
+  exact integrableOn_const (by rw [Real.volume_Ioc]; exact ENNReal.ofReal_ne_top)
 
 theorem layer_int (w : ι → ι → ℝ) (r : ι → ℝ) :
     Integrable (fun t => cut w (pre r t)) volume := by
   simp only [layer]
-  exact integrable_finset_sum _ fun i _ => integrable_finset_sum _ fun j _ => crossTerm_int w r i j
+  exact integrable_finsetSum _ fun i _ => integrable_finsetSum _ fun j _ => crossTerm_int w r i j
 
 theorem area (w : ι → ι → ℝ) (r : ι → ℝ) :
     (∫ t, cut w (pre r t)) = ∑ i, ∑ j, max (r j - r i) 0 * w i j := by
   simp only [layer]
-  rw [integral_finset_sum _ (fun i _ => integrable_finset_sum _ fun j _ => crossTerm_int w r i j)]
+  rw [integral_finsetSum _ (fun i _ => integrable_finsetSum _ fun j _ => crossTerm_int w r i j)]
   refine sum_congr rfl fun i _ => ?_
-  rw [integral_finset_sum _ fun j _ => crossTerm_int w r i j]
+  rw [integral_finsetSum _ fun j _ => crossTerm_int w r i j]
   refine sum_congr rfl fun j _ => ?_
   rw [crossTerm, integral_indicator measurableSet_Ioc, setIntegral_const, Real.volume_real_Ioc]
   rfl

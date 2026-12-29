@@ -17,7 +17,7 @@ theorem sector_value (q : X → ℤ) (U : X → ℝ) (n : ℤ) (h : ∃ J, q J =
   have hf : (feasible q n).Nonempty := by simpa [feasible,Finset.Nonempty] using h
   obtain ⟨I,hI,eq⟩ := exists_mem_eq_inf' hf U
   unfold spectrumOf
-  rw [dif_pos hf]
+  rw [dite_eq_left hf]
   refine ⟨I,(mem_filter.mp hI).2,eq,?_⟩
   intro J hJ
   rw [← eq]

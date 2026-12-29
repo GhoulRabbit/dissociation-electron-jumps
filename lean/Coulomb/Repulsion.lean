@@ -18,6 +18,7 @@ theorem inv_dif {p q t : ℝ} (hp : p < q) (hq : q < t) :
   have h1 := sub_pos.mpr hq
   have h2 := sub_pos.mpr h
   field_simp
+  ring
 
 theorem coulomb_rect (hy : StrictMono y) (hl : l < r) (hr : r < n) :
     0 < rectangle (coulomb y n) l r := by
@@ -25,7 +26,7 @@ theorem coulomb_rect (hy : StrictMono y) (hl : l < r) (hr : r < n) :
   have hq := hy hl
   rcases l with _|i
   · simp only [coulomb,not_le.mpr hr,zero_add,Nat.reduceEqDiff,or_false,
-      true_or,if_true,if_false,Nat.sub_self,sub_zero]
+      true_or,ite_true,ite_false,Nat.sub_self,sub_zero]
     by_cases h : n ≤ r+1
     · simp [h]; exact hq
     have ht := hy (Nat.lt_succ_self r)
@@ -35,13 +36,13 @@ theorem coulomb_rect (hy : StrictMono y) (hl : l < r) (hr : r < n) :
     have h1 := sub_pos.mpr hq
     have h2 := sub_pos.mpr (hp.trans hq)
     have h3 := sub_pos.mpr hp
-    simp only [coulomb,Nat.succ_ne_zero,not_le.mpr hr,false_or,if_false,
+    simp only [coulomb,Nat.succ_ne_zero,not_le.mpr hr,false_or,ite_false,
       Nat.add_sub_cancel,inv_dif hp hq]
     by_cases h : n ≤ r+1
-    · simp only [h,if_true,sub_self,sub_zero]
+    · simp only [h,ite_true,sub_self,sub_zero]
       positivity
     have ht := hy (Nat.lt_succ_self r)
-    simp only [h,if_false,inv_dif hp (hq.trans ht)]
+    simp only [h,ite_false,inv_dif hp (hq.trans ht)]
     apply sub_pos.mpr
     apply div_lt_div_of_pos_left h3 (mul_pos h1 h2)
     exact mul_lt_mul_of_pos_of_nonneg' (sub_lt_sub_right ht _) (sub_lt_sub_right ht _).le

@@ -57,6 +57,5 @@ theorem polarization (t : ℕ) (ht : 0 < t) :
   rw [pair_distance,mul_pow,radius_four]
   unfold factor
   field_simp
-  ring
 
 end Coulomb.Octet

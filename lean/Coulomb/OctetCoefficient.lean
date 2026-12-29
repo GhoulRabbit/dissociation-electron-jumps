@@ -20,7 +20,6 @@ theorem relative_optimal {v : ℝ} (hv : 0 < v) (h : v ≠ best) :
       have l : tent v ≤ v-lo := min_le_left _ _
       have y := mul_pos (sub_pos.mpr lt) lo_pos
       have eq := congrArg (fun u => u*v) midpoint
-      dsimp only at eq
       linarith only [eq,y,mul_le_mul_of_nonneg_right l best_pos.le]
     exact lt_of_le_of_lt (mul_nonpos_of_nonpos_of_nonneg
       (le_of_not_gt (mt (defect_iff _).mp w)) best_pos.le) (mul_pos best_defect hv)

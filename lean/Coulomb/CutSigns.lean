@@ -26,7 +26,7 @@ theorem alternating {h r : ι → ℝ} (hr : Function.Injective r)
           exact not_le_of_gt hiy (hym i (mem_erase.mpr ⟨hix,ht x hx i hxi hne'⟩)))
         have h0 : h x + h y = 0 := by
           rcases hu x (hs x hx) with e|e <;> rcases hu y (hs y hys) with f|f <;>
-            norm_num [e,f] at hprod ⊢
+            (first | solve | norm_num [e,f] at hprod | norm_num [e,f])
         rw [← Finset.add_sum_erase (S.erase x) h hy,← add_assoc,h0,zero_add]
         apply ih _ (ssubset_trans (erase_ssubset hy) (erase_ssubset hx))
         · exact fun i hi => hs i (mem_erase.mp (mem_erase.mp hi).2).2
@@ -49,7 +49,7 @@ theorem interaction_total [InnerProductSpace ℝ E] {z : ι → E} (hz : Functio
       h i * h j - if i = j then h i ^ 2 else 0 := by
     by_cases e : i = j
     · simp [e, interaction, pow_two]
-    simp only [interaction, if_neg e, sub_zero]
+    simp only [interaction, ite_eq_right e, sub_zero]
     exact mul_div_cancel₀ _ (norm_sub_pos_iff.mpr (hz.ne e)).ne'
   simp only [total,aux,sum_sub_distrib, sq, sum_mul_sum]
   simp

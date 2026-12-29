@@ -40,13 +40,13 @@ theorem simultaneous (D : Face f m l u p) (H : Responses V a f m M b e d) :
     H.grows.eventually (eventually_gt_atTop 0), H.saturation] with t neg pos lt h0 he hf
   refine ⟨μ t,ν t,lt,h0,?_,?_⟩
   · have h : ExactPair (V t) (μ t) (M-l) (M-u) :=
-      flat_lift (fun k => M-k) neg (by omega) (by dsimp only; omega) (by dsimp only; omega)
-        (fun j h1 h2 => ⟨M-j,by omega,by omega,by dsimp only; omega⟩)
+      flat_lift (fun k => M-k) neg (by omega) (by omega) (by omega)
+        (fun j h1 h2 => ⟨M-j,by omega,by omega,by omega⟩)
         (lt.trans h0) he hf (vacancy_units t he)
     intro j hj
     exact (h j hj).trans or_comm
-  exact flat_lift (fun k => M+k) pos (by omega) (by dsimp only; omega) (by dsimp only; omega)
-    (fun j h1 h2 => ⟨j-M,by omega,by omega,by dsimp only; omega⟩)
+  exact flat_lift (fun k => M+k) pos (by omega) (by omega) (by omega)
+    (fun j h1 h2 => ⟨j-M,by omega,by omega,by omega⟩)
     h0 he hf (hydride_units t he)
 
 theorem both_bound {X : Type*} {T : System X} {x : ℕ → X}

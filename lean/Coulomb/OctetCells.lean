@@ -35,7 +35,6 @@ theorem error_limit (D : ℝ) :
   unfold factor
   have hp : (t:ℝ) ≠ 0 := by positivity
   field_simp
-  ring
 
 theorem ordinary_limit {C : Charge} (hs : simple C) (D : ℝ) :
     Tendsto (fun t => factor t * ordinary P t C D) atTop

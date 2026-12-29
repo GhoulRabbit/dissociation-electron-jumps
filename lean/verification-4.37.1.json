@@ -1,0 +1,2666 @@
+{
+  "auditImports": [
+    "Coulomb.lean"
+  ],
+  "axiomChanges": {
+    "Coulomb.Octet.lowerScore": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.Octet.simple": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.System": {
+      "new": [],
+      "old": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.Windows.spin_unit": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.Windows.unit": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.feasible": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.fits_swap": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.gap_two": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.one_more": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.parity": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Coulomb.takeFrom": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "axioms": {
+    "Coulomb.AnalysisInput": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Approx": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Atomic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Binds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Bound": [
+      "propext"
+    ],
+    "Coulomb.Calibration": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain": [],
+    "Coulomb.Chain.change": [],
+    "Coulomb.Chain.defects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.extra": [],
+    "Coulomb.Chain.flat_word": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.insert_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.jump_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.mismatch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.number": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.number_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.number_rigid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.onPair": [],
+    "Coulomb.Chain.pair_cost": [],
+    "Coulomb.Chain.paired": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.paired_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.picked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.picked_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.pos_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.sample": [],
+    "Coulomb.Chain.satellites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.solid_number": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Chain.triangle": [],
+    "Coulomb.Chain.turns_to_defects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Comparison.binds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Comparison.bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Comparison.fill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Controls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.DimerData": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.DimerData.ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Dissociation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.ExactPair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Exposes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Face": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Face.chord_competitor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Face.exposed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Face.price_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Face.slope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Fits": [],
+    "Coulomb.Flat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Gap": [
+      "propext"
+    ],
+    "Coulomb.Ground": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Legal": [],
+    "Coulomb.LocalBound": [
+      "propext"
+    ],
+    "Coulomb.Margins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Near": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.CellEstimates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.CellEstimates.above": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.CellEstimates.below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.CellEstimates.profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Charge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Config": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Margins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Nearest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Nucleus": [],
+    "Coulomb.Octet.Price": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Site": [],
+    "Coulomb.Octet.Space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Spectral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Spectral.limits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.Window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.added": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.allowance": [],
+    "Coulomb.Octet.amplify": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.apart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.atCenters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.attainment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.axis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.beats_twice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.best": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.best_defect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.best_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.best_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.between": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.between_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.both_drops": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.both_limits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.bound_old": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.budget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.budget_tied": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.compare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.coord": [
+      "propext"
+    ],
+    "Coulomb.Octet.count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.covered": [
+      "propext"
+    ],
+    "Coulomb.Octet.cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.cross_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.crowded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.crowded_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.defect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.defect_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.defect_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.design": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.difference_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.distance_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.doubled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.dropAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.edge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.enclose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.end_points": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.endpoint_loss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.error_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.exact_competitor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.exposed_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.factor_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.factor_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.far": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.first_line": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.groupOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.groupTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.hi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.improvement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.intersite_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.intra": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.inverse_distance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.left": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.left_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.lift_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.lift_sites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.lo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.lo_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.loss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.loss_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.lowerScore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.midpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.minimize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.nearest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.normSq": [
+      "propext"
+    ],
+    "Coulomb.Octet.normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.normalized_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.one_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.one_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.optimum_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.ordinary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.ordinary_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.original": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.other_loss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.other_scores": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.pair_distance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.per_edge": [
+      "propext"
+    ],
+    "Coulomb.Octet.point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.polarization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.position": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.potential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.potential_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.potential_of_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.price_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.project_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.quantitative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.radius_change": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.radius_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.radius_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.realizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.reference": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.reference_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.relative_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.reprice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.repulsion_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.rescale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.response_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.restore_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.right": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.right_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.scaled_distance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.score": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.second_line": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.simultaneous_improvement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.siteOf": [
+      "propext"
+    ],
+    "Coulomb.Octet.site_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.sites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.slope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.square_distance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.strict_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.tent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.tent_best": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.tent_ceiling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.tent_old": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.tent_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.time_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.to_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.to_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.two_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.two_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.two_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.uniform_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.vacant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.weight": [
+      "propext"
+    ],
+    "Coulomb.Octet.withSite": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Octet.withoutSite": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.OrderedData": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Phase": [],
+    "Coulomb.Pieces": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Priced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Profile.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Radii": [],
+    "Coulomb.Realization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Realized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Responses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Responses.anion_out": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Responses.ion_out": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Run": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Side": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Spectrum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.System": [],
+    "Coulomb.TwoWells": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.add_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.alt": [],
+    "Coulomb.Windows.alternating_only": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.chain_term": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.charge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.charge_parity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.coulomb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.coulomb_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.coulomb_rect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.coulomb_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.covered_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.distribute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.empty_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.half_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.inv_dif": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.length_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.mask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.pair_wall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.rect_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.rectangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.ref_charge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.single_wall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.spin": [],
+    "Coulomb.Windows.spin_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.surplus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.surplus_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.uniform_charge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Windows.window_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.Works": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.aggregate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.all_scales": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.alternating": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.anion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.append_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.approx_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.approx_near": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.area": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.avg_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.avg_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.avg_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.avg_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.balance_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.baseEnergy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.base_drop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.best_chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.binding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.both_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.boundary_convexity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.charge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.classical_face": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.combine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.combine_shifted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.crossTerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.crossTerm_int": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.cut_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.deep_sector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.deficit_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.dense_good": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.diff_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.dimer_jump": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.drops": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.edge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.exactly_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.fits_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.fits_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.flat_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.flip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.flip_atom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.gap_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.generic_proj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.grand": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.grid_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.ground_approx": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.ground_legal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.half_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.hydride_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.imbalance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.interaction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.interaction_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.interaction_symm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.interaction_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.ion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.jump": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.layer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.layer_int": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.lift_priced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.lower_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.lower_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.margins_for": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.near_single": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.near_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.one_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.one_more": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.one_slot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.ordered_molecule": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.ordered_realization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.pair_nonpos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.parity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.phase_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.physical_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.physical_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.potential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.pre": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.pre_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.prefix_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.prefix_tuning": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.prefixes_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.priced_id": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.proj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.proj_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.realized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.retie": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.scaleSites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.scale_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.scont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.score": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.score_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.score_nonpos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.secant_loss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.secant_size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.secant_tie": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.sector_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.shift_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.signs_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.small_candidates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.solid": [],
+    "Coulomb.spanValue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.span_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.spectrumOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.split_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.stable_eventually": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.stable_jump": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.stitch": [],
+    "Coulomb.strict_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.swap_charge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.swap_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.swap_edge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.takeFrom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.telescope_prefixes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.through_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.tilt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.toControls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.totalCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.total_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.turns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.uniform_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.unit_vector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.unscale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.vacancy_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.valid_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.win_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.win_supp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.works_eventually": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Coulomb.wrong_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compilerOptions": [
+    "-j",
+    "1"
+  ],
+  "formalizationTag": "lean-v4.37.1",
+  "format": 1,
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "method": "Direct compilation and named axiom queries. The original version-specific wrapper was not run.",
+  "modules": [
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "Coulomb/CutAverage.lean",
+      "sha256": "b94129b2329c8c6226acb11615b4a2e97934847ad1d59b6b29fdd301c362f6d7",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "Coulomb/Cuts.lean",
+      "sha256": "6058e067a6be5aa237e0b73ebcb924a1dd300b03b99a1c1d5e6cffea64c7feda",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CutAverage.lean",
+        "Coulomb/Cuts.lean"
+      ],
+      "path": "Coulomb/CutEuclid.lean",
+      "sha256": "5833de5aecb15846a171fdeec7034651ec5006cb21a7097b4bb2f2bf353905ce",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Cuts.lean"
+      ],
+      "path": "Coulomb/CutFlip.lean",
+      "sha256": "4548e93b3e0ca8b6cd1f48f00fc535e92b083df26da6430077874d42380d8563",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CutEuclid.lean"
+      ],
+      "path": "Coulomb/CutGeneric.lean",
+      "sha256": "0507f9a2401060ac1aa9538d8225d2c50ebd13d0abcd249b64338ef7eb93e1dc",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CutFlip.lean",
+        "Coulomb/CutGeneric.lean"
+      ],
+      "path": "Coulomb/CutPairs.lean",
+      "sha256": "d1f5c3426e39c6e8344416498a508f00e43231a8df799134654025029af38752",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CutPairs.lean"
+      ],
+      "path": "Coulomb/CutSigns.lean",
+      "sha256": "859035b3ddf465601d74a9ca4fe8eea183c49bb08dcc8172268bb0f92fa6024d",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CutPairs.lean"
+      ],
+      "path": "Coulomb/Swap.lean",
+      "sha256": "ca74a7e1524c40b8c2178e45f1f089f2d34b27930cb5238bb19553997834d15e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CutSigns.lean"
+      ],
+      "path": "Coulomb/CountBound.lean",
+      "sha256": "64472cdcda5e3ee4443e9b8a09144df03493a5052fae0b182f898f7cc1ba86ad",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Swap.lean"
+      ],
+      "path": "Coulomb/Allocation.lean",
+      "sha256": "14fa64d8569ba7887cd321a6d3b9e93d8d76c9dfad07f57bcafc46742604d7d5",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CountBound.lean"
+      ],
+      "path": "Coulomb/CountStep.lean",
+      "sha256": "324bcc83881dced56630b97f16be73c5c6dfed22ea71a7e6a072ec73ba53a640",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Allocation.lean"
+      ],
+      "path": "Coulomb/Descent.lean",
+      "sha256": "b90a11f05a9de02038d9e6c319bb22dcbfd20747ed123ed1420bbf2cb7f715f3",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/CountStep.lean",
+        "Coulomb/Descent.lean"
+      ],
+      "path": "Coulomb/Atomic.lean",
+      "sha256": "592025f1dfbcf6a85d71032a805955d5d5ec4df25a62b121c43ac6e8f7a315e7",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Atomic.lean"
+      ],
+      "path": "Coulomb/Scales.lean",
+      "sha256": "451c3bb29798118d46b747f2d019f7727068732562508453932ca8d09604733c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Scales.lean"
+      ],
+      "path": "Coulomb/Uniform.lean",
+      "sha256": "593259f2a1344ae597fb7dc65ab82c0bce5aa5258aa902d4573eb51b63d5ddc3",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Uniform.lean"
+      ],
+      "path": "Coulomb/Saturation.lean",
+      "sha256": "1329e2834f3c0fee6680994dc0e3192e8305db3bdcc6452cd7b553f0fcb83599",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Saturation.lean"
+      ],
+      "path": "Coulomb/UpperBound.lean",
+      "sha256": "00bf6008fd60efceca516aa39102f6d459564a7df169eb7e4e32c3af4710e4ea",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/UpperBound.lean"
+      ],
+      "path": "Coulomb/Prefixes.lean",
+      "sha256": "913fb9e7e3cc29e80ae7c37b609d0b16d18ae60224a866e272317bb635ac83ec",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Prefixes.lean"
+      ],
+      "path": "Coulomb/Tune.lean",
+      "sha256": "6bef11720c70a84b116be40b0275dd28bcee9ea2fe225aad2b4c729a6c1fc3ff",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Tune.lean"
+      ],
+      "path": "Coulomb/Balance.lean",
+      "sha256": "40c7b60ae683d2f560ab8913f6a4f525ea5841e49ab876875ea1d603dd5f057f",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Balance.lean"
+      ],
+      "path": "Coulomb/Retie.lean",
+      "sha256": "2cf112e4f3aff3354b688314ab6c4fdb87fc893c3fad1feb013a68375d7ff50c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Retie.lean",
+        "Coulomb/UpperBound.lean"
+      ],
+      "path": "Coulomb/Convexity.lean",
+      "sha256": "ea7a3a5eade5def2c544e384ebc33d07876b6da6183f0c500a9d95326659e04a",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Retie.lean"
+      ],
+      "path": "Coulomb/Realization.lean",
+      "sha256": "d1f3bd98b93ba7a855bd2a55b646063a8fe232a186def6eaa239ed6bc17d5c25",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Convexity.lean"
+      ],
+      "path": "Coulomb/LocalGap.lean",
+      "sha256": "498f7e18ae91dfd60c10031e395bb793c987e4f675c663976fc0b0a0f5f8b1c2",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Realization.lean"
+      ],
+      "path": "Coulomb/ScaledGap.lean",
+      "sha256": "50a52a1151f181ee33e945aee7e95264263a8416d11f4697b9f33ea8ff0f9744",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/ScaledGap.lean"
+      ],
+      "path": "Coulomb/Ordered.lean",
+      "sha256": "7e931ef92e136cf9a28afb0c67e3ee92db5a20130405d7c73edf5d6f34e69f0c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/ScaledGap.lean"
+      ],
+      "path": "Coulomb/SectorLimit.lean",
+      "sha256": "13492fd7274da20aa7d0f7585063024895820338522a6a72466b559c7169ad69",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Ordered.lean"
+      ],
+      "path": "Coulomb/Intervals.lean",
+      "sha256": "c01529b11b7a058ba469cdea01953c982f05b0406368c8b4405a4674aca2dfd6",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Ordered.lean"
+      ],
+      "path": "Coulomb/Occupations.lean",
+      "sha256": "41501ccaed923d3ead0b08b0335cd7c9564bd13076e786f29fc0c15b6e4dd44c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/SectorLimit.lean"
+      ],
+      "path": "Coulomb/LiftFace.lean",
+      "sha256": "b0251caaa47ae2f79bfb55c1071bb4994432b858d85faff21449afe9077238c9",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/SectorLimit.lean"
+      ],
+      "path": "Coulomb/Responses.lean",
+      "sha256": "3c6de12948b5570650f85f84ee45c32ff791b3c939735e1f3aef9b97b740ac28",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Intervals.lean"
+      ],
+      "path": "Coulomb/PairSurplus.lean",
+      "sha256": "5f3821e9dbeab143e436d16689834a8fb653ff1989f5ad02c918c284a4d1a58f",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Occupations.lean"
+      ],
+      "path": "Coulomb/OrderedMolecule.lean",
+      "sha256": "a431f31f4c71fb09cc88c724cbed620b5b47f9f8d37cbd9d445f5bde6a640126",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/LiftFace.lean",
+        "Coulomb/Responses.lean"
+      ],
+      "path": "Coulomb/BothSigns.lean",
+      "sha256": "d98514401abda7b72f50434e6e43f8d40b42f85f043a62b9ae5ef6ae389be52a",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/PairSurplus.lean"
+      ],
+      "path": "Coulomb/Rectangle.lean",
+      "sha256": "23e8d5ef7b713857b4e056618dce6b9b401dd4cc99954a57231a2c610717339e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OrderedMolecule.lean"
+      ],
+      "path": "Coulomb/Filling.lean",
+      "sha256": "f3f8979e407c96b74a90683ac50315c4971ec6ecf14a3e0210a39d48798fc3e1",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/BothSigns.lean"
+      ],
+      "path": "Coulomb/ClassicalFace.lean",
+      "sha256": "8245cd2cab9152c1c1db502210c0a06ec10a627d60d47575585cb6edce1fa881",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Rectangle.lean"
+      ],
+      "path": "Coulomb/Repulsion.lean",
+      "sha256": "35943a0e2b912bf75c5607027e250ac6718268e13e45f725f04637e51c24fb54",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Filling.lean"
+      ],
+      "path": "Coulomb/Dimers.lean",
+      "sha256": "228e69caae7f9c8cc8a08e4245afd84bb533dee8827c2a3312476db94dcbd26e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/ClassicalFace.lean"
+      ],
+      "path": "Coulomb/OctetData.lean",
+      "sha256": "8bec98da2330c75fa8abaa44e08bc60aefa5c506f2653f43f214472a75d04b6e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/Repulsion.lean"
+      ],
+      "path": "Coulomb/WallCost.lean",
+      "sha256": "b91805d181f1657f484fe2cd860f85c9a8f9274e7513be639a23cac644a5f900",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetData.lean"
+      ],
+      "path": "Coulomb/OctetEnergy.lean",
+      "sha256": "d253210c67bd0cd3513442b4ddd57fe64ca9fd9801c5f2b3717280d3dff54d35",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetEnergy.lean"
+      ],
+      "path": "Coulomb/OctetGeometry.lean",
+      "sha256": "202291b9a4f6936d7811351a30524b2a0471e7735c6c365a395745765331b400",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetEnergy.lean"
+      ],
+      "path": "Coulomb/OctetSymmetry.lean",
+      "sha256": "954d98d9f703f8f1f5dff4231231528d99329387b8ef19e8332e9b1b5adc73d0",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetGeometry.lean"
+      ],
+      "path": "Coulomb/OctetPrices.lean",
+      "sha256": "46fea6991bc2063ab5b2e7d3bb7108e9eda8aac1bf2cc35647dbccd1d4e179bf",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetPrices.lean"
+      ],
+      "path": "Coulomb/OctetLoss.lean",
+      "sha256": "d05cfa1ac2dcd499d0fce5c5a30e0ad176f46bbb39b0766f8298181f08aa0f52",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetLoss.lean",
+        "Coulomb/OctetSymmetry.lean"
+      ],
+      "path": "Coulomb/OctetFace.lean",
+      "sha256": "ee7cf4e62fe3c7da813b35ab768adebfd4408422d14db5b2a7946dec05644329",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetFace.lean"
+      ],
+      "path": "Coulomb/OctetSector.lean",
+      "sha256": "09002dd1ae7785afdffc2648442e5e6b0436ac8a06b069eda834425f74935b4b",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetSector.lean"
+      ],
+      "path": "Coulomb/OctetOptimal.lean",
+      "sha256": "7474f3886c74acdd7415bd1d54231f8fe6998900077d106b0e5c9afa9a97d99d",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetOptimal.lean"
+      ],
+      "path": "Coulomb/OctetCoefficient.lean",
+      "sha256": "dd8bd66ca585d007bf7a29015286c1b6c2c5fa1fe61c0ba6de996944527c7a05",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetOptimal.lean"
+      ],
+      "path": "Coulomb/OctetDrops.lean",
+      "sha256": "fbdda6ffea1449e28836a5ccb3b453bd0b672acc4074a1fa14977f813fb12600",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetDrops.lean"
+      ],
+      "path": "Coulomb/OctetNuclei.lean",
+      "sha256": "b3c3cca121463676c3a8133ce91087044232352ff9544aab48f84e74c58a70e6",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetNuclei.lean"
+      ],
+      "path": "Coulomb/OctetSeparation.lean",
+      "sha256": "00c7ab17e511d2e30e58465c4b3b0ec88684dc4a93a03d6aa170a1fb62ecfba9",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetSeparation.lean"
+      ],
+      "path": "Coulomb/OctetCharge.lean",
+      "sha256": "0d93a9d1283019696d7eb5df62057f73ee2192f00a6cc6edc2858a47d6d4ff3c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetCharge.lean"
+      ],
+      "path": "Coulomb/OctetCells.lean",
+      "sha256": "7f557a9e885707a3fede027d02f6513d5650399a191aa8ed6fc3ef07a541a2dd",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetCells.lean"
+      ],
+      "path": "Coulomb/OctetBounds.lean",
+      "sha256": "9197a66bc05504dbf9454a8a9b4f6058387412b64b97e6ab107b9c3006354f75",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetBounds.lean",
+        "Coulomb/OctetCoefficient.lean"
+      ],
+      "path": "Coulomb/OctetAttainment.lean",
+      "sha256": "048b702acb64c0b4b37c703823d85182beede90a1a3f1fc1e62f3318846890ff",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetAttainment.lean"
+      ],
+      "path": "Coulomb/OctetScales.lean",
+      "sha256": "af48fbf7ec89cdd19fbc837fc346d056e3e3a3cd3c12035eac66aeaf51c4c484",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetScales.lean"
+      ],
+      "path": "Coulomb/OctetMargins.lean",
+      "sha256": "8922627fa68176bec5f709b4a3d9028dc5949f63fc2820ea7597152000ef61bc",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/OctetMargins.lean"
+      ],
+      "path": "Coulomb/OctetComparison.lean",
+      "sha256": "fa2c6c345b8de2ce9d57ca168ece3c2f7830505b34c0f6740a59a09a058560eb",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Coulomb/ClassicalFace.lean",
+        "Coulomb/Dimers.lean",
+        "Coulomb/LocalGap.lean",
+        "Coulomb/OctetComparison.lean",
+        "Coulomb/WallCost.lean"
+      ],
+      "path": "Coulomb.lean",
+      "sha256": "549fb6974ac0954f60368a751cfe51e976a1e05bf9d535aacb09e45915b91ca1",
+      "warnings": 0
+    }
+  ],
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "paperVersion": "2.1",
+  "previousCommit": "f3fb970e6f01e81f038c635c18150669978c14e1",
+  "priorAxiomCount": 412,
+  "scope": "Compilation of the listed Lean sources. See README.md for the scope of the proofs.",
+  "sourceFiles": 61,
+  "warningCount": 0
+}

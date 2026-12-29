@@ -26,12 +26,11 @@ theorem length_two (hy : StrictMono y) (x : Phase) (c : ℝ)
       ∑ r ∈ range (n+1), rectangle w l r * surplus x l (r+1) := by
     have hl' := mem_range.mp hl
     by_cases e : x l = x (l+1)
-    · rw [if_pos e,Nat.cast_zero,mul_zero]
+    · rw [ite_eq_left e,Nat.cast_zero,mul_zero]
       exact sum_nonneg fun _ hr => chain_term hy x (mem_range.mp hr)
-    rw [if_neg e,Nat.cast_one,mul_one]
+    rw [ite_eq_right e,Nat.cast_one,mul_one]
     refine le_trans ?_ (single_le_sum (f := fun r => rectangle w l r * surplus x l (r+1))
       (fun r hr => chain_term hy x (mem_range.mp hr)) (mem_range.mpr (show l+1 < n+1 by omega)))
-    dsimp only
     rw [pair_wall x l e,mul_comm]
     exact h l hl'
   refine le_trans (sum_le_sum claim) ?_

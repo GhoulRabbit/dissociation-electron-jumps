@@ -18,11 +18,11 @@ theorem flip_atom (w : ι → ι → ℝ) {A : Finset ι} {x y : ι}
   · subst i
     by_cases hj : j = x
     · subst j
-      simp [edge, hx, hy, hn, Ne.symm hn]
+      simp [edge, hx, hn]
     by_cases hk : j = y
     · subst j
       simp [edge, hx, hy, hn, Ne.symm hn]
-    simp [edge, hx, hy, hn, hj, hk]
+    simp [edge, hx, hn, hj, hk]
   by_cases hi' : i = y
   · subst i
     by_cases hj : j = x
@@ -30,15 +30,15 @@ theorem flip_atom (w : ι → ι → ℝ) {A : Finset ι} {x y : ι}
       simp [edge, hx, hy, hn, Ne.symm hn]
     by_cases hk : j = y
     · subst j
-      simp [edge, hx, hy, hn, Ne.symm hn]
-    simp [edge, hx, hy, hn, hj, hk, Ne.symm hn]
+      simp [edge, hy, Ne.symm hn]
+    simp [edge, hy, hj, hk, Ne.symm hn]
   by_cases hj : j = x
   · subst j
     simp [edge, hx, hi, hi', hn]
   by_cases hk : j = y
   · subst j
     simp [edge, hy, hi, hi', Ne.symm hn]
-  simp only [edge, mem_insert, hi, hi', hj, hk, false_or, if_false]
+  simp only [edge, mem_insert, hi, hi', hj, hk, false_or, ite_false]
   ring
 
 variable [Fintype ι]

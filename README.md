@@ -2,7 +2,9 @@
 
 Zirun Nie · Qiuzhen College, Tsinghua University · Version 2.1 · 23 December 2026
 
-[Paper](paper.pdf) · [Source](paper.tex) · [Lean statements and scope](lean/README.md) · [Rebuild log](lean/verification.txt) · [Exact checks](checks.txt) · [Permanent version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.1) · [Version 2.0](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0) · [First version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0)
+[Paper](paper.pdf) · [Source](paper.tex) · [Lean statements and scope](lean/README.md) · [Rebuild log](lean/verification-4.37.1.json) · [Exact checks](checks.txt) · [Permanent version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.1) · [Version 2.0](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v2.0) · [First version](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/v1.0)
+
+**Lean 4.37.1.** [`lean-v4.37.1`](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/lean-v4.37.1) fixes the proof files and toolchain for this check. See [build instructions](lean/README.md) and the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/f3fb970e6f01e81f038c635c18150669978c14e1). The manuscript remains at version 2.1. Its statements and the scope of the formalization are unchanged. Historical checksums and version-specific scripts apply to the original snapshot.
 
 ## Minimum proton count for failure of electron-number convexity
 
@@ -62,7 +64,7 @@ mono Seven.exe
 * [check.py](check.py) certifies all 126 competitors in the eight-proton example and checks the price interval, maximizing price, hydride trial, interval identity and block correction.
 * [check_dimer.py](check_dimer.py) tests the prefix argument and change of slope on 16,344 words with interacting artificial residuals.
 
-See the [expected output](checks.txt) and [SHA-256 manifest](SHA256SUMS). The interval proofs enter Theorem 1.4. The synthetic residual tests are examples. Rebuild the 60 Lean modules with the [pinned dependencies](lean/README.md). The spectral, geometric and asymptotic inputs are proved in the paper. To typeset the paper, compile paper.tex twice with XeLaTeX, Times New Roman and TeX Gyre Termes Math.
+See the [expected output](checks.txt) and [Original checksums](https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/f3fb970e6f01e81f038c635c18150669978c14e1/SHA256SUMS). The interval proofs enter Theorem 1.4. The synthetic residual tests are examples. Rebuild the 60 Lean modules with the [pinned dependencies](lean/README.md). The spectral, geometric and asymptotic inputs are proved in the paper. To typeset the paper, compile paper.tex twice with XeLaTeX, Times New Roman and TeX Gyre Termes Math.
 
 ## 电子数凸性失效所需的最少质子数
 

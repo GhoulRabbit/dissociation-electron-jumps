@@ -54,7 +54,7 @@ theorem physical_gap (hL : 0 < L) (h : TwoWells (scaled E p b L) l u t (g/3)) :
   have a := h.2 n hn hl hu
   rw [unscale hL,unscale hL] at a
   refine le_of_mul_le_mul_left ?_ hL
-  have b0 : L*(g/(3*L)) = g/3 := by field_simp; ring
+  have b0 : L*(g/(3*L)) = g/3 := by field_simp
   rw [mul_add,b0]
   linarith
 

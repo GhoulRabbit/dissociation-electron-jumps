@@ -65,7 +65,7 @@ theorem Face.exposed (D : Face f m l u p) (H : Profile R f m M)
     intro j hj
     by_cases x : j = l ∨ j = u
     · exact Eventually.of_forall (by intro _ a b; tauto)
-    push_neg at x
+    push Not at x
     exact (D.chord_competitor H hn (mem_Icc.mp hj).1 (mem_Icc.mp hj).2 x.1 x.2).mono
       (fun _ a _ _ => a)
   filter_upwards [h] with t ht

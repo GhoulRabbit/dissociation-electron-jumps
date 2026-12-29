@@ -18,7 +18,7 @@ theorem swap_edge (z : ι → E) (m a b : ι → ℤ) (A : Finset ι) (i j : ι)
   unfold edge interaction charge takeFrom
   rw [norm_sub_rev (z j)]
   by_cases hi : i ∈ A <;> by_cases hj : j ∈ A <;>
-    simp only [hi,hj,true_and,false_and,not_true,not_false_eq_true,if_true,if_false] <;>
+    simp only [hi,hj,true_and,false_and,not_true,not_false_eq_true,ite_true,ite_false] <;>
     push_cast <;> ring
 
 variable [Fintype ι]

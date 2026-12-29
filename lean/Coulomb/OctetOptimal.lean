@@ -14,7 +14,7 @@ theorem reprice {u v : ℝ} (h : u ≤ v) {k : ℤ} (hl : 0 ≤ k) (hu : k ≤ 7
     rw [e]
     unfold value
     split <;> linarith
-  apply le_trans (add_le_add_right b u)
+  apply le_trans (add_le_add_left b u)
   rw [f]
   unfold value
   split <;> linarith
@@ -24,7 +24,7 @@ theorem to_left {v : ℝ} (h : v ≤ lo) : defect v ≤ 0 := by
   have x := (reprice (k := 3) h (by decide) (by decide)).1
   have y := (reprice (k := 5) h (by decide) (by decide)).1
   have z := compare v (by decide : count withoutSite = 4)
-  rw [value,if_neg (by decide : (0:Site) ∉ withoutSite)] at z
+  rw [value,ite_eq_right (by decide : (0:Site) ∉ withoutSite)] at z
   unfold defect
   linarith only [a,b,x,y,z,show lo = energy left + energy right - 2*energy withoutSite from rfl]
 
@@ -33,7 +33,7 @@ theorem to_right {v : ℝ} (h : hi ≤ v) : defect v ≤ 0 := by
   have x := (reprice (k := 3) h (by decide) (by decide)).2
   have y := (reprice (k := 5) h (by decide) (by decide)).2
   have z := compare v (by decide : count withSite = 4)
-  rw [value,if_pos (by decide : (0:Site) ∈ withSite)] at z
+  rw [value,ite_eq_left (by decide : (0:Site) ∈ withSite)] at z
   unfold defect
   linarith only [a,b,x,y,z,show hi = 2*energy withSite - energy left - energy right from rfl]
 

@@ -18,7 +18,6 @@ theorem intersite_ratio {a b : Nucleus} (h : siteOf a ≠ siteOf b) :
   rw [scaled_distance P t ht]
   unfold factor
   field_simp
-  ring
 
 def Nearest (Y : Nucleus → Space) (r : ℝ) :=
   (∀ a b, a ≠ b → r ≤ dist (Y a) (Y b)) ∧

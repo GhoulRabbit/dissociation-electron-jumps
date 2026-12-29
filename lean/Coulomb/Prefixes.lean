@@ -54,7 +54,7 @@ theorem telescope_prefixes (P : Pieces R m e) (x : Phase) (hn : n ≤ m) :
     · rw [q] at h
       simpa [q] using h
     have t := prefix_cost P hn (x n) (x (n+1)) x
-    simp only [if_neg q, Nat.cast_one, mul_add, mul_one]
+    simp only [ite_eq_right q, Nat.cast_one, mul_add, mul_one]
     exact (abs_sub_le _ _ _).trans (add_le_add h t)
 
 theorem phase_cost (P : Pieces R (n+1) e) (x : Phase) (b : Bool) :

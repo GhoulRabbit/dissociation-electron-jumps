@@ -41,12 +41,12 @@ theorem avg_eq (R : ℝ) {v w : E} (hw : ‖v‖ = ‖w‖) : avg R v = avg R w 
 
 theorem avg_pos {R : ℝ} {v : E} (hv : ‖v‖ = 1) (hR : 1 < R) :
     0 < avg R v := by
-  apply Continuous.integral_pos_of_hasCompactSupport_nonneg_nonzero
+  apply Continuous.integral_pos_of_hasCompactSupport_nonneg_ne_zero
     (x := v) ((win_cont R).mul ((continuous_id.inner continuous_const).abs))
   · exact (win_supp R).mul_right
   · intro x
     exact mul_nonneg (le_max_right _ _) (abs_nonneg _)
-  · simp [window, real_inner_self_eq_norm_sq, hv, max_eq_left (sub_pos.mpr hR).le,
+  · simp [window, hv, max_eq_left (sub_pos.mpr hR).le,
       (sub_pos.mpr hR).ne']
 
 theorem avg_norm (R : ℝ) {v : E} (hv : ‖v‖ = 1) (z : E) :

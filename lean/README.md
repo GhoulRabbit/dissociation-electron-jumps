@@ -2,17 +2,40 @@
 
 These files accompany [version 2.1](../paper.pdf). They verify implications for spectra, configurations, cuts and finite sequences under explicit hypotheses. The molecular operator estimates are proved in the paper.
 
-## Rebuild
+## Lean 4.37.1
 
-Use Lean 4.19.0 with mathlib at `c44e0c8ee63ca166450922a373c7409c5d26b00b`. With elan, Git and Python 3.11 or later on PATH, run the following commands from this directory.
+61 source files compiled with 0 warnings. The [record](verification-4.37.1.json) gives the source hashes, build order, warning counts and dependency revisions. The [toolchain](lean-toolchain) and [Lake configuration](lakefile.toml) fix Lean and [mathlib](https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
 
-~~~sh
+The following 10 declarations now depend on `Classical.choice`.
+
+* `Coulomb.Octet.lowerScore`
+* `Coulomb.Octet.simple`
+* `Coulomb.Windows.spin_unit`
+* `Coulomb.Windows.unit`
+* `Coulomb.feasible`
+* `Coulomb.fits_swap`
+* `Coulomb.gap_two`
+* `Coulomb.one_more`
+* `Coulomb.parity`
+* `Coulomb.takeFrom`
+
+The following declaration no longer depends on `Classical.choice`, `Quot.sound`, and `propext`.
+
+* `Coulomb.System`
+
+401 previously checked axiom sets are unchanged.
+
+The direct build used the default warning policy. The logs were checked separately for warnings. The earlier scripts and verification records refer to Lean 4.19.0. The current run used direct compilation and separate axiom checks.
+
+From this directory, with Elan, Git and Python 3.11 or later installed, run
+
+```sh
 lake update
 lake exe cache get
-lake env python verify.py --jobs 2 --report my-verification.txt
-~~~
+python verify-4.37.1.py
+```
 
-One can also set `LEAN_PATH` to the pinned dependency builds and use `--lean` to specify the matching Lean executable. The ordinary library build is `lake build Coulomb`. The verifier uses a fresh directory, builds with warnings as errors and checks declaration dependencies. The [recorded run](verification.txt) includes hashes for 60 proof modules and one aggregate import. It checks 253 theorems and 159 definitions, structures and abbreviations. The permitted axioms are `propext`, `Quot.sound` and `Classical.choice`.
+The [rebuild script](verify-4.37.1.py) checks the pinned revisions and source hashes, compiles the files in a fresh directory and compares the axiom reports by name. Use `python verify-4.37.1.py --inputs-only` for a source and configuration check without compilation. For the original commands and evidence, check out the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/f3fb970e6f01e81f038c635c18150669978c14e1).
 
 ## Statements and hypotheses
 

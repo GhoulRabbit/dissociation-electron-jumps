@@ -17,7 +17,7 @@ omit [MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] in
 theorem scont (w : ι → ι → ℝ) (z : ι → E) :
     Continuous (fun u => score w (proj z u)) := by
   unfold score proj
-  exact continuous_finset_sum _ fun i _ => continuous_finset_sum _ fun j _ =>
+  exact continuous_finsetSum _ fun i _ => continuous_finsetSum _ fun j _ =>
     (((continuous_id.inner continuous_const).sub
       (continuous_id.inner continuous_const)).abs).mul continuous_const
 
@@ -31,10 +31,10 @@ theorem avg_total (w : ι → ι → ℝ) (z : ι → E) {v : E} (hv : ‖v‖ =
   have feq (u : E) : window R u * score w (proj z u) = ∑ i, ∑ j, f i j u := by
     simp only [score, proj, f, Finset.mul_sum, inner_sub_right, mul_assoc]
   simp_rw [feq]
-  rw [integral_finset_sum _ fun i _ => integrable_finset_sum _ fun j _ => hai i j]
+  rw [integral_finsetSum _ fun i _ => integrable_finsetSum _ fun j _ => hai i j]
   simp only [total, Finset.sum_mul]
   refine Finset.sum_congr rfl fun i _ => ?_
-  rw [integral_finset_sum _ fun j _ => hai i j]
+  rw [integral_finsetSum _ fun j _ => hai i j]
   refine Finset.sum_congr rfl fun j _ => ?_
   dsimp [f]
   rw [integral_mul_const]
@@ -65,9 +65,10 @@ theorem proj_tight {w : ι → ι → ℝ} (hs : ∀ i j, w i j = w j i) (hw : V
   let R := ‖u‖ + 1
   have hu : window R u ≠ 0 := by simp [window, R]
   by_contra he
-  have hp := Continuous.integral_pos_of_hasCompactSupport_nonneg_nonzero
+  have hp := Continuous.integral_pos_of_hasCompactSupport_nonneg_ne_zero
     (μ := volume) (x := u) ((win_cont R).mul (scont w z).neg) (win_supp R).mul_right
     (fun a => mul_nonneg (le_max_right _ _) (neg_nonneg.mpr (score_nonpos hs hw _)))
     (mul_ne_zero hu (neg_ne_zero.mpr he))
+  change 0 < ∫ x, window R x * -score w (proj z x) at hp
   simp only [mul_neg, integral_neg, avg_total w z hv, hz, zero_mul, neg_zero, lt_self_iff_false] at hp
 end Coulomb

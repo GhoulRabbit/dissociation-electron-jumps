@@ -36,7 +36,7 @@ theorem margins_for (H : Realization C F l u g) {r : Radii} (hr : ∀ j < m+1, r
   · have a := H.trial r hr true
     have t := (abs_le.mp (h (solid true) false)).2
     simp [turns,solid] at t
-    simp only [if_true] at a
+    simp only [ite_true] at a
     linarith [H.same]
   intro n hn
   obtain ⟨x,a,eq,low⟩ := H.localize r hr n hn

@@ -45,15 +45,15 @@ def cross (t : ℕ) (C : Charge) := ∑ a ∈ C, ∑ b ∈ C, between P t a b
 theorem between_limit (a b : Nucleus) :
     Tendsto (fun t => factor t * between P t a b) atTop (𝓝 (atCenters a b)) := by
   by_cases h : siteOf a < siteOf b
-  · simpa only [between,atCenters,if_pos h] using (repulsion_limit P h.ne)
-  simpa only [between,atCenters,if_neg h,mul_zero] using
+  · simpa only [between,atCenters,ite_eq_left h] using (repulsion_limit P h.ne)
+  simpa only [between,atCenters,ite_eq_right h,mul_zero] using
     (tendsto_const_nhds (x := (0:ℝ)) (f := (atTop : Filter ℕ)))
 
 theorem cross_limit (C : Charge) :
     Tendsto (fun t => factor t * cross P t C) atTop
       (𝓝 (∑ a ∈ C, ∑ b ∈ C, atCenters a b)) := by
   simp only [cross,mul_sum]
-  exact tendsto_finset_sum _ fun a _ => tendsto_finset_sum _ fun b _ => between_limit P a b
+  exact tendsto_finsetSum _ fun a _ => tendsto_finsetSum _ fun b _ => between_limit P a b
 
 theorem potential_of_simple {C : Charge} (h : simple C) :
     potential P.val (sites C) = (∑ a ∈ C, ∑ b ∈ C, atCenters a b)

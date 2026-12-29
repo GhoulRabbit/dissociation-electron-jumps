@@ -30,7 +30,7 @@ theorem two_equal {S : Config} (h : S ∈ groupTwo) : energy S = energy withoutS
   · rfl
   all_goals
     simp [energy,withoutSite,sum_insert,edge,normSq,coord,Site]
-  all_goals norm_num
+  norm_num
   rw [show (1452:ℝ) = 3 * 22^2 by norm_num,Real.sqrt_mul (by norm_num),
     Real.sqrt_sq (by norm_num)]
 
